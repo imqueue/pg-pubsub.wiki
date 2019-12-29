@@ -1,4 +1,3 @@
-[@imqueue/pg-pubsub - v1.1.3](../README) › [Globals](../globals.md) › [PgPubSubOptions](pgpubsuboptions.md)
 
 # Interface: PgPubSubOptions
 

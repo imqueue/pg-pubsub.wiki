@@ -1,4 +1,3 @@
-[@imqueue/pg-pubsub - v1.1.3](../README) › [Globals](../globals.md) › [PgIpLock](pgiplock.md)
 
 # Class: PgIpLock
 

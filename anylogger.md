@@ -1,4 +1,3 @@
-[@imqueue/pg-pubsub - v1.1.3](../README) › [Globals](../globals.md) › [AnyLogger](anylogger.md)
 
 # Interface: AnyLogger
 

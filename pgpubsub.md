@@ -1,4 +1,3 @@
-[@imqueue/pg-pubsub - v1.1.3](../README) › [Globals](../globals.md) › [PgPubSub](pgpubsub.md)
 
 # Class: PgPubSub
 
