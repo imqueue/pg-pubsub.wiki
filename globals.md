@@ -1,5 +1,3 @@
-[@imqueue/pg-pubsub - v1.1.3](README) › [Globals](globals.md)
-
 # @imqueue/pg-pubsub - v1.1.3
 
 ## Index
