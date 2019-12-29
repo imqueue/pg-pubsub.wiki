@@ -1,4 +1,3 @@
-
 # Interface: AnyLogger
 
 Represents logger interface suitable to be injected into this library objects

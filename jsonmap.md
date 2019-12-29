@@ -1,4 +1,3 @@
-
 # Interface: JsonMap
 
 Represents JSON serializable object

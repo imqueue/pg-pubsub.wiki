@@ -1,4 +1,3 @@
-
 # Class: PgChannelEmitter
 
 Implements event emitting/subscribing on PostgreSQL LISTEN/NOTIFY

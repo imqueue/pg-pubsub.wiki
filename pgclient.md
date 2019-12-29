@@ -1,4 +1,3 @@
-
 # Interface: PgClient
 
 Extends `pg.Client` with additional properties

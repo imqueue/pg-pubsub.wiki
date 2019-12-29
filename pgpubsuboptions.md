@@ -1,4 +1,3 @@
-
 # Interface: PgPubSubOptions
 
 Options accepted as option argument of PgPubSub constructor.

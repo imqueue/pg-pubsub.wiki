@@ -1,4 +1,3 @@
-
 # Interface: JsonArray
 
 Represents JSON-serializable array

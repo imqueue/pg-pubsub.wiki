@@ -1,4 +1,3 @@
-
 # Class: PgPubSub
 
 Implements LISTEN/NOTIFY client for PostgreSQL connections.

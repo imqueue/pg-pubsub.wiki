@@ -1,4 +1,3 @@
-
 # Class: PgIpLock
 
 Implements manageable inter-process locking mechanism over
