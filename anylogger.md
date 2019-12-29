@@ -21,7 +21,7 @@ Represents logger interface suitable to be injected into this library objects
 
 ▸ **error**(...`args`: any[]): *void*
 
-*Defined in [src/types/AnyLogger.ts:23](https://github.com/imqueue/pg-pubsub/blob/64e183a/src/types/AnyLogger.ts#L23)*
+*Defined in [src/types/AnyLogger.ts:23](https://github.com/imqueue/pg-pubsub/blob/597347b/src/types/AnyLogger.ts#L23)*
 
 **Parameters:**
 
@@ -37,7 +37,7 @@ ___
 
 ▸ **info**(...`args`: any[]): *void*
 
-*Defined in [src/types/AnyLogger.ts:21](https://github.com/imqueue/pg-pubsub/blob/64e183a/src/types/AnyLogger.ts#L21)*
+*Defined in [src/types/AnyLogger.ts:21](https://github.com/imqueue/pg-pubsub/blob/597347b/src/types/AnyLogger.ts#L21)*
 
 **Parameters:**
 
@@ -53,7 +53,7 @@ ___
 
 ▸ **log**(...`args`: any[]): *void*
 
-*Defined in [src/types/AnyLogger.ts:20](https://github.com/imqueue/pg-pubsub/blob/64e183a/src/types/AnyLogger.ts#L20)*
+*Defined in [src/types/AnyLogger.ts:20](https://github.com/imqueue/pg-pubsub/blob/597347b/src/types/AnyLogger.ts#L20)*
 
 **Parameters:**
 
@@ -69,7 +69,7 @@ ___
 
 ▸ **warn**(...`args`: any[]): *void*
 
-*Defined in [src/types/AnyLogger.ts:22](https://github.com/imqueue/pg-pubsub/blob/64e183a/src/types/AnyLogger.ts#L22)*
+*Defined in [src/types/AnyLogger.ts:22](https://github.com/imqueue/pg-pubsub/blob/597347b/src/types/AnyLogger.ts#L22)*
 
 **Parameters:**
 
