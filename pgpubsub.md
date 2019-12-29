@@ -120,7 +120,7 @@ messages...
 
 \+ **new PgPubSub**(`options`: Partial‹[PgPubSubOptions](../pgpubsuboptions)›, `logger`: [AnyLogger](../anylogger.md)): *[PgPubSub](pgpubsub.md)*
 
-*Defined in [src/PgPubSub.ts:128](https://github.com/imqueue/pg-pubsub/blob/5a2e0bf/src/PgPubSub.ts#L128)*
+*Defined in [src/PgPubSub.ts:128](https://github.com/imqueue/pg-pubsub/blob/64e183a/src/PgPubSub.ts#L128)*
 
 **`constructor`** 
 
@@ -139,7 +139,7 @@ Name | Type | Default | Description |
 
 • **channels**: *[PgChannelEmitter](pgchannelemitter)* =  new PgChannelEmitter()
 
-*Defined in [src/PgPubSub.ts:125](https://github.com/imqueue/pg-pubsub/blob/5a2e0bf/src/PgPubSub.ts#L125)*
+*Defined in [src/PgPubSub.ts:125](https://github.com/imqueue/pg-pubsub/blob/64e183a/src/PgPubSub.ts#L125)*
 
 ___
 
@@ -147,7 +147,7 @@ ___
 
 • **logger**: *[AnyLogger](../anylogger)*
 
-*Defined in [src/PgPubSub.ts:137](https://github.com/imqueue/pg-pubsub/blob/5a2e0bf/src/PgPubSub.ts#L137)*
+*Defined in [src/PgPubSub.ts:137](https://github.com/imqueue/pg-pubsub/blob/64e183a/src/PgPubSub.ts#L137)*
 
 logger
 
@@ -157,7 +157,7 @@ ___
 
 • **options**: *[PgPubSubOptions](../pgpubsuboptions)*
 
-*Defined in [src/PgPubSub.ts:124](https://github.com/imqueue/pg-pubsub/blob/5a2e0bf/src/PgPubSub.ts#L124)*
+*Defined in [src/PgPubSub.ts:124](https://github.com/imqueue/pg-pubsub/blob/64e183a/src/PgPubSub.ts#L124)*
 
 ___
 
@@ -165,7 +165,7 @@ ___
 
 • **pgClient**: *[PgClient](../pgclient)*
 
-*Defined in [src/PgPubSub.ts:123](https://github.com/imqueue/pg-pubsub/blob/5a2e0bf/src/PgPubSub.ts#L123)*
+*Defined in [src/PgPubSub.ts:123](https://github.com/imqueue/pg-pubsub/blob/64e183a/src/PgPubSub.ts#L123)*
 
 ___
 
@@ -183,7 +183,7 @@ Defined in node_modules/@types/node/events.d.ts:19
 
 ▸ **activeChannels**(): *string[]*
 
-*Defined in [src/PgPubSub.ts:262](https://github.com/imqueue/pg-pubsub/blob/5a2e0bf/src/PgPubSub.ts#L262)*
+*Defined in [src/PgPubSub.ts:262](https://github.com/imqueue/pg-pubsub/blob/64e183a/src/PgPubSub.ts#L262)*
 
 Returns list of all active subscribed channels
 
@@ -223,7 +223,7 @@ ___
 
 ▸ **allChannels**(): *string[]*
 
-*Defined in [src/PgPubSub.ts:286](https://github.com/imqueue/pg-pubsub/blob/5a2e0bf/src/PgPubSub.ts#L286)*
+*Defined in [src/PgPubSub.ts:286](https://github.com/imqueue/pg-pubsub/blob/64e183a/src/PgPubSub.ts#L286)*
 
 Returns list of all known channels, despite the fact they are listening
 (active) or not (inactive).
@@ -236,7 +236,7 @@ ___
 
 ▸ **close**(): *Promise‹void›*
 
-*Defined in [src/PgPubSub.ts:172](https://github.com/imqueue/pg-pubsub/blob/5a2e0bf/src/PgPubSub.ts#L172)*
+*Defined in [src/PgPubSub.ts:172](https://github.com/imqueue/pg-pubsub/blob/64e183a/src/PgPubSub.ts#L172)*
 
 Safely closes this database connection
 
@@ -248,7 +248,7 @@ ___
 
 ▸ **connect**(): *Promise‹void›*
 
-*Defined in [src/PgPubSub.ts:157](https://github.com/imqueue/pg-pubsub/blob/5a2e0bf/src/PgPubSub.ts#L157)*
+*Defined in [src/PgPubSub.ts:157](https://github.com/imqueue/pg-pubsub/blob/64e183a/src/PgPubSub.ts#L157)*
 
 Establishes re-connectable database connection
 
@@ -260,7 +260,7 @@ ___
 
 ▸ **destroy**(): *Promise‹void›*
 
-*Defined in [src/PgPubSub.ts:299](https://github.com/imqueue/pg-pubsub/blob/5a2e0bf/src/PgPubSub.ts#L299)*
+*Defined in [src/PgPubSub.ts:299](https://github.com/imqueue/pg-pubsub/blob/64e183a/src/PgPubSub.ts#L299)*
 
 Destroys this object properly, destroying all locks,
 closing all connections and removing all event listeners to avoid
@@ -325,7 +325,7 @@ ___
 
 ▸ **inactiveChannels**(): *string[]*
 
-*Defined in [src/PgPubSub.ts:274](https://github.com/imqueue/pg-pubsub/blob/5a2e0bf/src/PgPubSub.ts#L274)*
+*Defined in [src/PgPubSub.ts:274](https://github.com/imqueue/pg-pubsub/blob/64e183a/src/PgPubSub.ts#L274)*
 
 Returns list of all inactive channels (those which are known, but
 not actively listening at a time)
@@ -338,7 +338,7 @@ ___
 
 ▸ **listen**(`channel`: string): *Promise‹void›*
 
-*Defined in [src/PgPubSub.ts:187](https://github.com/imqueue/pg-pubsub/blob/5a2e0bf/src/PgPubSub.ts#L187)*
+*Defined in [src/PgPubSub.ts:187](https://github.com/imqueue/pg-pubsub/blob/64e183a/src/PgPubSub.ts#L187)*
 
 Starts listening given channel. If singleListener option is set to
 true, it guarantees that only one process would be able to listen
@@ -398,7 +398,7 @@ ___
 
 ▸ **notify**(`channel`: string, `payload`: [AnyJson](../globals#anyjson)): *Promise‹void›*
 
-*Defined in [src/PgPubSub.ts:251](https://github.com/imqueue/pg-pubsub/blob/5a2e0bf/src/PgPubSub.ts#L251)*
+*Defined in [src/PgPubSub.ts:251](https://github.com/imqueue/pg-pubsub/blob/64e183a/src/PgPubSub.ts#L251)*
 
 Performs NOTIFY to a given chanel with a given payload to all
 listening subscribers
@@ -448,7 +448,7 @@ ___
 
 *Overrides void*
 
-*Defined in [src/PgPubSub.ts:41](https://github.com/imqueue/pg-pubsub/blob/5a2e0bf/src/PgPubSub.ts#L41)*
+*Defined in [src/PgPubSub.ts:41](https://github.com/imqueue/pg-pubsub/blob/64e183a/src/PgPubSub.ts#L41)*
 
 **Parameters:**
 
@@ -463,7 +463,7 @@ Name | Type |
 
 *Overrides void*
 
-*Defined in [src/PgPubSub.ts:42](https://github.com/imqueue/pg-pubsub/blob/5a2e0bf/src/PgPubSub.ts#L42)*
+*Defined in [src/PgPubSub.ts:42](https://github.com/imqueue/pg-pubsub/blob/64e183a/src/PgPubSub.ts#L42)*
 
 **Parameters:**
 
@@ -478,7 +478,7 @@ Name | Type |
 
 *Overrides void*
 
-*Defined in [src/PgPubSub.ts:43](https://github.com/imqueue/pg-pubsub/blob/5a2e0bf/src/PgPubSub.ts#L43)*
+*Defined in [src/PgPubSub.ts:43](https://github.com/imqueue/pg-pubsub/blob/64e183a/src/PgPubSub.ts#L43)*
 
 **Parameters:**
 
@@ -493,7 +493,7 @@ Name | Type |
 
 *Overrides void*
 
-*Defined in [src/PgPubSub.ts:44](https://github.com/imqueue/pg-pubsub/blob/5a2e0bf/src/PgPubSub.ts#L44)*
+*Defined in [src/PgPubSub.ts:44](https://github.com/imqueue/pg-pubsub/blob/64e183a/src/PgPubSub.ts#L44)*
 
 **Parameters:**
 
@@ -508,7 +508,7 @@ Name | Type |
 
 *Overrides void*
 
-*Defined in [src/PgPubSub.ts:45](https://github.com/imqueue/pg-pubsub/blob/5a2e0bf/src/PgPubSub.ts#L45)*
+*Defined in [src/PgPubSub.ts:45](https://github.com/imqueue/pg-pubsub/blob/64e183a/src/PgPubSub.ts#L45)*
 
 **Parameters:**
 
@@ -523,7 +523,7 @@ Name | Type |
 
 *Overrides void*
 
-*Defined in [src/PgPubSub.ts:46](https://github.com/imqueue/pg-pubsub/blob/5a2e0bf/src/PgPubSub.ts#L46)*
+*Defined in [src/PgPubSub.ts:46](https://github.com/imqueue/pg-pubsub/blob/64e183a/src/PgPubSub.ts#L46)*
 
 **Parameters:**
 
@@ -542,7 +542,7 @@ ___
 
 *Overrides void*
 
-*Defined in [src/PgPubSub.ts:48](https://github.com/imqueue/pg-pubsub/blob/5a2e0bf/src/PgPubSub.ts#L48)*
+*Defined in [src/PgPubSub.ts:48](https://github.com/imqueue/pg-pubsub/blob/64e183a/src/PgPubSub.ts#L48)*
 
 **Parameters:**
 
@@ -557,7 +557,7 @@ Name | Type |
 
 *Overrides void*
 
-*Defined in [src/PgPubSub.ts:49](https://github.com/imqueue/pg-pubsub/blob/5a2e0bf/src/PgPubSub.ts#L49)*
+*Defined in [src/PgPubSub.ts:49](https://github.com/imqueue/pg-pubsub/blob/64e183a/src/PgPubSub.ts#L49)*
 
 **Parameters:**
 
@@ -572,7 +572,7 @@ Name | Type |
 
 *Overrides void*
 
-*Defined in [src/PgPubSub.ts:50](https://github.com/imqueue/pg-pubsub/blob/5a2e0bf/src/PgPubSub.ts#L50)*
+*Defined in [src/PgPubSub.ts:50](https://github.com/imqueue/pg-pubsub/blob/64e183a/src/PgPubSub.ts#L50)*
 
 **Parameters:**
 
@@ -587,7 +587,7 @@ Name | Type |
 
 *Overrides void*
 
-*Defined in [src/PgPubSub.ts:51](https://github.com/imqueue/pg-pubsub/blob/5a2e0bf/src/PgPubSub.ts#L51)*
+*Defined in [src/PgPubSub.ts:51](https://github.com/imqueue/pg-pubsub/blob/64e183a/src/PgPubSub.ts#L51)*
 
 **Parameters:**
 
@@ -602,7 +602,7 @@ Name | Type |
 
 *Overrides void*
 
-*Defined in [src/PgPubSub.ts:52](https://github.com/imqueue/pg-pubsub/blob/5a2e0bf/src/PgPubSub.ts#L52)*
+*Defined in [src/PgPubSub.ts:52](https://github.com/imqueue/pg-pubsub/blob/64e183a/src/PgPubSub.ts#L52)*
 
 **Parameters:**
 
@@ -617,7 +617,7 @@ Name | Type |
 
 *Overrides void*
 
-*Defined in [src/PgPubSub.ts:53](https://github.com/imqueue/pg-pubsub/blob/5a2e0bf/src/PgPubSub.ts#L53)*
+*Defined in [src/PgPubSub.ts:53](https://github.com/imqueue/pg-pubsub/blob/64e183a/src/PgPubSub.ts#L53)*
 
 **Parameters:**
 
@@ -778,7 +778,7 @@ ___
 
 ▸ **unlisten**(`channel`: string): *Promise‹void›*
 
-*Defined in [src/PgPubSub.ts:210](https://github.com/imqueue/pg-pubsub/blob/5a2e0bf/src/PgPubSub.ts#L210)*
+*Defined in [src/PgPubSub.ts:210](https://github.com/imqueue/pg-pubsub/blob/64e183a/src/PgPubSub.ts#L210)*
 
 Stops listening of the given chanel, and, if singleListener option is
 set to true - will release an acquired lock (if it was settled).
@@ -797,7 +797,7 @@ ___
 
 ▸ **unlistenAll**(): *Promise‹void›*
 
-*Defined in [src/PgPubSub.ts:229](https://github.com/imqueue/pg-pubsub/blob/5a2e0bf/src/PgPubSub.ts#L229)*
+*Defined in [src/PgPubSub.ts:229](https://github.com/imqueue/pg-pubsub/blob/64e183a/src/PgPubSub.ts#L229)*
 
 Stops listening all connected channels, and, if singleListener option
 is set to true - will release all acquired locks (if any was settled).

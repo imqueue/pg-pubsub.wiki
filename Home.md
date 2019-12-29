@@ -1,4 +1,4 @@
-# @imqueue/pg-pubsub - v1.1.3
+# @imqueue/pg-pubsub - v1.1.4
 
 ## Index
 
@@ -55,7 +55,7 @@
 
 Ƭ **AnyJson**: *boolean | number | string | null | [JsonArray](jsonarray) | [JsonMap](jsonmap.md)*
 
-*Defined in [src/types/AnyJson.ts:19](https://github.com/imqueue/pg-pubsub/blob/5a2e0bf/src/types/AnyJson.ts#L19)*
+*Defined in [src/types/AnyJson.ts:19](https://github.com/imqueue/pg-pubsub/blob/64e183a/src/types/AnyJson.ts#L19)*
 
 Represents any JSON-serializable value
 
@@ -65,7 +65,7 @@ ___
 
 Ƭ **AnyListener**: *function*
 
-*Defined in [src/types/Listeners.ts:67](https://github.com/imqueue/pg-pubsub/blob/5a2e0bf/src/types/Listeners.ts#L67)*
+*Defined in [src/types/Listeners.ts:67](https://github.com/imqueue/pg-pubsub/blob/64e183a/src/types/Listeners.ts#L67)*
 
 Any listener is untyped listener which may accept any number of arguments
 
@@ -87,7 +87,7 @@ ___
 
 Ƭ **ChannelListener**: *function*
 
-*Defined in [src/types/Listeners.ts:60](https://github.com/imqueue/pg-pubsub/blob/5a2e0bf/src/types/Listeners.ts#L60)*
+*Defined in [src/types/Listeners.ts:60](https://github.com/imqueue/pg-pubsub/blob/64e183a/src/types/Listeners.ts#L60)*
 
 Channel event listener, where an event is a channel name, and payload
 is accepted as an event data
@@ -110,7 +110,7 @@ ___
 
 Ƭ **ChannelsListener**: *function*
 
-*Defined in [src/types/Listeners.ts:52](https://github.com/imqueue/pg-pubsub/blob/5a2e0bf/src/types/Listeners.ts#L52)*
+*Defined in [src/types/Listeners.ts:52](https://github.com/imqueue/pg-pubsub/blob/64e183a/src/types/Listeners.ts#L52)*
 
 Usually occurred within UNLISTEN calls or other cases, accepting list of
 channel names it happened on
@@ -133,7 +133,7 @@ ___
 
 Ƭ **ErrorListener**: *function*
 
-*Defined in [src/types/Listeners.ts:35](https://github.com/imqueue/pg-pubsub/blob/5a2e0bf/src/types/Listeners.ts#L35)*
+*Defined in [src/types/Listeners.ts:35](https://github.com/imqueue/pg-pubsub/blob/64e183a/src/types/Listeners.ts#L35)*
 
 Error listener, accepts any kind of Error as an argument
 
@@ -155,7 +155,7 @@ ___
 
 Ƭ **MessageListener**: *function*
 
-*Defined in [src/types/Listeners.ts:44](https://github.com/imqueue/pg-pubsub/blob/5a2e0bf/src/types/Listeners.ts#L44)*
+*Defined in [src/types/Listeners.ts:44](https://github.com/imqueue/pg-pubsub/blob/64e183a/src/types/Listeners.ts#L44)*
 
 Notification message event listener, accepts channel and massage payload
 as arguments
@@ -181,7 +181,7 @@ ___
 
 Ƭ **ReconnectListener**: *function*
 
-*Defined in [src/types/Listeners.ts:28](https://github.com/imqueue/pg-pubsub/blob/5a2e0bf/src/types/Listeners.ts#L28)*
+*Defined in [src/types/Listeners.ts:28](https://github.com/imqueue/pg-pubsub/blob/64e183a/src/types/Listeners.ts#L28)*
 
 Reconnection event listener, accepts retries number as an argument
 
@@ -203,7 +203,7 @@ ___
 
 Ƭ **VoidListener**: *function*
 
-*Defined in [src/types/Listeners.ts:21](https://github.com/imqueue/pg-pubsub/blob/5a2e0bf/src/types/Listeners.ts#L21)*
+*Defined in [src/types/Listeners.ts:21](https://github.com/imqueue/pg-pubsub/blob/64e183a/src/types/Listeners.ts#L21)*
 
 Listener with no arguments and no return values
 
@@ -217,7 +217,7 @@ Listener with no arguments and no return values
 
 • **ACQUIRE_INTERVAL**: *30000* = 30000
 
-*Defined in [src/constants.ts:21](https://github.com/imqueue/pg-pubsub/blob/5a2e0bf/src/constants.ts#L21)*
+*Defined in [src/constants.ts:21](https://github.com/imqueue/pg-pubsub/blob/64e183a/src/constants.ts#L21)*
 
 ___
 
@@ -225,7 +225,7 @@ ___
 
 • **IS_ONE_PROCESS**: *true* = true
 
-*Defined in [src/constants.ts:20](https://github.com/imqueue/pg-pubsub/blob/5a2e0bf/src/constants.ts#L20)*
+*Defined in [src/constants.ts:20](https://github.com/imqueue/pg-pubsub/blob/64e183a/src/constants.ts#L20)*
 
 ___
 
@@ -233,7 +233,7 @@ ___
 
 • **RETRY_DELAY**: *100* = 100
 
-*Defined in [src/constants.ts:18](https://github.com/imqueue/pg-pubsub/blob/5a2e0bf/src/constants.ts#L18)*
+*Defined in [src/constants.ts:18](https://github.com/imqueue/pg-pubsub/blob/64e183a/src/constants.ts#L18)*
 
 ___
 
@@ -241,7 +241,7 @@ ___
 
 • **RETRY_LIMIT**: *number* =  Infinity
 
-*Defined in [src/constants.ts:19](https://github.com/imqueue/pg-pubsub/blob/5a2e0bf/src/constants.ts#L19)*
+*Defined in [src/constants.ts:19](https://github.com/imqueue/pg-pubsub/blob/64e183a/src/constants.ts#L19)*
 
 ___
 
@@ -249,7 +249,7 @@ ___
 
 • **RX_LOCK_CHANNEL**: *RegExp* =  new RegExp(`^__${PgIpLock.name}__:`)
 
-*Defined in [src/PgIpLock.ts:339](https://github.com/imqueue/pg-pubsub/blob/5a2e0bf/src/PgIpLock.ts#L339)*
+*Defined in [src/PgIpLock.ts:339](https://github.com/imqueue/pg-pubsub/blob/64e183a/src/PgIpLock.ts#L339)*
 
 ___
 
@@ -257,7 +257,7 @@ ___
 
 • **SCHEMA_NAME**: *"pgip_lock"* = "pgip_lock"
 
-*Defined in [src/constants.ts:16](https://github.com/imqueue/pg-pubsub/blob/5a2e0bf/src/constants.ts#L16)*
+*Defined in [src/constants.ts:16](https://github.com/imqueue/pg-pubsub/blob/64e183a/src/constants.ts#L16)*
 
 ___
 
@@ -265,7 +265,7 @@ ___
 
 • **SHUTDOWN_TIMEOUT**: *500* = 500
 
-*Defined in [src/constants.ts:17](https://github.com/imqueue/pg-pubsub/blob/5a2e0bf/src/constants.ts#L17)*
+*Defined in [src/constants.ts:17](https://github.com/imqueue/pg-pubsub/blob/64e183a/src/constants.ts#L17)*
 
 ___
 
@@ -273,7 +273,7 @@ ___
 
 • **timer**: *any*
 
-*Defined in [src/PgIpLock.ts:341](https://github.com/imqueue/pg-pubsub/blob/5a2e0bf/src/PgIpLock.ts#L341)*
+*Defined in [src/PgIpLock.ts:341](https://github.com/imqueue/pg-pubsub/blob/64e183a/src/PgIpLock.ts#L341)*
 
 ## Functions
 
@@ -281,7 +281,7 @@ ___
 
 ▸ **pack**(`input`: [AnyJson](globals#anyjson), `logger?`: [AnyLogger](anylogger.md), `pretty`: boolean): *string*
 
-*Defined in [src/helpers.ts:27](https://github.com/imqueue/pg-pubsub/blob/5a2e0bf/src/helpers.ts#L27)*
+*Defined in [src/helpers.ts:27](https://github.com/imqueue/pg-pubsub/blob/64e183a/src/helpers.ts#L27)*
 
 Serializes given input object to JSON string. On error will return
 serialized null value
@@ -318,7 +318,7 @@ ___
 
 ▸ **terminate**(): *Promise‹void›*
 
-*Defined in [src/PgIpLock.ts:346](https://github.com/imqueue/pg-pubsub/blob/5a2e0bf/src/PgIpLock.ts#L346)*
+*Defined in [src/PgIpLock.ts:346](https://github.com/imqueue/pg-pubsub/blob/64e183a/src/PgIpLock.ts#L346)*
 
 Performs graceful shutdown of running process releasing all instantiated
 locks and properly destroy all their instances.
@@ -331,7 +331,7 @@ ___
 
 ▸ **unpack**(`input?`: undefined | string, `logger?`: [AnyLogger](anylogger)): *[AnyJson](globals.md#anyjson)*
 
-*Defined in [src/helpers.ts:57](https://github.com/imqueue/pg-pubsub/blob/5a2e0bf/src/helpers.ts#L57)*
+*Defined in [src/helpers.ts:57](https://github.com/imqueue/pg-pubsub/blob/64e183a/src/helpers.ts#L57)*
 
 Deserializes given input JSON string to corresponding JSON value object.
 On error will return empty object
@@ -351,7 +351,7 @@ Name | Type | Description |
 
 ### ▪ **DefaultOptions**: *object*
 
-*Defined in [src/types/PgPubSubOptions.ts:87](https://github.com/imqueue/pg-pubsub/blob/5a2e0bf/src/types/PgPubSubOptions.ts#L87)*
+*Defined in [src/types/PgPubSubOptions.ts:87](https://github.com/imqueue/pg-pubsub/blob/64e183a/src/types/PgPubSubOptions.ts#L87)*
 
 Hard-coded pre-set of PgPubSubOptions
 
@@ -363,22 +363,22 @@ Hard-coded pre-set of PgPubSubOptions
 
 • **acquireInterval**: *number* =  ACQUIRE_INTERVAL
 
-*Defined in [src/types/PgPubSubOptions.ts:91](https://github.com/imqueue/pg-pubsub/blob/5a2e0bf/src/types/PgPubSubOptions.ts#L91)*
+*Defined in [src/types/PgPubSubOptions.ts:91](https://github.com/imqueue/pg-pubsub/blob/64e183a/src/types/PgPubSubOptions.ts#L91)*
 
 ###  retryDelay
 
 • **retryDelay**: *number* =  RETRY_DELAY
 
-*Defined in [src/types/PgPubSubOptions.ts:89](https://github.com/imqueue/pg-pubsub/blob/5a2e0bf/src/types/PgPubSubOptions.ts#L89)*
+*Defined in [src/types/PgPubSubOptions.ts:89](https://github.com/imqueue/pg-pubsub/blob/64e183a/src/types/PgPubSubOptions.ts#L89)*
 
 ###  retryLimit
 
 • **retryLimit**: *number* =  RETRY_LIMIT
 
-*Defined in [src/types/PgPubSubOptions.ts:88](https://github.com/imqueue/pg-pubsub/blob/5a2e0bf/src/types/PgPubSubOptions.ts#L88)*
+*Defined in [src/types/PgPubSubOptions.ts:88](https://github.com/imqueue/pg-pubsub/blob/64e183a/src/types/PgPubSubOptions.ts#L88)*
 
 ###  singleListener
 
 • **singleListener**: *true* =  IS_ONE_PROCESS
 
-*Defined in [src/types/PgPubSubOptions.ts:90](https://github.com/imqueue/pg-pubsub/blob/5a2e0bf/src/types/PgPubSubOptions.ts#L90)*
+*Defined in [src/types/PgPubSubOptions.ts:90](https://github.com/imqueue/pg-pubsub/blob/64e183a/src/types/PgPubSubOptions.ts#L90)*

@@ -197,7 +197,7 @@ ___
 
 *Overrides void*
 
-*Defined in [src/PgChannelEmitter.ts:20](https://github.com/imqueue/pg-pubsub/blob/5a2e0bf/src/PgChannelEmitter.ts#L20)*
+*Defined in [src/PgChannelEmitter.ts:20](https://github.com/imqueue/pg-pubsub/blob/64e183a/src/PgChannelEmitter.ts#L20)*
 
 **Parameters:**
 
@@ -216,7 +216,7 @@ ___
 
 *Overrides void*
 
-*Defined in [src/PgChannelEmitter.ts:21](https://github.com/imqueue/pg-pubsub/blob/5a2e0bf/src/PgChannelEmitter.ts#L21)*
+*Defined in [src/PgChannelEmitter.ts:21](https://github.com/imqueue/pg-pubsub/blob/64e183a/src/PgChannelEmitter.ts#L21)*
 
 **Parameters:**
 
