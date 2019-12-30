@@ -44,7 +44,7 @@ named channels.
 
 • **channel**(`payload`: [AnyJson](../globals#anyjson)): *void*
 
-*Defined in [src/types/events.ts:26](https://github.com/imqueue/pg-pubsub/blob/b0f70f1/src/types/events.ts#L26)*
+*Defined in [src/types/events.ts:26](https://github.com/imqueue/pg-pubsub/blob/6fde1ba/src/types/events.ts#L26)*
 
 Channel listener event, occurs whenever the listening channel gets a new
 payload message.
@@ -222,7 +222,7 @@ ___
 
 *Overrides void*
 
-*Defined in [src/PgChannelEmitter.ts:27](https://github.com/imqueue/pg-pubsub/blob/b0f70f1/src/PgChannelEmitter.ts#L27)*
+*Defined in [src/PgChannelEmitter.ts:27](https://github.com/imqueue/pg-pubsub/blob/6fde1ba/src/PgChannelEmitter.ts#L27)*
 
 Sets channel listener event handler
 
@@ -243,7 +243,7 @@ ___
 
 *Overrides void*
 
-*Defined in [src/PgChannelEmitter.ts:36](https://github.com/imqueue/pg-pubsub/blob/b0f70f1/src/PgChannelEmitter.ts#L36)*
+*Defined in [src/PgChannelEmitter.ts:36](https://github.com/imqueue/pg-pubsub/blob/6fde1ba/src/PgChannelEmitter.ts#L36)*
 
 Sets channel listener event handler which will be fired only one time
 
