@@ -1,15 +1,17 @@
-# @imqueue/pg-pubsub - v1.2.2
+# @imqueue/pg-pubsub - v1.2.3
 
 ## Index
 
 ### Classes
 
+* [NoLock](nolock)
 * [PgChannelEmitter](pgchannelemitter)
 * [PgIpLock](pgiplock)
 * [PgPubSub](pgpubsub)
 
 ### Interfaces
 
+* [AnyLock](anylock)
 * [AnyLogger](anylogger)
 * [JsonArray](jsonarray)
 * [JsonMap](jsonmap)
@@ -47,7 +49,7 @@
 
 Ƭ **AnyJson**: *boolean | number | string | null | [JsonArray](jsonarray) | [JsonMap](jsonmap.md)*
 
-*Defined in [src/types/AnyJson.ts:19](https://github.com/imqueue/pg-pubsub/blob/6fde1ba/src/types/AnyJson.ts#L19)*
+*Defined in [src/types/AnyJson.ts:19](https://github.com/imqueue/pg-pubsub/blob/094da70/src/types/AnyJson.ts#L19)*
 
 Represents any JSON-serializable value
 
@@ -57,7 +59,7 @@ Represents any JSON-serializable value
 
 • **ACQUIRE_INTERVAL**: *30000* = 30000
 
-*Defined in [src/constants.ts:21](https://github.com/imqueue/pg-pubsub/blob/6fde1ba/src/constants.ts#L21)*
+*Defined in [src/constants.ts:21](https://github.com/imqueue/pg-pubsub/blob/094da70/src/constants.ts#L21)*
 
 ___
 
@@ -65,7 +67,7 @@ ___
 
 • **IS_ONE_PROCESS**: *true* = true
 
-*Defined in [src/constants.ts:20](https://github.com/imqueue/pg-pubsub/blob/6fde1ba/src/constants.ts#L20)*
+*Defined in [src/constants.ts:20](https://github.com/imqueue/pg-pubsub/blob/094da70/src/constants.ts#L20)*
 
 ___
 
@@ -73,7 +75,7 @@ ___
 
 • **RETRY_DELAY**: *100* = 100
 
-*Defined in [src/constants.ts:18](https://github.com/imqueue/pg-pubsub/blob/6fde1ba/src/constants.ts#L18)*
+*Defined in [src/constants.ts:18](https://github.com/imqueue/pg-pubsub/blob/094da70/src/constants.ts#L18)*
 
 ___
 
@@ -81,7 +83,7 @@ ___
 
 • **RETRY_LIMIT**: *number* =  Infinity
 
-*Defined in [src/constants.ts:19](https://github.com/imqueue/pg-pubsub/blob/6fde1ba/src/constants.ts#L19)*
+*Defined in [src/constants.ts:19](https://github.com/imqueue/pg-pubsub/blob/094da70/src/constants.ts#L19)*
 
 ___
 
@@ -89,7 +91,7 @@ ___
 
 • **RX_LOCK_CHANNEL**: *RegExp* =  new RegExp(`^__${PgIpLock.name}__:`)
 
-*Defined in [src/PgIpLock.ts:344](https://github.com/imqueue/pg-pubsub/blob/6fde1ba/src/PgIpLock.ts#L344)*
+*Defined in [src/PgIpLock.ts:344](https://github.com/imqueue/pg-pubsub/blob/094da70/src/PgIpLock.ts#L344)*
 
 ___
 
@@ -97,7 +99,7 @@ ___
 
 • **SCHEMA_NAME**: *"pgip_lock"* = "pgip_lock"
 
-*Defined in [src/constants.ts:16](https://github.com/imqueue/pg-pubsub/blob/6fde1ba/src/constants.ts#L16)*
+*Defined in [src/constants.ts:16](https://github.com/imqueue/pg-pubsub/blob/094da70/src/constants.ts#L16)*
 
 ___
 
@@ -105,7 +107,7 @@ ___
 
 • **SHUTDOWN_TIMEOUT**: *500* = 500
 
-*Defined in [src/constants.ts:17](https://github.com/imqueue/pg-pubsub/blob/6fde1ba/src/constants.ts#L17)*
+*Defined in [src/constants.ts:17](https://github.com/imqueue/pg-pubsub/blob/094da70/src/constants.ts#L17)*
 
 ___
 
@@ -113,7 +115,7 @@ ___
 
 • **timer**: *any*
 
-*Defined in [src/PgIpLock.ts:346](https://github.com/imqueue/pg-pubsub/blob/6fde1ba/src/PgIpLock.ts#L346)*
+*Defined in [src/PgIpLock.ts:346](https://github.com/imqueue/pg-pubsub/blob/094da70/src/PgIpLock.ts#L346)*
 
 ## Functions
 
@@ -121,7 +123,7 @@ ___
 
 ▸ **pack**(`input`: [AnyJson](globals#anyjson), `logger?`: [AnyLogger](anylogger.md), `pretty`: boolean): *string*
 
-*Defined in [src/helpers.ts:27](https://github.com/imqueue/pg-pubsub/blob/6fde1ba/src/helpers.ts#L27)*
+*Defined in [src/helpers.ts:27](https://github.com/imqueue/pg-pubsub/blob/094da70/src/helpers.ts#L27)*
 
 Serializes given input object to JSON string. On error will return
 serialized null value
@@ -142,7 +144,7 @@ ___
 
 ▸ **terminate**(): *Promise‹void›*
 
-*Defined in [src/PgIpLock.ts:351](https://github.com/imqueue/pg-pubsub/blob/6fde1ba/src/PgIpLock.ts#L351)*
+*Defined in [src/PgIpLock.ts:351](https://github.com/imqueue/pg-pubsub/blob/094da70/src/PgIpLock.ts#L351)*
 
 Performs graceful shutdown of running process releasing all instantiated
 locks and properly destroy all their instances.
@@ -155,7 +157,7 @@ ___
 
 ▸ **unpack**(`input?`: undefined | string, `logger?`: [AnyLogger](anylogger)): *[AnyJson](globals.md#anyjson)*
 
-*Defined in [src/helpers.ts:57](https://github.com/imqueue/pg-pubsub/blob/6fde1ba/src/helpers.ts#L57)*
+*Defined in [src/helpers.ts:57](https://github.com/imqueue/pg-pubsub/blob/094da70/src/helpers.ts#L57)*
 
 Deserializes given input JSON string to corresponding JSON value object.
 On error will return empty object
@@ -175,7 +177,7 @@ Name | Type | Description |
 
 ### ▪ **DefaultOptions**: *object*
 
-*Defined in [src/types/PgPubSubOptions.ts:87](https://github.com/imqueue/pg-pubsub/blob/6fde1ba/src/types/PgPubSubOptions.ts#L87)*
+*Defined in [src/types/PgPubSubOptions.ts:87](https://github.com/imqueue/pg-pubsub/blob/094da70/src/types/PgPubSubOptions.ts#L87)*
 
 Hard-coded pre-set of PgPubSubOptions
 
@@ -187,22 +189,22 @@ Hard-coded pre-set of PgPubSubOptions
 
 • **acquireInterval**: *number* =  ACQUIRE_INTERVAL
 
-*Defined in [src/types/PgPubSubOptions.ts:91](https://github.com/imqueue/pg-pubsub/blob/6fde1ba/src/types/PgPubSubOptions.ts#L91)*
+*Defined in [src/types/PgPubSubOptions.ts:91](https://github.com/imqueue/pg-pubsub/blob/094da70/src/types/PgPubSubOptions.ts#L91)*
 
 ###  retryDelay
 
 • **retryDelay**: *number* =  RETRY_DELAY
 
-*Defined in [src/types/PgPubSubOptions.ts:89](https://github.com/imqueue/pg-pubsub/blob/6fde1ba/src/types/PgPubSubOptions.ts#L89)*
+*Defined in [src/types/PgPubSubOptions.ts:89](https://github.com/imqueue/pg-pubsub/blob/094da70/src/types/PgPubSubOptions.ts#L89)*
 
 ###  retryLimit
 
 • **retryLimit**: *number* =  RETRY_LIMIT
 
-*Defined in [src/types/PgPubSubOptions.ts:88](https://github.com/imqueue/pg-pubsub/blob/6fde1ba/src/types/PgPubSubOptions.ts#L88)*
+*Defined in [src/types/PgPubSubOptions.ts:88](https://github.com/imqueue/pg-pubsub/blob/094da70/src/types/PgPubSubOptions.ts#L88)*
 
 ###  singleListener
 
 • **singleListener**: *true* =  IS_ONE_PROCESS
 
-*Defined in [src/types/PgPubSubOptions.ts:90](https://github.com/imqueue/pg-pubsub/blob/6fde1ba/src/types/PgPubSubOptions.ts#L90)*
+*Defined in [src/types/PgPubSubOptions.ts:90](https://github.com/imqueue/pg-pubsub/blob/094da70/src/types/PgPubSubOptions.ts#L90)*
