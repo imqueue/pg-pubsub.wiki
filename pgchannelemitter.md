@@ -11,6 +11,10 @@ named channels.
 
 ## Index
 
+### Events
+
+* [channel](pgchannelemitter#channel)
+
 ### Properties
 
 * [defaultMaxListeners](pgchannelemitter#static-defaultmaxlisteners)
@@ -33,6 +37,27 @@ named channels.
 * [removeListener](pgchannelemitter#removelistener)
 * [setMaxListeners](pgchannelemitter#setmaxlisteners)
 * [listenerCount](pgchannelemitter#static-listenercount)
+
+## Events
+
+###  channel
+
+• **channel**(`payload`: [AnyJson](../globals#anyjson)): *void*
+
+*Defined in [src/types/events.ts:26](https://github.com/imqueue/pg-pubsub/blob/1d0e219/src/types/events.ts#L26)*
+
+Channel listener event, occurs whenever the listening channel gets a new
+payload message.
+
+**`asmemberof`** PgChannelEmitter
+
+**Parameters:**
+
+Name | Type | Description |
+------ | ------ | ------ |
+`payload` | [AnyJson](../globals#anyjson) | event payload  |
+
+**Returns:** *void*
 
 ## Properties
 
@@ -193,18 +218,20 @@ ___
 
 ###  on
 
-▸ **on**(`event`: string, `listener`: [ChannelListener](../globals#channellistener)): *this*
+▸ **on**(`channelName`: string, `listener`: [channel](pgchannelemitter#channel)): *this*
 
 *Overrides void*
 
-*Defined in [src/PgChannelEmitter.ts:20](https://github.com/imqueue/pg-pubsub/blob/597347b/src/PgChannelEmitter.ts#L20)*
+*Defined in [src/PgChannelEmitter.ts:27](https://github.com/imqueue/pg-pubsub/blob/1d0e219/src/PgChannelEmitter.ts#L27)*
+
+Sets channel listener event handler
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`event` | string |
-`listener` | [ChannelListener](../globals#channellistener) |
+Name | Type | Description |
+------ | ------ | ------ |
+`channelName` | string | channel name to listen |
+`listener` | [channel](pgchannelemitter#channel) | channel event handler |
 
 **Returns:** *this*
 
@@ -212,18 +239,20 @@ ___
 
 ###  once
 
-▸ **once**(`event`: string, `listener`: [ChannelListener](../globals#channellistener)): *this*
+▸ **once**(`channelName`: string, `listener`: [channel](pgchannelemitter#channel)): *this*
 
 *Overrides void*
 
-*Defined in [src/PgChannelEmitter.ts:21](https://github.com/imqueue/pg-pubsub/blob/597347b/src/PgChannelEmitter.ts#L21)*
+*Defined in [src/PgChannelEmitter.ts:36](https://github.com/imqueue/pg-pubsub/blob/1d0e219/src/PgChannelEmitter.ts#L36)*
+
+Sets channel listener event handler which will be fired only one time
 
 **Parameters:**
 
-Name | Type |
------- | ------ |
-`event` | string |
-`listener` | [ChannelListener](../globals#channellistener) |
+Name | Type | Description |
+------ | ------ | ------ |
+`channelName` | string | channel name to listen |
+`listener` | [channel](pgchannelemitter#channel) | channel event handler |
 
 **Returns:** *this*
 

@@ -73,7 +73,7 @@ Name | Type |
 
 • **appName**: *string*
 
-*Defined in [src/types/PgClient.ts:22](https://github.com/imqueue/pg-pubsub/blob/597347b/src/types/PgClient.ts#L22)*
+*Defined in [src/types/PgClient.ts:22](https://github.com/imqueue/pg-pubsub/blob/1d0e219/src/types/PgClient.ts#L22)*
 
 ___
 

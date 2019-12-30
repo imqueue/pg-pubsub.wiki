@@ -77,6 +77,18 @@ messages...
 
 * [constructor](pgpubsub#constructor)
 
+### Events
+
+* [close](pgpubsub#close)
+* [connect](pgpubsub#connect)
+* [end](pgpubsub#end)
+* [error](pgpubsub#error)
+* [listen](pgpubsub#listen)
+* [message](pgpubsub#message)
+* [notify](pgpubsub#notify)
+* [reconnect](pgpubsub#reconnect)
+* [unlisten](pgpubsub#unlisten)
+
 ### Properties
 
 * [channels](pgpubsub#channels)
@@ -97,6 +109,7 @@ messages...
 * [eventNames](pgpubsub#eventnames)
 * [getMaxListeners](pgpubsub#getmaxlisteners)
 * [inactiveChannels](pgpubsub#inactivechannels)
+* [isActive](pgpubsub#isactive)
 * [listen](pgpubsub#listen)
 * [listenerCount](pgpubsub#listenercount)
 * [listeners](pgpubsub#listeners)
@@ -120,7 +133,7 @@ messages...
 
 \+ **new PgPubSub**(`options`: Partial‹[PgPubSubOptions](../pgpubsuboptions)›, `logger`: [AnyLogger](../anylogger.md)): *[PgPubSub](pgpubsub.md)*
 
-*Defined in [src/PgPubSub.ts:128](https://github.com/imqueue/pg-pubsub/blob/597347b/src/PgPubSub.ts#L128)*
+*Defined in [src/PgPubSub.ts:297](https://github.com/imqueue/pg-pubsub/blob/1d0e219/src/PgPubSub.ts#L297)*
 
 **`constructor`** 
 
@@ -133,13 +146,186 @@ Name | Type | Default | Description |
 
 **Returns:** *[PgPubSub](pgpubsub)*
 
+## Events
+
+###  close
+
+• **close**(): *void*
+
+*Defined in [src/types/events.ts:54](https://github.com/imqueue/pg-pubsub/blob/1d0e219/src/types/events.ts#L54)*
+
+`'close'` event, occurs each time connection closed. Differs from `'end'`
+event, because `'end'` event may occur many times during re-connectable
+connection process, but `'close'` event states that connection was
+safely programmatically closed and further re-connections won't happen.
+
+**`asmemberof`** PgPubSub
+
+**Returns:** *void*
+
+___
+
+###  connect
+
+• **connect**(): *void*
+
+*Defined in [src/types/events.ts:43](https://github.com/imqueue/pg-pubsub/blob/1d0e219/src/types/events.ts#L43)*
+
+`'connect'` event, occurs each time database connection is established.
+
+**`asmemberof`** PgPubSub
+
+**Returns:** *void*
+
+___
+
+###  end
+
+• **end**(): *void*
+
+*Defined in [src/types/events.ts:35](https://github.com/imqueue/pg-pubsub/blob/1d0e219/src/types/events.ts#L35)*
+
+`'end'` event, occurs whenever pg connection ends, so, literally it's simply
+proxy to `'end'` event from `pg.Client`
+
+**`asmemberof`** PgPubSub
+
+**Returns:** *void*
+
+___
+
+###  error
+
+• **error**(`err`: Error): *void*
+
+*Defined in [src/types/events.ts:81](https://github.com/imqueue/pg-pubsub/blob/1d0e219/src/types/events.ts#L81)*
+
+`'error'` event occurs each time connection error is happened
+
+**`asmemberof`** PgPubSub
+
+**Parameters:**
+
+Name | Type | Description |
+------ | ------ | ------ |
+`err` | Error | error occured during connection  |
+
+**Returns:** *void*
+
+___
+
+###  listen
+
+• **listen**(`channels`: string[]): *void*
+
+*Defined in [src/types/events.ts:63](https://github.com/imqueue/pg-pubsub/blob/1d0e219/src/types/events.ts#L63)*
+
+`'listen'` event occurs each time channel starts being listening
+
+**`asmemberof`** PgPubSub
+
+**Parameters:**
+
+Name | Type | Description |
+------ | ------ | ------ |
+`channels` | string[] | list of channels being started listening  |
+
+**Returns:** *void*
+
+___
+
+###  message
+
+• **message**(`channel`: string, `payload`: [AnyJson](../globals#anyjson)): *void*
+
+*Defined in [src/types/events.ts:104](https://github.com/imqueue/pg-pubsub/blob/1d0e219/src/types/events.ts#L104)*
+
+`'message'` event occurs each time database connection gets notification
+to any listening channel. Fired before channel event emitted.
+
+**`asmemberof`** PgPubSub
+
+**Parameters:**
+
+Name | Type | Description |
+------ | ------ | ------ |
+`channel` | string | channel to which notification corresponding to |
+`payload` | [AnyJson](../globals#anyjson) | notification message payload  |
+
+**Returns:** *void*
+
+___
+
+###  notify
+
+• **notify**(`channel`: string, `payload`: [AnyJson](../globals#anyjson)): *void*
+
+*Defined in [src/types/events.ts:115](https://github.com/imqueue/pg-pubsub/blob/1d0e219/src/types/events.ts#L115)*
+
+`'notify'` event occurs each time new message has been published to a
+particular channel. Occurs right after database NOTIFY command succeeded.
+
+**`asmemberof`** PgPubSub
+
+**Parameters:**
+
+Name | Type | Description |
+------ | ------ | ------ |
+`channel` | string | channel to which notification was sent |
+`payload` | [AnyJson](../globals#anyjson) | notification message payload  |
+
+**Returns:** *void*
+
+___
+
+###  reconnect
+
+• **reconnect**(`retries`: number): *void*
+
+*Defined in [src/types/events.ts:93](https://github.com/imqueue/pg-pubsub/blob/1d0e219/src/types/events.ts#L93)*
+
+`'reconnect'` event occurs each time, when the connection is successfully
+established after connection retry. It is followed by a corresponding
+`'connect'` event, but after all possible channel locks finished their
+attempts to be re-acquired.
+
+**`asmemberof`** PgPubSub
+
+**Parameters:**
+
+Name | Type | Description |
+------ | ------ | ------ |
+`retries` | number | number of retries made before re-connect succeeded  |
+
+**Returns:** *void*
+
+___
+
+###  unlisten
+
+• **unlisten**(`channels`: string[]): *void*
+
+*Defined in [src/types/events.ts:72](https://github.com/imqueue/pg-pubsub/blob/1d0e219/src/types/events.ts#L72)*
+
+`'unlisten'` event occurs each time channel ends being listening
+
+**`asmemberof`** PgPubSub
+
+**Parameters:**
+
+Name | Type | Description |
+------ | ------ | ------ |
+`channels` | string[] | list of channels being stopped listening  |
+
+**Returns:** *void*
+
 ## Properties
 
 ###  channels
 
 • **channels**: *[PgChannelEmitter](pgchannelemitter)* =  new PgChannelEmitter()
 
-*Defined in [src/PgPubSub.ts:125](https://github.com/imqueue/pg-pubsub/blob/597347b/src/PgPubSub.ts#L125)*
+*Defined in [src/PgPubSub.ts:294](https://github.com/imqueue/pg-pubsub/blob/1d0e219/src/PgPubSub.ts#L294)*
 
 ___
 
@@ -147,7 +333,7 @@ ___
 
 • **logger**: *[AnyLogger](../anylogger)*
 
-*Defined in [src/PgPubSub.ts:137](https://github.com/imqueue/pg-pubsub/blob/597347b/src/PgPubSub.ts#L137)*
+*Defined in [src/PgPubSub.ts:306](https://github.com/imqueue/pg-pubsub/blob/1d0e219/src/PgPubSub.ts#L306)*
 
 logger
 
@@ -157,7 +343,7 @@ ___
 
 • **options**: *[PgPubSubOptions](../pgpubsuboptions)*
 
-*Defined in [src/PgPubSub.ts:124](https://github.com/imqueue/pg-pubsub/blob/597347b/src/PgPubSub.ts#L124)*
+*Defined in [src/PgPubSub.ts:293](https://github.com/imqueue/pg-pubsub/blob/1d0e219/src/PgPubSub.ts#L293)*
 
 ___
 
@@ -165,7 +351,7 @@ ___
 
 • **pgClient**: *[PgClient](../pgclient)*
 
-*Defined in [src/PgPubSub.ts:123](https://github.com/imqueue/pg-pubsub/blob/597347b/src/PgPubSub.ts#L123)*
+*Defined in [src/PgPubSub.ts:292](https://github.com/imqueue/pg-pubsub/blob/1d0e219/src/PgPubSub.ts#L292)*
 
 ___
 
@@ -183,7 +369,7 @@ Defined in node_modules/@types/node/events.d.ts:19
 
 ▸ **activeChannels**(): *string[]*
 
-*Defined in [src/PgPubSub.ts:262](https://github.com/imqueue/pg-pubsub/blob/597347b/src/PgPubSub.ts#L262)*
+*Defined in [src/PgPubSub.ts:433](https://github.com/imqueue/pg-pubsub/blob/1d0e219/src/PgPubSub.ts#L433)*
 
 Returns list of all active subscribed channels
 
@@ -223,7 +409,7 @@ ___
 
 ▸ **allChannels**(): *string[]*
 
-*Defined in [src/PgPubSub.ts:286](https://github.com/imqueue/pg-pubsub/blob/597347b/src/PgPubSub.ts#L286)*
+*Defined in [src/PgPubSub.ts:457](https://github.com/imqueue/pg-pubsub/blob/1d0e219/src/PgPubSub.ts#L457)*
 
 Returns list of all known channels, despite the fact they are listening
 (active) or not (inactive).
@@ -236,7 +422,7 @@ ___
 
 ▸ **close**(): *Promise‹void›*
 
-*Defined in [src/PgPubSub.ts:172](https://github.com/imqueue/pg-pubsub/blob/597347b/src/PgPubSub.ts#L172)*
+*Defined in [src/PgPubSub.ts:341](https://github.com/imqueue/pg-pubsub/blob/1d0e219/src/PgPubSub.ts#L341)*
 
 Safely closes this database connection
 
@@ -248,7 +434,7 @@ ___
 
 ▸ **connect**(): *Promise‹void›*
 
-*Defined in [src/PgPubSub.ts:157](https://github.com/imqueue/pg-pubsub/blob/597347b/src/PgPubSub.ts#L157)*
+*Defined in [src/PgPubSub.ts:326](https://github.com/imqueue/pg-pubsub/blob/1d0e219/src/PgPubSub.ts#L326)*
 
 Establishes re-connectable database connection
 
@@ -260,7 +446,7 @@ ___
 
 ▸ **destroy**(): *Promise‹void›*
 
-*Defined in [src/PgPubSub.ts:299](https://github.com/imqueue/pg-pubsub/blob/597347b/src/PgPubSub.ts#L299)*
+*Defined in [src/PgPubSub.ts:487](https://github.com/imqueue/pg-pubsub/blob/1d0e219/src/PgPubSub.ts#L487)*
 
 Destroys this object properly, destroying all locks,
 closing all connections and removing all event listeners to avoid
@@ -325,7 +511,7 @@ ___
 
 ▸ **inactiveChannels**(): *string[]*
 
-*Defined in [src/PgPubSub.ts:274](https://github.com/imqueue/pg-pubsub/blob/597347b/src/PgPubSub.ts#L274)*
+*Defined in [src/PgPubSub.ts:445](https://github.com/imqueue/pg-pubsub/blob/1d0e219/src/PgPubSub.ts#L445)*
 
 Returns list of all inactive channels (those which are known, but
 not actively listening at a time)
@@ -334,11 +520,32 @@ not actively listening at a time)
 
 ___
 
+###  isActive
+
+▸ **isActive**(`channel?`: undefined | string): *boolean*
+
+*Defined in [src/PgPubSub.ts:470](https://github.com/imqueue/pg-pubsub/blob/1d0e219/src/PgPubSub.ts#L470)*
+
+If channel argument passed will return true if channel is in active
+state (listening by this pub/sub), false - otherwise. If channel is
+not specified - will return true if there is at least one active channel
+listened by this pub/sub, false - otherwise.
+
+**Parameters:**
+
+Name | Type |
+------ | ------ |
+`channel?` | undefined &#124; string |
+
+**Returns:** *boolean*
+
+___
+
 ###  listen
 
 ▸ **listen**(`channel`: string): *Promise‹void›*
 
-*Defined in [src/PgPubSub.ts:187](https://github.com/imqueue/pg-pubsub/blob/597347b/src/PgPubSub.ts#L187)*
+*Defined in [src/PgPubSub.ts:356](https://github.com/imqueue/pg-pubsub/blob/1d0e219/src/PgPubSub.ts#L356)*
 
 Starts listening given channel. If singleListener option is set to
 true, it guarantees that only one process would be able to listen
@@ -398,7 +605,7 @@ ___
 
 ▸ **notify**(`channel`: string, `payload`: [AnyJson](../globals#anyjson)): *Promise‹void›*
 
-*Defined in [src/PgPubSub.ts:251](https://github.com/imqueue/pg-pubsub/blob/597347b/src/PgPubSub.ts#L251)*
+*Defined in [src/PgPubSub.ts:420](https://github.com/imqueue/pg-pubsub/blob/1d0e219/src/PgPubSub.ts#L420)*
 
 Performs NOTIFY to a given chanel with a given payload to all
 listening subscribers
@@ -444,93 +651,184 @@ ___
 
 ###  on
 
-▸ **on**(`event`: "end" | "connect" | "close", `listener`: [VoidListener](../globals#voidlistener)): *this*
+▸ **on**(`event`: "end", `listener`: [end](pgpubsub#end)): *this*
 
 *Overrides void*
 
-*Defined in [src/PgPubSub.ts:41](https://github.com/imqueue/pg-pubsub/blob/597347b/src/PgPubSub.ts#L41)*
+*Defined in [src/PgPubSub.ts:52](https://github.com/imqueue/pg-pubsub/blob/1d0e219/src/PgPubSub.ts#L52)*
+
+Sets `'end'` event handler
 
 **Parameters:**
 
 Name | Type |
 ------ | ------ |
-`event` | "end" &#124; "connect" &#124; "close" |
-`listener` | [VoidListener](../globals#voidlistener) |
+`event` | "end" |
+`listener` | [end](pgpubsub#end) |
 
 **Returns:** *this*
 
-▸ **on**(`event`: "listen" | "unlisten", `listener`: [ChannelsListener](../globals#channelslistener)): *this*
+▸ **on**(`event`: "connect", `listener`: [connect](pgpubsub#connect)): *this*
 
 *Overrides void*
 
-*Defined in [src/PgPubSub.ts:42](https://github.com/imqueue/pg-pubsub/blob/597347b/src/PgPubSub.ts#L42)*
+*Defined in [src/PgPubSub.ts:61](https://github.com/imqueue/pg-pubsub/blob/1d0e219/src/PgPubSub.ts#L61)*
+
+Sets `'connect'` event handler
 
 **Parameters:**
 
 Name | Type |
 ------ | ------ |
-`event` | "listen" &#124; "unlisten" |
-`listener` | [ChannelsListener](../globals#channelslistener) |
+`event` | "connect" |
+`listener` | [connect](pgpubsub#connect) |
 
 **Returns:** *this*
 
-▸ **on**(`event`: "error", `listener`: [ErrorListener](../globals#errorlistener)): *this*
+▸ **on**(`event`: "close", `listener`: [close](pgpubsub#close)): *this*
 
 *Overrides void*
 
-*Defined in [src/PgPubSub.ts:43](https://github.com/imqueue/pg-pubsub/blob/597347b/src/PgPubSub.ts#L43)*
+*Defined in [src/PgPubSub.ts:70](https://github.com/imqueue/pg-pubsub/blob/1d0e219/src/PgPubSub.ts#L70)*
+
+Sets `'close'` event handler
+
+**Parameters:**
+
+Name | Type |
+------ | ------ |
+`event` | "close" |
+`listener` | [close](pgpubsub#close) |
+
+**Returns:** *this*
+
+▸ **on**(`event`: "listen", `listener`: [listen](pgpubsub#listen)): *this*
+
+*Overrides void*
+
+*Defined in [src/PgPubSub.ts:79](https://github.com/imqueue/pg-pubsub/blob/1d0e219/src/PgPubSub.ts#L79)*
+
+Sets `'listen'` event handler
+
+**Parameters:**
+
+Name | Type |
+------ | ------ |
+`event` | "listen" |
+`listener` | [listen](pgpubsub#listen) |
+
+**Returns:** *this*
+
+▸ **on**(`event`: "unlisten", `listener`: [unlisten](pgpubsub#unlisten)): *this*
+
+*Overrides void*
+
+*Defined in [src/PgPubSub.ts:88](https://github.com/imqueue/pg-pubsub/blob/1d0e219/src/PgPubSub.ts#L88)*
+
+Sets `'unlisten'` event handler
+
+**Parameters:**
+
+Name | Type |
+------ | ------ |
+`event` | "unlisten" |
+`listener` | [unlisten](pgpubsub#unlisten) |
+
+**Returns:** *this*
+
+▸ **on**(`event`: "error", `listener`: [error](pgpubsub#error)): *this*
+
+*Overrides void*
+
+*Defined in [src/PgPubSub.ts:97](https://github.com/imqueue/pg-pubsub/blob/1d0e219/src/PgPubSub.ts#L97)*
+
+Sets `'error'` event handler
 
 **Parameters:**
 
 Name | Type |
 ------ | ------ |
 `event` | "error" |
-`listener` | [ErrorListener](../globals#errorlistener) |
+`listener` | [error](pgpubsub#error) |
 
 **Returns:** *this*
 
-▸ **on**(`event`: "reconnect", `listener`: [ReconnectListener](../globals#reconnectlistener)): *this*
+▸ **on**(`event`: "reconnect", `listener`: [reconnect](pgpubsub#reconnect)): *this*
 
 *Overrides void*
 
-*Defined in [src/PgPubSub.ts:44](https://github.com/imqueue/pg-pubsub/blob/597347b/src/PgPubSub.ts#L44)*
+*Defined in [src/PgPubSub.ts:106](https://github.com/imqueue/pg-pubsub/blob/1d0e219/src/PgPubSub.ts#L106)*
+
+Sets `'reconnect'` event handler
 
 **Parameters:**
 
 Name | Type |
 ------ | ------ |
 `event` | "reconnect" |
-`listener` | [ReconnectListener](../globals#reconnectlistener) |
+`listener` | [reconnect](pgpubsub#reconnect) |
 
 **Returns:** *this*
 
-▸ **on**(`event`: "message", `listener`: [MessageListener](../globals#messagelistener)): *this*
+▸ **on**(`event`: "message", `listener`: [message](pgpubsub#message)): *this*
 
 *Overrides void*
 
-*Defined in [src/PgPubSub.ts:45](https://github.com/imqueue/pg-pubsub/blob/597347b/src/PgPubSub.ts#L45)*
+*Defined in [src/PgPubSub.ts:115](https://github.com/imqueue/pg-pubsub/blob/1d0e219/src/PgPubSub.ts#L115)*
+
+Sets `'message'` event handler
 
 **Parameters:**
 
 Name | Type |
 ------ | ------ |
 `event` | "message" |
-`listener` | [MessageListener](../globals#messagelistener) |
+`listener` | [message](pgpubsub#message) |
 
 **Returns:** *this*
 
-▸ **on**(`event`: string | symbol, `listener`: [AnyListener](../globals#anylistener)): *this*
+▸ **on**(`event`: "notify", `listener`: [notify](pgpubsub#notify)): *this*
 
 *Overrides void*
 
-*Defined in [src/PgPubSub.ts:46](https://github.com/imqueue/pg-pubsub/blob/597347b/src/PgPubSub.ts#L46)*
+*Defined in [src/PgPubSub.ts:124](https://github.com/imqueue/pg-pubsub/blob/1d0e219/src/PgPubSub.ts#L124)*
+
+Sets `'notify'` event handler
 
 **Parameters:**
 
 Name | Type |
 ------ | ------ |
-`event` | string &#124; symbol |
-`listener` | [AnyListener](../globals#anylistener) |
+`event` | "notify" |
+`listener` | [notify](pgpubsub#notify) |
+
+**Returns:** *this*
+
+▸ **on**(`event`: string | symbol, `listener`: function): *this*
+
+*Overrides void*
+
+*Defined in [src/PgPubSub.ts:132](https://github.com/imqueue/pg-pubsub/blob/1d0e219/src/PgPubSub.ts#L132)*
+
+Sets any unknown or user-defined event handler
+
+**Parameters:**
+
+▪ **event**: *string | symbol*
+
+event name
+
+▪ **listener**: *function*
+
+event handler
+
+▸ (...`args`: any[]): *void*
+
+**Parameters:**
+
+Name | Type |
+------ | ------ |
+`...args` | any[] |
 
 **Returns:** *this*
 
@@ -538,93 +836,185 @@ ___
 
 ###  once
 
-▸ **once**(`event`: "end" | "connect" | "close", `listener`: [VoidListener](../globals#voidlistener)): *this*
+▸ **once**(`event`: "end", `listener`: [end](pgpubsub#end)): *this*
 
 *Overrides void*
 
-*Defined in [src/PgPubSub.ts:48](https://github.com/imqueue/pg-pubsub/blob/597347b/src/PgPubSub.ts#L48)*
+*Defined in [src/PgPubSub.ts:141](https://github.com/imqueue/pg-pubsub/blob/1d0e219/src/PgPubSub.ts#L141)*
+
+Sets `'end'` event handler, which fired only one single time
 
 **Parameters:**
 
 Name | Type |
 ------ | ------ |
-`event` | "end" &#124; "connect" &#124; "close" |
-`listener` | [VoidListener](../globals#voidlistener) |
+`event` | "end" |
+`listener` | [end](pgpubsub#end) |
 
 **Returns:** *this*
 
-▸ **once**(`event`: "listen" | "unlisten", `listener`: [ChannelsListener](../globals#channelslistener)): *this*
+▸ **once**(`event`: "connect", `listener`: [connect](pgpubsub#connect)): *this*
 
 *Overrides void*
 
-*Defined in [src/PgPubSub.ts:49](https://github.com/imqueue/pg-pubsub/blob/597347b/src/PgPubSub.ts#L49)*
+*Defined in [src/PgPubSub.ts:150](https://github.com/imqueue/pg-pubsub/blob/1d0e219/src/PgPubSub.ts#L150)*
+
+Sets `'connect'` event handler, which fired only one single time
 
 **Parameters:**
 
 Name | Type |
 ------ | ------ |
-`event` | "listen" &#124; "unlisten" |
-`listener` | [ChannelsListener](../globals#channelslistener) |
+`event` | "connect" |
+`listener` | [connect](pgpubsub#connect) |
 
 **Returns:** *this*
 
-▸ **once**(`event`: "error", `listener`: [ErrorListener](../globals#errorlistener)): *this*
+▸ **once**(`event`: "close", `listener`: [close](pgpubsub#close)): *this*
 
 *Overrides void*
 
-*Defined in [src/PgPubSub.ts:50](https://github.com/imqueue/pg-pubsub/blob/597347b/src/PgPubSub.ts#L50)*
+*Defined in [src/PgPubSub.ts:159](https://github.com/imqueue/pg-pubsub/blob/1d0e219/src/PgPubSub.ts#L159)*
+
+Sets `'close'` event handler, which fired only one single time
+
+**Parameters:**
+
+Name | Type |
+------ | ------ |
+`event` | "close" |
+`listener` | [close](pgpubsub#close) |
+
+**Returns:** *this*
+
+▸ **once**(`event`: "listen", `listener`: [listen](pgpubsub#listen)): *this*
+
+*Overrides void*
+
+*Defined in [src/PgPubSub.ts:168](https://github.com/imqueue/pg-pubsub/blob/1d0e219/src/PgPubSub.ts#L168)*
+
+Sets `'listen'` event handler, which fired only one single time
+
+**Parameters:**
+
+Name | Type |
+------ | ------ |
+`event` | "listen" |
+`listener` | [listen](pgpubsub#listen) |
+
+**Returns:** *this*
+
+▸ **once**(`event`: "unlisten", `listener`: [unlisten](pgpubsub#unlisten)): *this*
+
+*Overrides void*
+
+*Defined in [src/PgPubSub.ts:177](https://github.com/imqueue/pg-pubsub/blob/1d0e219/src/PgPubSub.ts#L177)*
+
+Sets `'unlisten'` event handler, which fired only one single time
+
+**Parameters:**
+
+Name | Type |
+------ | ------ |
+`event` | "unlisten" |
+`listener` | [unlisten](pgpubsub#unlisten) |
+
+**Returns:** *this*
+
+▸ **once**(`event`: "error", `listener`: [error](pgpubsub#error)): *this*
+
+*Overrides void*
+
+*Defined in [src/PgPubSub.ts:186](https://github.com/imqueue/pg-pubsub/blob/1d0e219/src/PgPubSub.ts#L186)*
+
+Sets `'error'` event handler, which fired only one single time
 
 **Parameters:**
 
 Name | Type |
 ------ | ------ |
 `event` | "error" |
-`listener` | [ErrorListener](../globals#errorlistener) |
+`listener` | [error](pgpubsub#error) |
 
 **Returns:** *this*
 
-▸ **once**(`event`: "reconnect", `listener`: [ReconnectListener](../globals#reconnectlistener)): *this*
+▸ **once**(`event`: "reconnect", `listener`: [reconnect](pgpubsub#reconnect)): *this*
 
 *Overrides void*
 
-*Defined in [src/PgPubSub.ts:51](https://github.com/imqueue/pg-pubsub/blob/597347b/src/PgPubSub.ts#L51)*
+*Defined in [src/PgPubSub.ts:195](https://github.com/imqueue/pg-pubsub/blob/1d0e219/src/PgPubSub.ts#L195)*
+
+Sets `'reconnect'` event handler, which fired only one single time
 
 **Parameters:**
 
 Name | Type |
 ------ | ------ |
 `event` | "reconnect" |
-`listener` | [ReconnectListener](../globals#reconnectlistener) |
+`listener` | [reconnect](pgpubsub#reconnect) |
 
 **Returns:** *this*
 
-▸ **once**(`event`: "message", `listener`: [MessageListener](../globals#messagelistener)): *this*
+▸ **once**(`event`: "message", `listener`: [message](pgpubsub#message)): *this*
 
 *Overrides void*
 
-*Defined in [src/PgPubSub.ts:52](https://github.com/imqueue/pg-pubsub/blob/597347b/src/PgPubSub.ts#L52)*
+*Defined in [src/PgPubSub.ts:204](https://github.com/imqueue/pg-pubsub/blob/1d0e219/src/PgPubSub.ts#L204)*
+
+Sets `'message'` event handler, which fired only one single time
 
 **Parameters:**
 
 Name | Type |
 ------ | ------ |
 `event` | "message" |
-`listener` | [MessageListener](../globals#messagelistener) |
+`listener` | [message](pgpubsub#message) |
 
 **Returns:** *this*
 
-▸ **once**(`event`: string | symbol, `listener`: [AnyListener](../globals#anylistener)): *this*
+▸ **once**(`event`: "notify", `listener`: [notify](pgpubsub#notify)): *this*
 
 *Overrides void*
 
-*Defined in [src/PgPubSub.ts:53](https://github.com/imqueue/pg-pubsub/blob/597347b/src/PgPubSub.ts#L53)*
+*Defined in [src/PgPubSub.ts:213](https://github.com/imqueue/pg-pubsub/blob/1d0e219/src/PgPubSub.ts#L213)*
+
+Sets `'notify'` event handler, which fired only one single time
 
 **Parameters:**
 
 Name | Type |
 ------ | ------ |
-`event` | string &#124; symbol |
-`listener` | [AnyListener](../globals#anylistener) |
+`event` | "notify" |
+`listener` | [notify](pgpubsub#notify) |
+
+**Returns:** *this*
+
+▸ **once**(`event`: string | symbol, `listener`: function): *this*
+
+*Overrides void*
+
+*Defined in [src/PgPubSub.ts:222](https://github.com/imqueue/pg-pubsub/blob/1d0e219/src/PgPubSub.ts#L222)*
+
+Sets any unknown or user-defined event handler, which would fire only
+one single time
+
+**Parameters:**
+
+▪ **event**: *string | symbol*
+
+event name
+
+▪ **listener**: *function*
+
+event handler
+
+▸ (...`args`: any[]): *void*
+
+**Parameters:**
+
+Name | Type |
+------ | ------ |
+`...args` | any[] |
 
 **Returns:** *this*
 
@@ -778,7 +1168,7 @@ ___
 
 ▸ **unlisten**(`channel`: string): *Promise‹void›*
 
-*Defined in [src/PgPubSub.ts:210](https://github.com/imqueue/pg-pubsub/blob/597347b/src/PgPubSub.ts#L210)*
+*Defined in [src/PgPubSub.ts:379](https://github.com/imqueue/pg-pubsub/blob/1d0e219/src/PgPubSub.ts#L379)*
 
 Stops listening of the given chanel, and, if singleListener option is
 set to true - will release an acquired lock (if it was settled).
@@ -797,7 +1187,7 @@ ___
 
 ▸ **unlistenAll**(): *Promise‹void›*
 
-*Defined in [src/PgPubSub.ts:229](https://github.com/imqueue/pg-pubsub/blob/597347b/src/PgPubSub.ts#L229)*
+*Defined in [src/PgPubSub.ts:398](https://github.com/imqueue/pg-pubsub/blob/1d0e219/src/PgPubSub.ts#L398)*
 
 Stops listening all connected channels, and, if singleListener option
 is set to true - will release all acquired locks (if any was settled).
