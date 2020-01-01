@@ -1,4 +1,4 @@
-# single-listener - v1.0.0
+# @imqueue/pg-pubsub - v1.3.1
 
 ## Index
 
@@ -26,7 +26,6 @@
 ### Variables
 
 * [ACQUIRE_INTERVAL](globals#const-acquire_interval)
-* [CHANNEL](globals#const-channel)
 * [DefaultOptions](globals#const-defaultoptions)
 * [IS_ONE_PROCESS](globals#const-is_one_process)
 * [RETRY_DELAY](globals#const-retry_delay)
@@ -34,7 +33,6 @@
 * [RX_LOCK_CHANNEL](globals#const-rx_lock_channel)
 * [SCHEMA_NAME](globals#const-schema_name)
 * [SHUTDOWN_TIMEOUT](globals#const-shutdown_timeout)
-* [pubSub](globals#const-pubsub)
 * [timer](globals#let-timer)
 
 ### Functions
@@ -60,14 +58,6 @@ Represents any JSON-serializable value
 • **ACQUIRE_INTERVAL**: *30000* = 30000
 
 *Defined in [src/constants.ts:21](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/constants.ts#L21)*
-
-___
-
-### `Const` CHANNEL
-
-• **CHANNEL**: *"HelloChannel"* = "HelloChannel"
-
-*Defined in [examples/single-listener/start.ts:20](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/examples/single-listener/start.ts#L20)*
 
 ___
 
@@ -139,22 +129,9 @@ ___
 
 ___
 
-### `Const` pubSub
-
-• **pubSub**: *PgPubSub‹›* =  new PgPubSub({
-    connectionString: 'postgres://postgres@localhost:5432/postgres',
-    singleListener: true,
-})
-
-*Defined in [examples/single-listener/start.ts:21](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/examples/single-listener/start.ts#L21)*
-
-___
-
 ### `Let` timer
 
 • **timer**: *any*
-
-*Defined in [examples/single-listener/start.ts:19](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/examples/single-listener/start.ts#L19)*
 
 *Defined in [src/PgIpLock.ts:344](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/PgIpLock.ts#L344)*
 

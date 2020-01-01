@@ -62,7 +62,7 @@ ___
 
 *Inherited from void*
 
-Defined in examples/single-listener/node_modules/@types/pg/index.d.ts:21
+Defined in node_modules/@types/pg/index.d.ts:21
 
 ___
 
@@ -72,7 +72,7 @@ ___
 
 *Inherited from void*
 
-Defined in examples/single-listener/node_modules/@types/pg/index.d.ts:17
+Defined in node_modules/@types/pg/index.d.ts:17
 
 ___
 
@@ -95,7 +95,7 @@ ___
 
 *Inherited from void*
 
-Defined in examples/single-listener/node_modules/@types/pg/index.d.ts:20
+Defined in node_modules/@types/pg/index.d.ts:20
 
 ___
 
@@ -105,7 +105,7 @@ ___
 
 *Inherited from void*
 
-Defined in examples/single-listener/node_modules/@types/pg/index.d.ts:22
+Defined in node_modules/@types/pg/index.d.ts:22
 
 ___
 
@@ -115,7 +115,7 @@ ___
 
 *Inherited from void*
 
-Defined in examples/single-listener/node_modules/@types/pg/index.d.ts:27
+Defined in node_modules/@types/pg/index.d.ts:27
 
 ___
 
@@ -125,7 +125,7 @@ ___
 
 *Inherited from void*
 
-Defined in examples/single-listener/node_modules/@types/pg/index.d.ts:18
+Defined in node_modules/@types/pg/index.d.ts:18
 
 ___
 
@@ -150,7 +150,7 @@ ___
 
 *Inherited from void*
 
-Defined in examples/single-listener/node_modules/@types/pg/index.d.ts:19
+Defined in node_modules/@types/pg/index.d.ts:19
 
 ___
 
@@ -160,7 +160,7 @@ ___
 
 *Inherited from void*
 
-Defined in examples/single-listener/node_modules/@types/pg/index.d.ts:26
+Defined in node_modules/@types/pg/index.d.ts:26
 
 ___
 
@@ -210,7 +210,7 @@ ___
 
 *Inherited from void*
 
-Defined in examples/single-listener/node_modules/@types/pg/index.d.ts:25
+Defined in node_modules/@types/pg/index.d.ts:25
 
 ___
 
@@ -220,7 +220,7 @@ ___
 
 *Inherited from void*
 
-Defined in examples/single-listener/node_modules/@types/pg/index.d.ts:24
+Defined in node_modules/@types/pg/index.d.ts:24
 
 ___
 
@@ -230,7 +230,7 @@ ___
 
 *Inherited from void*
 
-Defined in examples/single-listener/node_modules/@types/pg/index.d.ts:23
+Defined in node_modules/@types/pg/index.d.ts:23
 
 ___
 
@@ -240,4 +240,4 @@ ___
 
 *Inherited from void*
 
-Defined in examples/single-listener/node_modules/@types/pg/index.d.ts:16
+Defined in node_modules/@types/pg/index.d.ts:16
