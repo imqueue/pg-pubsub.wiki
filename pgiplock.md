@@ -65,7 +65,7 @@ of code in some other implementations, so it is exported as is.
 
 \+ **new PgIpLock**(`channel`: string, `options`: [PgIpLockOptions](../pgiplockoptions)): *[PgIpLock](pgiplock.md)*
 
-*Defined in [src/PgIpLock.ts:83](https://github.com/imqueue/pg-pubsub/blob/d69dae4/src/PgIpLock.ts#L83)*
+*Defined in [src/PgIpLock.ts:83](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/PgIpLock.ts#L83)*
 
 **`constructor`** 
 
@@ -84,7 +84,7 @@ Name | Type | Description |
 
 • **channel**: *string*
 
-*Defined in [src/PgIpLock.ts:91](https://github.com/imqueue/pg-pubsub/blob/d69dae4/src/PgIpLock.ts#L91)*
+*Defined in [src/PgIpLock.ts:91](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/PgIpLock.ts#L91)*
 
 source channel name to manage locking on
 
@@ -94,7 +94,7 @@ ___
 
 • **options**: *[PgIpLockOptions](../pgiplockoptions)*
 
-*Defined in [src/PgIpLock.ts:92](https://github.com/imqueue/pg-pubsub/blob/d69dae4/src/PgIpLock.ts#L92)*
+*Defined in [src/PgIpLock.ts:92](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/PgIpLock.ts#L92)*
 
 lock instantiate options
 
@@ -104,7 +104,7 @@ lock instantiate options
 
 • **get schemaName**(): *string*
 
-*Defined in [src/PgIpLock.ts:56](https://github.com/imqueue/pg-pubsub/blob/d69dae4/src/PgIpLock.ts#L56)*
+*Defined in [src/PgIpLock.ts:56](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/PgIpLock.ts#L56)*
 
 DB lock schema name getter
 
@@ -118,7 +118,7 @@ DB lock schema name getter
 
 *Implementation of [AnyLock](../anylock)*
 
-*Defined in [src/PgIpLock.ts:159](https://github.com/imqueue/pg-pubsub/blob/d69dae4/src/PgIpLock.ts#L159)*
+*Defined in [src/PgIpLock.ts:159](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/PgIpLock.ts#L159)*
 
 Acquires a lock on the current channel. Returns true on success,
 false - otherwise
@@ -133,7 +133,7 @@ ___
 
 *Implementation of [AnyLock](../anylock)*
 
-*Defined in [src/PgIpLock.ts:222](https://github.com/imqueue/pg-pubsub/blob/d69dae4/src/PgIpLock.ts#L222)*
+*Defined in [src/PgIpLock.ts:222](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/PgIpLock.ts#L222)*
 
 Destroys this lock properly.
 
@@ -147,7 +147,7 @@ ___
 
 *Implementation of [AnyLock](../anylock)*
 
-*Defined in [src/PgIpLock.ts:105](https://github.com/imqueue/pg-pubsub/blob/d69dae4/src/PgIpLock.ts#L105)*
+*Defined in [src/PgIpLock.ts:105](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/PgIpLock.ts#L105)*
 
 Initializes inter-process locks storage in database and starts
 listening of lock release events, as well as initializes lock
@@ -163,7 +163,7 @@ ___
 
 *Implementation of [AnyLock](../anylock)*
 
-*Defined in [src/PgIpLock.ts:213](https://github.com/imqueue/pg-pubsub/blob/d69dae4/src/PgIpLock.ts#L213)*
+*Defined in [src/PgIpLock.ts:213](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/PgIpLock.ts#L213)*
 
 Returns current lock state, true if acquired, false - otherwise.
 
@@ -175,7 +175,7 @@ ___
 
 ▸ **onRelease**(`handler`: function): *void*
 
-*Defined in [src/PgIpLock.ts:134](https://github.com/imqueue/pg-pubsub/blob/d69dae4/src/PgIpLock.ts#L134)*
+*Defined in [src/PgIpLock.ts:134](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/PgIpLock.ts#L134)*
 
 This would provide release handler which will be called once the
 lock is released and the channel name would be bypassed to a given
@@ -203,7 +203,7 @@ ___
 
 *Implementation of [AnyLock](../anylock)*
 
-*Defined in [src/PgIpLock.ts:194](https://github.com/imqueue/pg-pubsub/blob/d69dae4/src/PgIpLock.ts#L194)*
+*Defined in [src/PgIpLock.ts:194](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/PgIpLock.ts#L194)*
 
 Releases acquired lock on this channel. After lock is released, another
 running process or host would be able to acquire the lock.
@@ -216,7 +216,7 @@ ___
 
 ▸ **destroy**(): *Promise‹void›*
 
-*Defined in [src/PgIpLock.ts:65](https://github.com/imqueue/pg-pubsub/blob/d69dae4/src/PgIpLock.ts#L65)*
+*Defined in [src/PgIpLock.ts:65](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/PgIpLock.ts#L65)*
 
 Calls destroy() on all created instances at a time
 
@@ -228,7 +228,7 @@ ___
 
 ▸ **hasInstances**(): *boolean*
 
-*Defined in [src/PgIpLock.ts:76](https://github.com/imqueue/pg-pubsub/blob/d69dae4/src/PgIpLock.ts#L76)*
+*Defined in [src/PgIpLock.ts:76](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/PgIpLock.ts#L76)*
 
 Returns true if at least one instance was created, false - otherwise
 
