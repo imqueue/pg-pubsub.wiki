@@ -29,7 +29,7 @@ Implements no lock to be used with multi-listener approach
 
 *Implementation of [AnyLock](../anylock)*
 
-*Defined in [src/NoLock.ts:39](https://github.com/imqueue/pg-pubsub/blob/9e2b6ac/src/NoLock.ts#L39)*
+*Defined in [src/NoLock.ts:39](https://github.com/imqueue/pg-pubsub/blob/f7a6473/src/NoLock.ts#L39)*
 
 Always acquires, because it's no lock
 
@@ -43,7 +43,7 @@ ___
 
 *Implementation of [AnyLock](../anylock)*
 
-*Defined in [src/NoLock.ts:66](https://github.com/imqueue/pg-pubsub/blob/9e2b6ac/src/NoLock.ts#L66)*
+*Defined in [src/NoLock.ts:66](https://github.com/imqueue/pg-pubsub/blob/f7a6473/src/NoLock.ts#L66)*
 
 Safely destroys this no lock
 
@@ -57,7 +57,7 @@ ___
 
 *Implementation of [AnyLock](../anylock)*
 
-*Defined in [src/NoLock.ts:26](https://github.com/imqueue/pg-pubsub/blob/9e2b6ac/src/NoLock.ts#L26)*
+*Defined in [src/NoLock.ts:26](https://github.com/imqueue/pg-pubsub/blob/f7a6473/src/NoLock.ts#L26)*
 
 Init no lock
 
@@ -71,7 +71,7 @@ ___
 
 *Implementation of [AnyLock](../anylock)*
 
-*Defined in [src/NoLock.ts:57](https://github.com/imqueue/pg-pubsub/blob/9e2b6ac/src/NoLock.ts#L57)*
+*Defined in [src/NoLock.ts:57](https://github.com/imqueue/pg-pubsub/blob/f7a6473/src/NoLock.ts#L57)*
 
 Always acquired, because it's no lock
 
@@ -83,7 +83,7 @@ ___
 
 ▸ **onRelease**(`handler`: function): *void*
 
-*Defined in [src/NoLock.ts:30](https://github.com/imqueue/pg-pubsub/blob/9e2b6ac/src/NoLock.ts#L30)*
+*Defined in [src/NoLock.ts:30](https://github.com/imqueue/pg-pubsub/blob/f7a6473/src/NoLock.ts#L30)*
 
 **Parameters:**
 
@@ -107,7 +107,7 @@ ___
 
 *Implementation of [AnyLock](../anylock)*
 
-*Defined in [src/NoLock.ts:48](https://github.com/imqueue/pg-pubsub/blob/9e2b6ac/src/NoLock.ts#L48)*
+*Defined in [src/NoLock.ts:48](https://github.com/imqueue/pg-pubsub/blob/f7a6473/src/NoLock.ts#L48)*
 
 Never releases, because it's no lock
 
