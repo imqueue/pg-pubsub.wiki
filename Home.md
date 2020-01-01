@@ -21,25 +21,25 @@
 
 ### Type aliases
 
-* [AnyJson](Home#anyjson)
+* [AnyJson](#anyjson)
 
 ### Variables
 
-* [ACQUIRE_INTERVAL](Home#const-acquire_interval)
-* [DefaultOptions](Home#const-defaultoptions)
-* [IS_ONE_PROCESS](Home#const-is_one_process)
-* [RETRY_DELAY](Home#const-retry_delay)
-* [RETRY_LIMIT](Home#const-retry_limit)
-* [RX_LOCK_CHANNEL](Home#const-rx_lock_channel)
-* [SCHEMA_NAME](Home#const-schema_name)
-* [SHUTDOWN_TIMEOUT](Home#const-shutdown_timeout)
-* [timer](Home#let-timer)
+* [ACQUIRE_INTERVAL](#const-acquire_interval)
+* [DefaultOptions](#const-defaultoptions)
+* [IS_ONE_PROCESS](#const-is_one_process)
+* [RETRY_DELAY](#const-retry_delay)
+* [RETRY_LIMIT](#const-retry_limit)
+* [RX_LOCK_CHANNEL](#const-rx_lock_channel)
+* [SCHEMA_NAME](#const-schema_name)
+* [SHUTDOWN_TIMEOUT](#const-shutdown_timeout)
+* [timer](#let-timer)
 
 ### Functions
 
-* [pack](Home#pack)
-* [terminate](Home#terminate)
-* [unpack](Home#unpack)
+* [pack](#pack)
+* [terminate](#terminate)
+* [unpack](#unpack)
 
 ## Type aliases
 
@@ -139,7 +139,7 @@ ___
 
 ###  pack
 
-▸ **pack**(`input`: [AnyJson](Home#anyjson), `logger?`: [AnyLogger](anylogger.md), `pretty`: boolean): *string*
+▸ **pack**(`input`: [AnyJson](#anyjson), `logger?`: [AnyLogger](anylogger.md), `pretty`: boolean): *string*
 
 *Defined in [src/helpers.ts:27](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/helpers.ts#L27)*
 
@@ -150,7 +150,7 @@ serialized null value
 
 Name | Type | Default | Description |
 ------ | ------ | ------ | ------ |
-`input` | [AnyJson](Home#anyjson) | - | serializable object |
+`input` | [AnyJson](#anyjson) | - | serializable object |
 `logger?` | [AnyLogger](anylogger) | - | - |
 `pretty` | boolean | false | - |
 
@@ -187,4 +187,4 @@ Name | Type | Description |
 `input?` | undefined &#124; string | string to deserialize |
 `logger?` | [AnyLogger](anylogger) | - |
 
-**Returns:** *[AnyJson](Home#anyjson)*
+**Returns:** *[AnyJson](#anyjson)*
