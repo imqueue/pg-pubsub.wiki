@@ -1,4 +1,4 @@
-# @imqueue/pg-pubsub - v1.3.1
+# single-listener - v1.0.0
 
 ## Index
 
@@ -26,6 +26,7 @@
 ### Variables
 
 * [ACQUIRE_INTERVAL](globals#const-acquire_interval)
+* [CHANNEL](globals#const-channel)
 * [DefaultOptions](globals#const-defaultoptions)
 * [IS_ONE_PROCESS](globals#const-is_one_process)
 * [RETRY_DELAY](globals#const-retry_delay)
@@ -33,6 +34,7 @@
 * [RX_LOCK_CHANNEL](globals#const-rx_lock_channel)
 * [SCHEMA_NAME](globals#const-schema_name)
 * [SHUTDOWN_TIMEOUT](globals#const-shutdown_timeout)
+* [pubSub](globals#const-pubsub)
 * [timer](globals#let-timer)
 
 ### Functions
@@ -61,6 +63,14 @@ Represents any JSON-serializable value
 
 ___
 
+### `Const` CHANNEL
+
+• **CHANNEL**: *"HelloChannel"* = "HelloChannel"
+
+*Defined in [examples/single-listener/start.ts:20](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/examples/single-listener/start.ts#L20)*
+
+___
+
 ### `Const` DefaultOptions
 
 • **DefaultOptions**: *[PgPubSubOptions](pgpubsuboptions)* =  Object.freeze({
@@ -71,7 +81,7 @@ ___
     filtered: false,
 })
 
-*Defined in [src/types/PgPubSubOptions.ts:97](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/types/PgPubSubOptions.ts#L97)*
+*Defined in [src/types/PgPubSubOptions.ts:96](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/types/PgPubSubOptions.ts#L96)*
 
 Hard-coded pre-set of PgPubSubOptions
 
@@ -129,9 +139,22 @@ ___
 
 ___
 
+### `Const` pubSub
+
+• **pubSub**: *PgPubSub‹›* =  new PgPubSub({
+    connectionString: 'postgres://postgres@localhost:5432/postgres',
+    singleListener: true,
+})
+
+*Defined in [examples/single-listener/start.ts:21](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/examples/single-listener/start.ts#L21)*
+
+___
+
 ### `Let` timer
 
 • **timer**: *any*
+
+*Defined in [examples/single-listener/start.ts:19](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/examples/single-listener/start.ts#L19)*
 
 *Defined in [src/PgIpLock.ts:344](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/PgIpLock.ts#L344)*
 

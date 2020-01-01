@@ -57,7 +57,7 @@ Extends `pg.Client` with additional properties
 
 *Overrides void*
 
-Defined in node_modules/@types/pg/index.d.ts:214
+Defined in examples/single-listener/node_modules/@types/pg/index.d.ts:214
 
 **Parameters:**
 
@@ -121,7 +121,7 @@ ___
 
 *Inherited from void*
 
-Defined in node_modules/@types/pg/index.d.ts:185
+Defined in examples/single-listener/node_modules/@types/pg/index.d.ts:185
 
 **Returns:** *Promise‹void›*
 
@@ -129,7 +129,7 @@ Defined in node_modules/@types/pg/index.d.ts:185
 
 *Inherited from void*
 
-Defined in node_modules/@types/pg/index.d.ts:186
+Defined in examples/single-listener/node_modules/@types/pg/index.d.ts:186
 
 **Parameters:**
 
@@ -153,7 +153,7 @@ ___
 
 *Inherited from void*
 
-Defined in node_modules/@types/pg/index.d.ts:198
+Defined in examples/single-listener/node_modules/@types/pg/index.d.ts:198
 
 **Parameters:**
 
@@ -171,7 +171,7 @@ ___
 
 *Inherited from void*
 
-Defined in node_modules/@types/pg/index.d.ts:199
+Defined in examples/single-listener/node_modules/@types/pg/index.d.ts:199
 
 **Parameters:**
 
@@ -210,7 +210,7 @@ ___
 
 *Inherited from void*
 
-Defined in node_modules/@types/pg/index.d.ts:217
+Defined in examples/single-listener/node_modules/@types/pg/index.d.ts:217
 
 **Returns:** *Promise‹void›*
 
@@ -218,7 +218,7 @@ Defined in node_modules/@types/pg/index.d.ts:217
 
 *Inherited from void*
 
-Defined in node_modules/@types/pg/index.d.ts:218
+Defined in examples/single-listener/node_modules/@types/pg/index.d.ts:218
 
 **Parameters:**
 
@@ -242,7 +242,7 @@ ___
 
 *Inherited from void*
 
-Defined in node_modules/@types/pg/index.d.ts:204
+Defined in examples/single-listener/node_modules/@types/pg/index.d.ts:204
 
 **Parameters:**
 
@@ -260,7 +260,7 @@ ___
 
 *Inherited from void*
 
-Defined in node_modules/@types/pg/index.d.ts:205
+Defined in examples/single-listener/node_modules/@types/pg/index.d.ts:205
 
 **Parameters:**
 
@@ -376,7 +376,7 @@ ___
 
 *Overrides void*
 
-Defined in node_modules/@types/pg/index.d.ts:207
+Defined in examples/single-listener/node_modules/@types/pg/index.d.ts:207
 
 **Parameters:**
 
@@ -394,7 +394,7 @@ Defined in node_modules/@types/pg/index.d.ts:207
 
 *Overrides void*
 
-Defined in node_modules/@types/pg/index.d.ts:208
+Defined in examples/single-listener/node_modules/@types/pg/index.d.ts:208
 
 **Parameters:**
 
@@ -418,7 +418,7 @@ Name | Type |
 
 *Overrides void*
 
-Defined in node_modules/@types/pg/index.d.ts:209
+Defined in examples/single-listener/node_modules/@types/pg/index.d.ts:209
 
 **Parameters:**
 
@@ -442,7 +442,7 @@ Name | Type |
 
 *Overrides void*
 
-Defined in node_modules/@types/pg/index.d.ts:211
+Defined in examples/single-listener/node_modules/@types/pg/index.d.ts:211
 
 **Parameters:**
 
@@ -490,7 +490,7 @@ ___
 
 *Inherited from void*
 
-Defined in node_modules/@types/pg/index.d.ts:201
+Defined in examples/single-listener/node_modules/@types/pg/index.d.ts:201
 
 **Returns:** *void*
 
@@ -558,7 +558,7 @@ ___
 
 *Inherited from void*
 
-Defined in node_modules/@types/pg/index.d.ts:188
+Defined in examples/single-listener/node_modules/@types/pg/index.d.ts:188
 
 **Type parameters:**
 
@@ -576,7 +576,7 @@ Name | Type |
 
 *Inherited from void*
 
-Defined in node_modules/@types/pg/index.d.ts:190
+Defined in examples/single-listener/node_modules/@types/pg/index.d.ts:190
 
 **Type parameters:**
 
@@ -597,7 +597,7 @@ Name | Type |
 
 *Inherited from void*
 
-Defined in node_modules/@types/pg/index.d.ts:191
+Defined in examples/single-listener/node_modules/@types/pg/index.d.ts:191
 
 **Type parameters:**
 
@@ -617,7 +617,7 @@ Name | Type |
 
 *Inherited from void*
 
-Defined in node_modules/@types/pg/index.d.ts:192
+Defined in examples/single-listener/node_modules/@types/pg/index.d.ts:192
 
 **Type parameters:**
 
@@ -638,7 +638,7 @@ Name | Type |
 
 *Inherited from void*
 
-Defined in node_modules/@types/pg/index.d.ts:193
+Defined in examples/single-listener/node_modules/@types/pg/index.d.ts:193
 
 **Type parameters:**
 
@@ -667,7 +667,7 @@ Name | Type |
 
 *Inherited from void*
 
-Defined in node_modules/@types/pg/index.d.ts:194
+Defined in examples/single-listener/node_modules/@types/pg/index.d.ts:194
 
 **Type parameters:**
 
@@ -696,7 +696,7 @@ Name | Type |
 
 *Inherited from void*
 
-Defined in node_modules/@types/pg/index.d.ts:195
+Defined in examples/single-listener/node_modules/@types/pg/index.d.ts:195
 
 **Type parameters:**
 
@@ -799,7 +799,7 @@ ___
 
 *Inherited from void*
 
-Defined in node_modules/@types/pg/index.d.ts:202
+Defined in examples/single-listener/node_modules/@types/pg/index.d.ts:202
 
 **Returns:** *void*
 

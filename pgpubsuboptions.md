@@ -62,7 +62,7 @@ ___
 
 *Inherited from void*
 
-Defined in node_modules/@types/pg/index.d.ts:21
+Defined in examples/single-listener/node_modules/@types/pg/index.d.ts:21
 
 ___
 
@@ -72,7 +72,7 @@ ___
 
 *Inherited from void*
 
-Defined in node_modules/@types/pg/index.d.ts:17
+Defined in examples/single-listener/node_modules/@types/pg/index.d.ts:17
 
 ___
 
@@ -80,11 +80,10 @@ ___
 
 • **filtered**: *boolean*
 
-*Defined in [src/types/PgPubSubOptions.ts:88](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/types/PgPubSubOptions.ts#L88)*
+*Defined in [src/types/PgPubSubOptions.ts:87](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/types/PgPubSubOptions.ts#L87)*
 
-If set to true, messages sent from a given connection will be filtered
-and will not appear on the same connection if it's do `LISTEN` to the
-notified channel. By default is false.
+If set to true, self emitted messages will be filtered on the connection.
+By default is false.
 
 **`type`** {boolean}
 
@@ -96,7 +95,7 @@ ___
 
 *Inherited from void*
 
-Defined in node_modules/@types/pg/index.d.ts:20
+Defined in examples/single-listener/node_modules/@types/pg/index.d.ts:20
 
 ___
 
@@ -106,7 +105,7 @@ ___
 
 *Inherited from void*
 
-Defined in node_modules/@types/pg/index.d.ts:22
+Defined in examples/single-listener/node_modules/@types/pg/index.d.ts:22
 
 ___
 
@@ -116,7 +115,7 @@ ___
 
 *Inherited from void*
 
-Defined in node_modules/@types/pg/index.d.ts:27
+Defined in examples/single-listener/node_modules/@types/pg/index.d.ts:27
 
 ___
 
@@ -126,7 +125,7 @@ ___
 
 *Inherited from void*
 
-Defined in node_modules/@types/pg/index.d.ts:18
+Defined in examples/single-listener/node_modules/@types/pg/index.d.ts:18
 
 ___
 
@@ -151,7 +150,7 @@ ___
 
 *Inherited from void*
 
-Defined in node_modules/@types/pg/index.d.ts:19
+Defined in examples/single-listener/node_modules/@types/pg/index.d.ts:19
 
 ___
 
@@ -161,7 +160,7 @@ ___
 
 *Inherited from void*
 
-Defined in node_modules/@types/pg/index.d.ts:26
+Defined in examples/single-listener/node_modules/@types/pg/index.d.ts:26
 
 ___
 
@@ -211,7 +210,7 @@ ___
 
 *Inherited from void*
 
-Defined in node_modules/@types/pg/index.d.ts:25
+Defined in examples/single-listener/node_modules/@types/pg/index.d.ts:25
 
 ___
 
@@ -221,7 +220,7 @@ ___
 
 *Inherited from void*
 
-Defined in node_modules/@types/pg/index.d.ts:24
+Defined in examples/single-listener/node_modules/@types/pg/index.d.ts:24
 
 ___
 
@@ -231,7 +230,7 @@ ___
 
 *Inherited from void*
 
-Defined in node_modules/@types/pg/index.d.ts:23
+Defined in examples/single-listener/node_modules/@types/pg/index.d.ts:23
 
 ___
 
@@ -241,4 +240,4 @@ ___
 
 *Inherited from void*
 
-Defined in node_modules/@types/pg/index.d.ts:16
+Defined in examples/single-listener/node_modules/@types/pg/index.d.ts:16
