@@ -39,16 +39,17 @@ to configure PgBubSub objects behavior.
 
 • **acquireInterval**: *number*
 
-*Defined in [src/types/PgPubSubOptions.ts:69](https://github.com/imqueue/pg-pubsub/blob/f7a6473/src/types/PgPubSubOptions.ts#L69)*
+*Defined in [src/types/PgPubSubOptions.ts:70](https://github.com/imqueue/pg-pubsub/blob/d69dae4/src/types/PgPubSubOptions.ts#L70)*
 
-Time interval in milliseconds before LISTEN clients would re-try to
+Time interval in milliseconds before `LISTEN` clients would re-try to
 acquire channel locks. It works from one hand as connection keep-alive
 periodical pings, from other hand adds additional level of reliability
 for the cases when connection, which holds the lock has been suddenly
-disconnected in a silent manner. By default is set to 30000ms (30sec)
-Please, assume this value should be selected for a particular system
-with care of often acquire lock hits and overall infrastructure
-reliability.
+disconnected in a silent manner.
+
+By default is set to `30000ms` (`30sec`). Please, assume this value
+should be selected for a particular system with care of often acquire
+lock hits and overall infrastructure reliability.
 
 **`type`** {number}
 
@@ -118,7 +119,7 @@ ___
 
 • **pgClient**? : *Client*
 
-*Defined in [src/types/PgPubSubOptions.ts:39](https://github.com/imqueue/pg-pubsub/blob/f7a6473/src/types/PgPubSubOptions.ts#L39)*
+*Defined in [src/types/PgPubSubOptions.ts:39](https://github.com/imqueue/pg-pubsub/blob/d69dae4/src/types/PgPubSubOptions.ts#L39)*
 
 Existing PostgreSQL client connection (optional). Can be passed if
 there is a need to re-use existing db connection from external code.
@@ -153,7 +154,7 @@ ___
 
 • **retryDelay**: *number*
 
-*Defined in [src/types/PgPubSubOptions.ts:46](https://github.com/imqueue/pg-pubsub/blob/f7a6473/src/types/PgPubSubOptions.ts#L46)*
+*Defined in [src/types/PgPubSubOptions.ts:46](https://github.com/imqueue/pg-pubsub/blob/d69dae4/src/types/PgPubSubOptions.ts#L46)*
 
 Specifies delay in milliseconds between re-connection retries
 
@@ -165,7 +166,7 @@ ___
 
 • **retryLimit**: *number*
 
-*Defined in [src/types/PgPubSubOptions.ts:55](https://github.com/imqueue/pg-pubsub/blob/f7a6473/src/types/PgPubSubOptions.ts#L55)*
+*Defined in [src/types/PgPubSubOptions.ts:55](https://github.com/imqueue/pg-pubsub/blob/d69dae4/src/types/PgPubSubOptions.ts#L55)*
 
 Specifies maximum number of re-connection retries to process, before
 connection would be treated as broken (disconnected). By default
@@ -179,7 +180,7 @@ ___
 
 • **singleListener**: *boolean*
 
-*Defined in [src/types/PgPubSubOptions.ts:78](https://github.com/imqueue/pg-pubsub/blob/f7a6473/src/types/PgPubSubOptions.ts#L78)*
+*Defined in [src/types/PgPubSubOptions.ts:79](https://github.com/imqueue/pg-pubsub/blob/d69dae4/src/types/PgPubSubOptions.ts#L79)*
 
 Boolean flag, which turns off/on single listener mode. By default is
 set to true, so instantiated PgPubSub connections will act using
