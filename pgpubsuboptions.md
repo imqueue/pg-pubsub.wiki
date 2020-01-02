@@ -40,8 +40,6 @@ to configure PgBubSub objects behavior.
 
 • **acquireInterval**: *number*
 
-*Defined in [src/types/PgPubSubOptions.ts:70](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/types/PgPubSubOptions.ts#L70)*
-
 Time interval in milliseconds before `LISTEN` clients would re-try to
 acquire channel locks. It works from one hand as connection keep-alive
 periodical pings, from other hand adds additional level of reliability
@@ -62,8 +60,6 @@ ___
 
 *Inherited from void*
 
-Defined in node_modules/@types/pg/index.d.ts:21
-
 ___
 
 ### `Optional` database
@@ -72,15 +68,11 @@ ___
 
 *Inherited from void*
 
-Defined in node_modules/@types/pg/index.d.ts:17
-
 ___
 
 ###  filtered
 
 • **filtered**: *boolean*
-
-*Defined in [src/types/PgPubSubOptions.ts:87](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/types/PgPubSubOptions.ts#L87)*
 
 If set to true, self emitted messages will be filtered on the connection.
 By default is false.
@@ -95,8 +87,6 @@ ___
 
 *Inherited from void*
 
-Defined in node_modules/@types/pg/index.d.ts:20
-
 ___
 
 ### `Optional` keepAlive
@@ -104,8 +94,6 @@ ___
 • **keepAlive**? : *undefined | false | true*
 
 *Inherited from void*
-
-Defined in node_modules/@types/pg/index.d.ts:22
 
 ___
 
@@ -115,8 +103,6 @@ ___
 
 *Inherited from void*
 
-Defined in node_modules/@types/pg/index.d.ts:27
-
 ___
 
 ### `Optional` password
@@ -125,15 +111,11 @@ ___
 
 *Inherited from void*
 
-Defined in node_modules/@types/pg/index.d.ts:18
-
 ___
 
 ### `Optional` pgClient
 
 • **pgClient**? : *Client*
-
-*Defined in [src/types/PgPubSubOptions.ts:39](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/types/PgPubSubOptions.ts#L39)*
 
 Existing PostgreSQL client connection (optional). Can be passed if
 there is a need to re-use existing db connection from external code.
@@ -150,8 +132,6 @@ ___
 
 *Inherited from void*
 
-Defined in node_modules/@types/pg/index.d.ts:19
-
 ___
 
 ### `Optional` query_timeout
@@ -160,15 +140,11 @@ ___
 
 *Inherited from void*
 
-Defined in node_modules/@types/pg/index.d.ts:26
-
 ___
 
 ###  retryDelay
 
 • **retryDelay**: *number*
-
-*Defined in [src/types/PgPubSubOptions.ts:46](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/types/PgPubSubOptions.ts#L46)*
 
 Specifies delay in milliseconds between re-connection retries
 
@@ -179,8 +155,6 @@ ___
 ###  retryLimit
 
 • **retryLimit**: *number*
-
-*Defined in [src/types/PgPubSubOptions.ts:55](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/types/PgPubSubOptions.ts#L55)*
 
 Specifies maximum number of re-connection retries to process, before
 connection would be treated as broken (disconnected). By default
@@ -193,8 +167,6 @@ ___
 ###  singleListener
 
 • **singleListener**: *boolean*
-
-*Defined in [src/types/PgPubSubOptions.ts:79](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/types/PgPubSubOptions.ts#L79)*
 
 Boolean flag, which turns off/on single listener mode. By default is
 set to true, so instantiated PgPubSub connections will act using
@@ -210,8 +182,6 @@ ___
 
 *Inherited from void*
 
-Defined in node_modules/@types/pg/index.d.ts:25
-
 ___
 
 ### `Optional` statement_timeout
@@ -219,8 +189,6 @@ ___
 • **statement_timeout**? : *false | number*
 
 *Inherited from void*
-
-Defined in node_modules/@types/pg/index.d.ts:24
 
 ___
 
@@ -230,8 +198,6 @@ ___
 
 *Inherited from void*
 
-Defined in node_modules/@types/pg/index.d.ts:23
-
 ___
 
 ### `Optional` user
@@ -239,5 +205,3 @@ ___
 • **user**? : *undefined | string*
 
 *Inherited from void*
-
-Defined in node_modules/@types/pg/index.d.ts:16

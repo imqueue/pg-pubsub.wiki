@@ -133,8 +133,6 @@ messages...
 
 \+ **new PgPubSub**(`options`: Partial‹[PgPubSubOptions](../pgpubsuboptions)›, `logger`: [AnyLogger](../anylogger.md)): *[PgPubSub](pgpubsub.md)*
 
-*Defined in [src/PgPubSub.ts:300](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/PgPubSub.ts#L300)*
-
 **`constructor`** 
 
 **Parameters:**
@@ -152,8 +150,6 @@ Name | Type | Default | Description |
 
 • **close**(): *void*
 
-*Defined in [src/types/events.ts:54](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/types/events.ts#L54)*
-
 `'close'` event, occurs each time connection closed. Differs from `'end'`
 event, because `'end'` event may occur many times during re-connectable
 connection process, but `'close'` event states that connection was
@@ -169,8 +165,6 @@ ___
 
 • **connect**(): *void*
 
-*Defined in [src/types/events.ts:43](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/types/events.ts#L43)*
-
 `'connect'` event, occurs each time database connection is established.
 
 **`asmemberof`** PgPubSub
@@ -182,8 +176,6 @@ ___
 ###  end
 
 • **end**(): *void*
-
-*Defined in [src/types/events.ts:35](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/types/events.ts#L35)*
 
 `'end'` event, occurs whenever pg connection ends, so, literally it's simply
 proxy to `'end'` event from `pg.Client`
@@ -197,8 +189,6 @@ ___
 ###  error
 
 • **error**(`err`: Error): *void*
-
-*Defined in [src/types/events.ts:81](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/types/events.ts#L81)*
 
 `'error'` event occurs each time connection error is happened
 
@@ -218,8 +208,6 @@ ___
 
 • **listen**(`channels`: string[]): *void*
 
-*Defined in [src/types/events.ts:63](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/types/events.ts#L63)*
-
 `'listen'` event occurs each time channel starts being listening
 
 **`asmemberof`** PgPubSub
@@ -237,8 +225,6 @@ ___
 ###  message
 
 • **message**(`channel`: string, `payload`: [AnyJson](../globals#anyjson)): *void*
-
-*Defined in [src/types/events.ts:104](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/types/events.ts#L104)*
 
 `'message'` event occurs each time database connection gets notification
 to any listening channel. Fired before channel event emitted.
@@ -260,8 +246,6 @@ ___
 
 • **notify**(`channel`: string, `payload`: [AnyJson](../globals#anyjson)): *void*
 
-*Defined in [src/types/events.ts:115](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/types/events.ts#L115)*
-
 `'notify'` event occurs each time new message has been published to a
 particular channel. Occurs right after database NOTIFY command succeeded.
 
@@ -281,8 +265,6 @@ ___
 ###  reconnect
 
 • **reconnect**(`retries`: number): *void*
-
-*Defined in [src/types/events.ts:93](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/types/events.ts#L93)*
 
 `'reconnect'` event occurs each time, when the connection is successfully
 established after connection retry. It is followed by a corresponding
@@ -305,8 +287,6 @@ ___
 
 • **unlisten**(`channels`: string[]): *void*
 
-*Defined in [src/types/events.ts:72](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/types/events.ts#L72)*
-
 `'unlisten'` event occurs each time channel ends being listening
 
 **`asmemberof`** PgPubSub
@@ -325,15 +305,11 @@ Name | Type | Description |
 
 • **channels**: *[PgChannelEmitter](pgchannelemitter)* =  new PgChannelEmitter()
 
-*Defined in [src/PgPubSub.ts:296](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/PgPubSub.ts#L296)*
-
 ___
 
 ###  logger
 
 • **logger**: *[AnyLogger](../anylogger)*
-
-*Defined in [src/PgPubSub.ts:309](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/PgPubSub.ts#L309)*
 
 logger
 
@@ -343,15 +319,11 @@ ___
 
 • **options**: *[PgPubSubOptions](../pgpubsuboptions)*
 
-*Defined in [src/PgPubSub.ts:295](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/PgPubSub.ts#L295)*
-
 ___
 
 ###  pgClient
 
 • **pgClient**: *[PgClient](../pgclient)*
-
-*Defined in [src/PgPubSub.ts:294](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/PgPubSub.ts#L294)*
 
 ___
 
@@ -361,15 +333,11 @@ ___
 
 *Inherited from void*
 
-Defined in node_modules/@types/node/events.d.ts:19
-
 ## Methods
 
 ###  activeChannels
 
 ▸ **activeChannels**(): *string[]*
-
-*Defined in [src/PgPubSub.ts:430](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/PgPubSub.ts#L430)*
 
 Returns list of all active subscribed channels
 
@@ -384,8 +352,6 @@ ___
 *Inherited from void*
 
 *Overrides void*
-
-Defined in node_modules/@types/node/events.d.ts:21
 
 **Parameters:**
 
@@ -409,8 +375,6 @@ ___
 
 ▸ **allChannels**(): *string[]*
 
-*Defined in [src/PgPubSub.ts:454](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/PgPubSub.ts#L454)*
-
 Returns list of all known channels, despite the fact they are listening
 (active) or not (inactive).
 
@@ -422,8 +386,6 @@ ___
 
 ▸ **close**(): *Promise‹void›*
 
-*Defined in [src/PgPubSub.ts:352](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/PgPubSub.ts#L352)*
-
 Safely closes this database connection
 
 **Returns:** *Promise‹void›*
@@ -434,8 +396,6 @@ ___
 
 ▸ **connect**(): *Promise‹void›*
 
-*Defined in [src/PgPubSub.ts:332](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/PgPubSub.ts#L332)*
-
 Establishes re-connectable database connection
 
 **Returns:** *Promise‹void›*
@@ -445,8 +405,6 @@ ___
 ###  destroy
 
 ▸ **destroy**(): *Promise‹void›*
-
-*Defined in [src/PgPubSub.ts:484](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/PgPubSub.ts#L484)*
 
 Destroys this object properly, destroying all locks,
 closing all connections and removing all event listeners to avoid
@@ -465,8 +423,6 @@ ___
 *Inherited from void*
 
 *Overrides void*
-
-Defined in node_modules/@types/node/events.d.ts:33
 
 **Parameters:**
 
@@ -487,8 +443,6 @@ ___
 
 *Overrides void*
 
-Defined in node_modules/@types/node/events.d.ts:34
-
 **Returns:** *Array‹string | symbol›*
 
 ___
@@ -501,8 +455,6 @@ ___
 
 *Overrides void*
 
-Defined in node_modules/@types/node/events.d.ts:30
-
 **Returns:** *number*
 
 ___
@@ -510,8 +462,6 @@ ___
 ###  inactiveChannels
 
 ▸ **inactiveChannels**(): *string[]*
-
-*Defined in [src/PgPubSub.ts:442](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/PgPubSub.ts#L442)*
 
 Returns list of all inactive channels (those which are known, but
 not actively listening at a time)
@@ -523,8 +473,6 @@ ___
 ###  isActive
 
 ▸ **isActive**(`channel?`: undefined | string): *boolean*
-
-*Defined in [src/PgPubSub.ts:467](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/PgPubSub.ts#L467)*
 
 If channel argument passed will return true if channel is in active
 state (listening by this pub/sub), false - otherwise. If channel is
@@ -544,8 +492,6 @@ ___
 ###  listen
 
 ▸ **listen**(`channel`: string): *Promise‹void›*
-
-*Defined in [src/PgPubSub.ts:368](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/PgPubSub.ts#L368)*
 
 Starts listening given channel. If singleListener option is set to
 true, it guarantees that only one process would be able to listen
@@ -569,8 +515,6 @@ ___
 
 *Overrides void*
 
-Defined in node_modules/@types/node/events.d.ts:35
-
 **Parameters:**
 
 Name | Type |
@@ -589,8 +533,6 @@ ___
 
 *Overrides void*
 
-Defined in node_modules/@types/node/events.d.ts:31
-
 **Parameters:**
 
 Name | Type |
@@ -604,8 +546,6 @@ ___
 ###  notify
 
 ▸ **notify**(`channel`: string, `payload`: [AnyJson](../globals#anyjson)): *Promise‹void›*
-
-*Defined in [src/PgPubSub.ts:417](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/PgPubSub.ts#L417)*
 
 Performs NOTIFY to a given chanel with a given payload to all
 listening subscribers
@@ -628,8 +568,6 @@ ___
 *Inherited from void*
 
 *Overrides void*
-
-Defined in node_modules/@types/node/events.d.ts:27
 
 **Parameters:**
 
@@ -655,8 +593,6 @@ ___
 
 *Overrides void*
 
-*Defined in [src/PgPubSub.ts:54](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/PgPubSub.ts#L54)*
-
 Sets `'end'` event handler
 
 **Parameters:**
@@ -671,8 +607,6 @@ Name | Type |
 ▸ **on**(`event`: "connect", `listener`: [connect](pgpubsub#connect)): *this*
 
 *Overrides void*
-
-*Defined in [src/PgPubSub.ts:63](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/PgPubSub.ts#L63)*
 
 Sets `'connect'` event handler
 
@@ -689,8 +623,6 @@ Name | Type |
 
 *Overrides void*
 
-*Defined in [src/PgPubSub.ts:72](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/PgPubSub.ts#L72)*
-
 Sets `'close'` event handler
 
 **Parameters:**
@@ -705,8 +637,6 @@ Name | Type |
 ▸ **on**(`event`: "listen", `listener`: [listen](pgpubsub#listen)): *this*
 
 *Overrides void*
-
-*Defined in [src/PgPubSub.ts:81](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/PgPubSub.ts#L81)*
 
 Sets `'listen'` event handler
 
@@ -723,8 +653,6 @@ Name | Type |
 
 *Overrides void*
 
-*Defined in [src/PgPubSub.ts:90](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/PgPubSub.ts#L90)*
-
 Sets `'unlisten'` event handler
 
 **Parameters:**
@@ -739,8 +667,6 @@ Name | Type |
 ▸ **on**(`event`: "error", `listener`: [error](pgpubsub#error)): *this*
 
 *Overrides void*
-
-*Defined in [src/PgPubSub.ts:99](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/PgPubSub.ts#L99)*
 
 Sets `'error'` event handler
 
@@ -757,8 +683,6 @@ Name | Type |
 
 *Overrides void*
 
-*Defined in [src/PgPubSub.ts:108](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/PgPubSub.ts#L108)*
-
 Sets `'reconnect'` event handler
 
 **Parameters:**
@@ -773,8 +697,6 @@ Name | Type |
 ▸ **on**(`event`: "message", `listener`: [message](pgpubsub#message)): *this*
 
 *Overrides void*
-
-*Defined in [src/PgPubSub.ts:117](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/PgPubSub.ts#L117)*
 
 Sets `'message'` event handler
 
@@ -791,8 +713,6 @@ Name | Type |
 
 *Overrides void*
 
-*Defined in [src/PgPubSub.ts:126](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/PgPubSub.ts#L126)*
-
 Sets `'notify'` event handler
 
 **Parameters:**
@@ -807,8 +727,6 @@ Name | Type |
 ▸ **on**(`event`: string | symbol, `listener`: function): *this*
 
 *Overrides void*
-
-*Defined in [src/PgPubSub.ts:134](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/PgPubSub.ts#L134)*
 
 Sets any unknown or user-defined event handler
 
@@ -840,8 +758,6 @@ ___
 
 *Overrides void*
 
-*Defined in [src/PgPubSub.ts:143](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/PgPubSub.ts#L143)*
-
 Sets `'end'` event handler, which fired only one single time
 
 **Parameters:**
@@ -856,8 +772,6 @@ Name | Type |
 ▸ **once**(`event`: "connect", `listener`: [connect](pgpubsub#connect)): *this*
 
 *Overrides void*
-
-*Defined in [src/PgPubSub.ts:152](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/PgPubSub.ts#L152)*
 
 Sets `'connect'` event handler, which fired only one single time
 
@@ -874,8 +788,6 @@ Name | Type |
 
 *Overrides void*
 
-*Defined in [src/PgPubSub.ts:161](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/PgPubSub.ts#L161)*
-
 Sets `'close'` event handler, which fired only one single time
 
 **Parameters:**
@@ -890,8 +802,6 @@ Name | Type |
 ▸ **once**(`event`: "listen", `listener`: [listen](pgpubsub#listen)): *this*
 
 *Overrides void*
-
-*Defined in [src/PgPubSub.ts:170](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/PgPubSub.ts#L170)*
 
 Sets `'listen'` event handler, which fired only one single time
 
@@ -908,8 +818,6 @@ Name | Type |
 
 *Overrides void*
 
-*Defined in [src/PgPubSub.ts:179](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/PgPubSub.ts#L179)*
-
 Sets `'unlisten'` event handler, which fired only one single time
 
 **Parameters:**
@@ -924,8 +832,6 @@ Name | Type |
 ▸ **once**(`event`: "error", `listener`: [error](pgpubsub#error)): *this*
 
 *Overrides void*
-
-*Defined in [src/PgPubSub.ts:188](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/PgPubSub.ts#L188)*
 
 Sets `'error'` event handler, which fired only one single time
 
@@ -942,8 +848,6 @@ Name | Type |
 
 *Overrides void*
 
-*Defined in [src/PgPubSub.ts:197](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/PgPubSub.ts#L197)*
-
 Sets `'reconnect'` event handler, which fired only one single time
 
 **Parameters:**
@@ -958,8 +862,6 @@ Name | Type |
 ▸ **once**(`event`: "message", `listener`: [message](pgpubsub#message)): *this*
 
 *Overrides void*
-
-*Defined in [src/PgPubSub.ts:206](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/PgPubSub.ts#L206)*
 
 Sets `'message'` event handler, which fired only one single time
 
@@ -976,8 +878,6 @@ Name | Type |
 
 *Overrides void*
 
-*Defined in [src/PgPubSub.ts:215](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/PgPubSub.ts#L215)*
-
 Sets `'notify'` event handler, which fired only one single time
 
 **Parameters:**
@@ -992,8 +892,6 @@ Name | Type |
 ▸ **once**(`event`: string | symbol, `listener`: function): *this*
 
 *Overrides void*
-
-*Defined in [src/PgPubSub.ts:224](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/PgPubSub.ts#L224)*
 
 Sets any unknown or user-defined event handler, which would fire only
 one single time
@@ -1028,8 +926,6 @@ ___
 
 *Overrides void*
 
-Defined in node_modules/@types/node/events.d.ts:24
-
 **Parameters:**
 
 ▪ **event**: *string | symbol*
@@ -1055,8 +951,6 @@ ___
 *Inherited from void*
 
 *Overrides void*
-
-Defined in node_modules/@types/node/events.d.ts:25
 
 **Parameters:**
 
@@ -1084,8 +978,6 @@ ___
 
 *Overrides void*
 
-Defined in node_modules/@types/node/events.d.ts:32
-
 **Parameters:**
 
 Name | Type |
@@ -1104,8 +996,6 @@ ___
 
 *Overrides void*
 
-Defined in node_modules/@types/node/events.d.ts:28
-
 **Parameters:**
 
 Name | Type |
@@ -1123,8 +1013,6 @@ ___
 *Inherited from void*
 
 *Overrides void*
-
-Defined in node_modules/@types/node/events.d.ts:26
 
 **Parameters:**
 
@@ -1152,8 +1040,6 @@ ___
 
 *Overrides void*
 
-Defined in node_modules/@types/node/events.d.ts:29
-
 **Parameters:**
 
 Name | Type |
@@ -1167,8 +1053,6 @@ ___
 ###  unlisten
 
 ▸ **unlisten**(`channel`: string): *Promise‹void›*
-
-*Defined in [src/PgPubSub.ts:385](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/PgPubSub.ts#L385)*
 
 Stops listening of the given chanel, and, if singleListener option is
 set to true - will release an acquired lock (if it was settled).
@@ -1187,8 +1071,6 @@ ___
 
 ▸ **unlistenAll**(): *Promise‹void›*
 
-*Defined in [src/PgPubSub.ts:402](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/PgPubSub.ts#L402)*
-
 Stops listening all connected channels, and, if singleListener option
 is set to true - will release all acquired locks (if any was settled).
 
@@ -1201,8 +1083,6 @@ ___
 ▸ **listenerCount**(`emitter`: EventEmitter, `event`: string | symbol): *number*
 
 *Inherited from void*
-
-Defined in node_modules/@types/node/events.d.ts:18
 
 **`deprecated`** since v4.0.0
 

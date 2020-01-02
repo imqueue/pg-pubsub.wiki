@@ -57,8 +57,6 @@ Extends `pg.Client` with additional properties
 
 *Overrides void*
 
-Defined in node_modules/@types/pg/index.d.ts:214
-
 **Parameters:**
 
 Name | Type |
@@ -73,8 +71,6 @@ Name | Type |
 
 • **appName**: *string*
 
-*Defined in [src/types/PgClient.ts:22](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/types/PgClient.ts#L22)*
-
 ___
 
 ### `Static` defaultMaxListeners
@@ -82,8 +78,6 @@ ___
 ▪ **defaultMaxListeners**: *number*
 
 *Inherited from void*
-
-Defined in node_modules/@types/node/events.d.ts:19
 
 ## Methods
 
@@ -94,8 +88,6 @@ Defined in node_modules/@types/node/events.d.ts:19
 *Inherited from void*
 
 *Overrides void*
-
-Defined in node_modules/@types/node/events.d.ts:21
 
 **Parameters:**
 
@@ -121,15 +113,11 @@ ___
 
 *Inherited from void*
 
-Defined in node_modules/@types/pg/index.d.ts:185
-
 **Returns:** *Promise‹void›*
 
 ▸ **connect**(`callback`: function): *void*
 
 *Inherited from void*
-
-Defined in node_modules/@types/pg/index.d.ts:186
 
 **Parameters:**
 
@@ -153,8 +141,6 @@ ___
 
 *Inherited from void*
 
-Defined in node_modules/@types/pg/index.d.ts:198
-
 **Parameters:**
 
 Name | Type |
@@ -170,8 +156,6 @@ ___
 ▸ **copyTo**(`queryText`: string): *stream.Readable*
 
 *Inherited from void*
-
-Defined in node_modules/@types/pg/index.d.ts:199
 
 **Parameters:**
 
@@ -191,8 +175,6 @@ ___
 
 *Overrides void*
 
-Defined in node_modules/@types/node/events.d.ts:33
-
 **Parameters:**
 
 Name | Type |
@@ -210,15 +192,11 @@ ___
 
 *Inherited from void*
 
-Defined in node_modules/@types/pg/index.d.ts:217
-
 **Returns:** *Promise‹void›*
 
 ▸ **end**(`callback`: function): *void*
 
 *Inherited from void*
-
-Defined in node_modules/@types/pg/index.d.ts:218
 
 **Parameters:**
 
@@ -242,8 +220,6 @@ ___
 
 *Inherited from void*
 
-Defined in node_modules/@types/pg/index.d.ts:204
-
 **Parameters:**
 
 Name | Type |
@@ -259,8 +235,6 @@ ___
 ▸ **escapeLiteral**(`str`: string): *string*
 
 *Inherited from void*
-
-Defined in node_modules/@types/pg/index.d.ts:205
 
 **Parameters:**
 
@@ -280,8 +254,6 @@ ___
 
 *Overrides void*
 
-Defined in node_modules/@types/node/events.d.ts:34
-
 **Returns:** *Array‹string | symbol›*
 
 ___
@@ -294,8 +266,6 @@ ___
 
 *Overrides void*
 
-Defined in node_modules/@types/node/events.d.ts:30
-
 **Returns:** *number*
 
 ___
@@ -307,8 +277,6 @@ ___
 *Inherited from void*
 
 *Overrides void*
-
-Defined in node_modules/@types/node/events.d.ts:35
 
 **Parameters:**
 
@@ -328,8 +296,6 @@ ___
 
 *Overrides void*
 
-Defined in node_modules/@types/node/events.d.ts:31
-
 **Parameters:**
 
 Name | Type |
@@ -347,8 +313,6 @@ ___
 *Inherited from void*
 
 *Overrides void*
-
-Defined in node_modules/@types/node/events.d.ts:27
 
 **Parameters:**
 
@@ -376,8 +340,6 @@ ___
 
 *Overrides void*
 
-Defined in node_modules/@types/pg/index.d.ts:207
-
 **Parameters:**
 
 ▪ **event**: *"drain"*
@@ -393,8 +355,6 @@ Defined in node_modules/@types/pg/index.d.ts:207
 *Inherited from void*
 
 *Overrides void*
-
-Defined in node_modules/@types/pg/index.d.ts:208
 
 **Parameters:**
 
@@ -418,8 +378,6 @@ Name | Type |
 
 *Overrides void*
 
-Defined in node_modules/@types/pg/index.d.ts:209
-
 **Parameters:**
 
 ▪ **event**: *"notification"*
@@ -442,8 +400,6 @@ Name | Type |
 
 *Overrides void*
 
-Defined in node_modules/@types/pg/index.d.ts:211
-
 **Parameters:**
 
 ▪ **event**: *"end"*
@@ -463,8 +419,6 @@ ___
 *Inherited from void*
 
 *Overrides void*
-
-Defined in node_modules/@types/node/events.d.ts:23
 
 **Parameters:**
 
@@ -490,8 +444,6 @@ ___
 
 *Inherited from void*
 
-Defined in node_modules/@types/pg/index.d.ts:201
-
 **Returns:** *void*
 
 ___
@@ -503,8 +455,6 @@ ___
 *Inherited from void*
 
 *Overrides void*
-
-Defined in node_modules/@types/node/events.d.ts:24
 
 **Parameters:**
 
@@ -532,8 +482,6 @@ ___
 
 *Overrides void*
 
-Defined in node_modules/@types/node/events.d.ts:25
-
 **Parameters:**
 
 ▪ **event**: *string | symbol*
@@ -558,8 +506,6 @@ ___
 
 *Inherited from void*
 
-Defined in node_modules/@types/pg/index.d.ts:188
-
 **Type parameters:**
 
 ▪ **T**: *Submittable*
@@ -575,8 +521,6 @@ Name | Type |
 ▸ **query**<**R**, **I**>(`queryConfig`: QueryArrayConfig‹I›, `values?`: I): *Promise‹QueryArrayResult‹R››*
 
 *Inherited from void*
-
-Defined in node_modules/@types/pg/index.d.ts:190
 
 **Type parameters:**
 
@@ -597,8 +541,6 @@ Name | Type |
 
 *Inherited from void*
 
-Defined in node_modules/@types/pg/index.d.ts:191
-
 **Type parameters:**
 
 ▪ **R**: *QueryResultRow*
@@ -616,8 +558,6 @@ Name | Type |
 ▸ **query**<**R**, **I**>(`queryTextOrConfig`: string | QueryConfig‹I›, `values?`: I): *Promise‹QueryResult‹R››*
 
 *Inherited from void*
-
-Defined in node_modules/@types/pg/index.d.ts:192
 
 **Type parameters:**
 
@@ -637,8 +577,6 @@ Name | Type |
 ▸ **query**<**R**, **I**>(`queryConfig`: QueryArrayConfig‹I›, `callback`: function): *void*
 
 *Inherited from void*
-
-Defined in node_modules/@types/pg/index.d.ts:193
 
 **Type parameters:**
 
@@ -667,8 +605,6 @@ Name | Type |
 
 *Inherited from void*
 
-Defined in node_modules/@types/pg/index.d.ts:194
-
 **Type parameters:**
 
 ▪ **R**: *QueryResultRow*
@@ -695,8 +631,6 @@ Name | Type |
 ▸ **query**<**R**, **I**>(`queryText`: string, `values`: any[], `callback`: function): *void*
 
 *Inherited from void*
-
-Defined in node_modules/@types/pg/index.d.ts:195
 
 **Type parameters:**
 
@@ -733,8 +667,6 @@ ___
 
 *Overrides void*
 
-Defined in node_modules/@types/node/events.d.ts:32
-
 **Parameters:**
 
 Name | Type |
@@ -753,8 +685,6 @@ ___
 
 *Overrides void*
 
-Defined in node_modules/@types/node/events.d.ts:28
-
 **Parameters:**
 
 Name | Type |
@@ -772,8 +702,6 @@ ___
 *Inherited from void*
 
 *Overrides void*
-
-Defined in node_modules/@types/node/events.d.ts:26
 
 **Parameters:**
 
@@ -799,8 +727,6 @@ ___
 
 *Inherited from void*
 
-Defined in node_modules/@types/pg/index.d.ts:202
-
 **Returns:** *void*
 
 ___
@@ -812,8 +738,6 @@ ___
 *Inherited from void*
 
 *Overrides void*
-
-Defined in node_modules/@types/node/events.d.ts:29
 
 **Parameters:**
 
@@ -830,8 +754,6 @@ ___
 ▸ **listenerCount**(`emitter`: EventEmitter, `event`: string | symbol): *number*
 
 *Inherited from void*
-
-Defined in node_modules/@types/node/events.d.ts:18
 
 **`deprecated`** since v4.0.0
 

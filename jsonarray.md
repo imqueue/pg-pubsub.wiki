@@ -63,8 +63,6 @@ Represents JSON-serializable array
 
 • **Array**: *ArrayConstructor*
 
-Defined in node_modules/typescript/lib/lib.es5.d.ts:1385
-
 ___
 
 ###  length
@@ -72,8 +70,6 @@ ___
 • **length**: *number*
 
 *Inherited from void*
-
-Defined in node_modules/typescript/lib/lib.es5.d.ts:1215
 
 Gets or sets the length of the array. This is a number one higher than the highest element defined in an array.
 
@@ -84,8 +80,6 @@ Gets or sets the length of the array. This is a number one higher than the highe
 ▸ **[Symbol.iterator]**(): *IterableIterator‹[AnyJson](../globals#anyjson)›*
 
 *Inherited from void*
-
-Defined in node_modules/typescript/lib/lib.es2015.iterable.d.ts:60
 
 Iterator
 
@@ -98,8 +92,6 @@ ___
 ▸ **[Symbol.unscopables]**(): *object*
 
 *Inherited from void*
-
-Defined in node_modules/typescript/lib/lib.es2015.symbol.wellknown.d.ts:94
 
 Returns an object whose properties have the value 'true'
 when they will be absent when used in a 'with' statement.
@@ -128,8 +120,6 @@ ___
 
 *Inherited from void*
 
-Defined in node_modules/typescript/lib/lib.es5.d.ts:1237
-
 Combines two or more arrays.
 
 **Parameters:**
@@ -143,8 +133,6 @@ Name | Type | Description |
 ▸ **concat**(...`items`: T | ConcatArray‹T›[]): *[AnyJson](../globals#anyjson)[]*
 
 *Inherited from void*
-
-Defined in node_modules/typescript/lib/lib.es5.d.ts:1242
 
 Combines two or more arrays.
 
@@ -163,8 +151,6 @@ ___
 ▸ **copyWithin**(`target`: number, `start`: number, `end?`: undefined | number): *this*
 
 *Inherited from void*
-
-Defined in node_modules/typescript/lib/lib.es2015.core.d.ts:64
 
 Returns the this object after copying a section of the array identified by start and end
 to the same array starting at position target
@@ -187,8 +173,6 @@ ___
 
 *Inherited from void*
 
-Defined in node_modules/typescript/lib/lib.es2015.iterable.d.ts:65
-
 Returns an iterable of key, value pairs for every entry in the array
 
 **Returns:** *IterableIterator‹[number, [AnyJson](../globals#anyjson)]›*
@@ -200,8 +184,6 @@ ___
 ▸ **every**(`callbackfn`: function, `thisArg?`: any): *boolean*
 
 *Inherited from void*
-
-Defined in node_modules/typescript/lib/lib.es5.d.ts:1310
 
 Determines whether all the members of an array satisfy the specified test.
 
@@ -238,8 +220,6 @@ ___
 
 *Inherited from void*
 
-Defined in node_modules/typescript/lib/lib.es2015.core.d.ts:53
-
 Returns the this object after filling the section identified by start and end with value
 
 **Parameters:**
@@ -259,8 +239,6 @@ ___
 ▸ **filter**<**S**>(`callbackfn`: function, `thisArg?`: any): *S[]*
 
 *Inherited from void*
-
-Defined in node_modules/typescript/lib/lib.es5.d.ts:1337
 
 Returns the elements of an array that meet the condition specified in a callback function.
 
@@ -294,8 +272,6 @@ An object to which the this keyword can refer in the callbackfn function. If thi
 
 *Inherited from void*
 
-Defined in node_modules/typescript/lib/lib.es5.d.ts:1343
-
 Returns the elements of an array that meet the condition specified in a callback function.
 
 **Parameters:**
@@ -327,8 +303,6 @@ ___
 ▸ **find**<**S**>(`predicate`: function, `thisArg?`: any): *S | undefined*
 
 *Inherited from void*
-
-Defined in node_modules/typescript/lib/lib.es2015.core.d.ts:31
 
 Returns the value of the first element in the array where predicate is true, and undefined
 otherwise.
@@ -367,8 +341,6 @@ predicate. If it is not provided, undefined is used instead.
 
 *Inherited from void*
 
-Defined in node_modules/typescript/lib/lib.es2015.core.d.ts:32
-
 **Parameters:**
 
 ▪ **predicate**: *function*
@@ -394,8 +366,6 @@ ___
 ▸ **findIndex**(`predicate`: function, `thisArg?`: any): *number*
 
 *Inherited from void*
-
-Defined in node_modules/typescript/lib/lib.es2015.core.d.ts:43
 
 Returns the index of the first element in the array where predicate is true, and -1
 otherwise.
@@ -433,8 +403,6 @@ ___
 
 *Inherited from void*
 
-Defined in node_modules/typescript/lib/lib.es2019.array.d.ts:158
-
 Returns a new array with all sub-array elements concatenated into it recursively up to the
 specified depth.
 
@@ -454,8 +422,6 @@ Name | Type | Description |
 ▸ **flat**<**U**>(`this`: U[][][][][][][], `depth`: 6): *U[]*
 
 *Inherited from void*
-
-Defined in node_modules/typescript/lib/lib.es2019.array.d.ts:166
 
 Returns a new array with all sub-array elements concatenated into it recursively up to the
 specified depth.
@@ -477,8 +443,6 @@ Name | Type | Description |
 
 *Inherited from void*
 
-Defined in node_modules/typescript/lib/lib.es2019.array.d.ts:174
-
 Returns a new array with all sub-array elements concatenated into it recursively up to the
 specified depth.
 
@@ -498,8 +462,6 @@ Name | Type | Description |
 ▸ **flat**<**U**>(`this`: U[][][][][], `depth`: 4): *U[]*
 
 *Inherited from void*
-
-Defined in node_modules/typescript/lib/lib.es2019.array.d.ts:182
 
 Returns a new array with all sub-array elements concatenated into it recursively up to the
 specified depth.
@@ -521,8 +483,6 @@ Name | Type | Description |
 
 *Inherited from void*
 
-Defined in node_modules/typescript/lib/lib.es2019.array.d.ts:190
-
 Returns a new array with all sub-array elements concatenated into it recursively up to the
 specified depth.
 
@@ -542,8 +502,6 @@ Name | Type | Description |
 ▸ **flat**<**U**>(`this`: U[][][], `depth`: 2): *U[]*
 
 *Inherited from void*
-
-Defined in node_modules/typescript/lib/lib.es2019.array.d.ts:198
 
 Returns a new array with all sub-array elements concatenated into it recursively up to the
 specified depth.
@@ -565,8 +523,6 @@ Name | Type | Description |
 
 *Inherited from void*
 
-Defined in node_modules/typescript/lib/lib.es2019.array.d.ts:206
-
 Returns a new array with all sub-array elements concatenated into it recursively up to the
 specified depth.
 
@@ -587,8 +543,6 @@ Name | Type | Description |
 
 *Inherited from void*
 
-Defined in node_modules/typescript/lib/lib.es2019.array.d.ts:214
-
 Returns a new array with all sub-array elements concatenated into it recursively up to the
 specified depth.
 
@@ -608,8 +562,6 @@ Name | Type | Description |
 ▸ **flat**<**U**>(`depth?`: undefined | number): *any[]*
 
 *Inherited from void*
-
-Defined in node_modules/typescript/lib/lib.es2019.array.d.ts:222
 
 Returns a new array with all sub-array elements concatenated into it recursively up to the
 specified depth. If no depth is provided, flat method defaults to the depth of 1.
@@ -633,8 +585,6 @@ ___
 ▸ **flatMap**<**U**, **This**>(`callback`: function, `thisArg?`: This): *U[]*
 
 *Inherited from void*
-
-Defined in node_modules/typescript/lib/lib.es2019.array.d.ts:147
 
 Calls a defined callback function on each element of an array. Then, flattens the result into
 a new array.
@@ -679,8 +629,6 @@ ___
 
 *Inherited from void*
 
-Defined in node_modules/typescript/lib/lib.es5.d.ts:1325
-
 Performs the specified action for each element in an array.
 
 **Parameters:**
@@ -713,8 +661,6 @@ ___
 
 *Inherited from void*
 
-Defined in node_modules/typescript/lib/lib.es2016.array.include.d.ts:27
-
 Determines whether an array includes a certain element, returning true or false as appropriate.
 
 **Parameters:**
@@ -733,8 +679,6 @@ ___
 ▸ **indexOf**(`searchElement`: [AnyJson](../globals#anyjson), `fromIndex?`: undefined | number): *number*
 
 *Inherited from void*
-
-Defined in node_modules/typescript/lib/lib.es5.d.ts:1295
 
 Returns the index of the first occurrence of a value in an array.
 
@@ -755,8 +699,6 @@ ___
 
 *Inherited from void*
 
-Defined in node_modules/typescript/lib/lib.es5.d.ts:1247
-
 Adds all the elements of an array separated by the specified separator string.
 
 **Parameters:**
@@ -775,8 +717,6 @@ ___
 
 *Inherited from void*
 
-Defined in node_modules/typescript/lib/lib.es2015.iterable.d.ts:70
-
 Returns an iterable of keys in the array
 
 **Returns:** *IterableIterator‹number›*
@@ -788,8 +728,6 @@ ___
 ▸ **lastIndexOf**(`searchElement`: [AnyJson](../globals#anyjson), `fromIndex?`: undefined | number): *number*
 
 *Inherited from void*
-
-Defined in node_modules/typescript/lib/lib.es5.d.ts:1301
 
 Returns the index of the last occurrence of a specified value in an array.
 
@@ -809,8 +747,6 @@ ___
 ▸ **map**<**U**>(`callbackfn`: function, `thisArg?`: any): *U[]*
 
 *Inherited from void*
-
-Defined in node_modules/typescript/lib/lib.es5.d.ts:1331
 
 Calls a defined callback function on each element of an array, and returns an array that contains the results.
 
@@ -848,8 +784,6 @@ ___
 
 *Inherited from void*
 
-Defined in node_modules/typescript/lib/lib.es5.d.ts:1227
-
 Removes the last element from an array and returns it.
 
 **Returns:** *[AnyJson](../globals#anyjson) | undefined*
@@ -861,8 +795,6 @@ ___
 ▸ **push**(...`items`: [AnyJson](../globals#anyjson)[]): *number*
 
 *Inherited from void*
-
-Defined in node_modules/typescript/lib/lib.es5.d.ts:1232
 
 Appends new elements to an array, and returns the new length of the array.
 
@@ -881,8 +813,6 @@ ___
 ▸ **reduce**(`callbackfn`: function): *[AnyJson](../globals#anyjson)*
 
 *Inherited from void*
-
-Defined in node_modules/typescript/lib/lib.es5.d.ts:1349
 
 Calls the specified callback function for all the elements in an array. The return value of the callback function is the accumulated result, and is provided as an argument in the next call to the callback function.
 
@@ -909,8 +839,6 @@ Name | Type |
 
 *Inherited from void*
 
-Defined in node_modules/typescript/lib/lib.es5.d.ts:1350
-
 **Parameters:**
 
 ▪ **callbackfn**: *function*
@@ -933,8 +861,6 @@ Name | Type |
 ▸ **reduce**<**U**>(`callbackfn`: function, `initialValue`: U): *U*
 
 *Inherited from void*
-
-Defined in node_modules/typescript/lib/lib.es5.d.ts:1356
 
 Calls the specified callback function for all the elements in an array. The return value of the callback function is the accumulated result, and is provided as an argument in the next call to the callback function.
 
@@ -973,8 +899,6 @@ ___
 
 *Inherited from void*
 
-Defined in node_modules/typescript/lib/lib.es5.d.ts:1362
-
 Calls the specified callback function for all the elements in an array, in descending order. The return value of the callback function is the accumulated result, and is provided as an argument in the next call to the callback function.
 
 **Parameters:**
@@ -1000,8 +924,6 @@ Name | Type |
 
 *Inherited from void*
 
-Defined in node_modules/typescript/lib/lib.es5.d.ts:1363
-
 **Parameters:**
 
 ▪ **callbackfn**: *function*
@@ -1024,8 +946,6 @@ Name | Type |
 ▸ **reduceRight**<**U**>(`callbackfn`: function, `initialValue`: U): *U*
 
 *Inherited from void*
-
-Defined in node_modules/typescript/lib/lib.es5.d.ts:1369
 
 Calls the specified callback function for all the elements in an array, in descending order. The return value of the callback function is the accumulated result, and is provided as an argument in the next call to the callback function.
 
@@ -1064,8 +984,6 @@ ___
 
 *Inherited from void*
 
-Defined in node_modules/typescript/lib/lib.es5.d.ts:1251
-
 Reverses the elements in an Array.
 
 **Returns:** *[AnyJson](../globals#anyjson)[]*
@@ -1078,8 +996,6 @@ ___
 
 *Inherited from void*
 
-Defined in node_modules/typescript/lib/lib.es5.d.ts:1255
-
 Removes the first element from an array and returns it.
 
 **Returns:** *[AnyJson](../globals#anyjson) | undefined*
@@ -1091,8 +1007,6 @@ ___
 ▸ **slice**(`start?`: undefined | number, `end?`: undefined | number): *[AnyJson](../globals#anyjson)[]*
 
 *Inherited from void*
-
-Defined in node_modules/typescript/lib/lib.es5.d.ts:1261
 
 Returns a section of an array.
 
@@ -1112,8 +1026,6 @@ ___
 ▸ **some**(`callbackfn`: function, `thisArg?`: any): *boolean*
 
 *Inherited from void*
-
-Defined in node_modules/typescript/lib/lib.es5.d.ts:1319
 
 Determines whether the specified callback function returns true for any element of an array.
 
@@ -1150,8 +1062,6 @@ ___
 
 *Inherited from void*
 
-Defined in node_modules/typescript/lib/lib.es5.d.ts:1271
-
 Sorts an array.
 
 **Parameters:**
@@ -1170,8 +1080,6 @@ ___
 
 *Inherited from void*
 
-Defined in node_modules/typescript/lib/lib.es5.d.ts:1277
-
 Removes elements from an array and, if necessary, inserts new elements in their place, returning the deleted elements.
 
 **Parameters:**
@@ -1186,8 +1094,6 @@ Name | Type | Description |
 ▸ **splice**(`start`: number, `deleteCount`: number, ...`items`: [AnyJson](../globals#anyjson)[]): *[AnyJson](../globals.md#anyjson)[]*
 
 *Inherited from void*
-
-Defined in node_modules/typescript/lib/lib.es5.d.ts:1284
 
 Removes elements from an array and, if necessary, inserts new elements in their place, returning the deleted elements.
 
@@ -1209,8 +1115,6 @@ ___
 
 *Inherited from void*
 
-Defined in node_modules/typescript/lib/lib.es5.d.ts:1223
-
 Returns a string representation of an array. The elements are converted to string using their toLocalString methods.
 
 **Returns:** *string*
@@ -1223,8 +1127,6 @@ ___
 
 *Inherited from void*
 
-Defined in node_modules/typescript/lib/lib.es5.d.ts:1219
-
 Returns a string representation of an array.
 
 **Returns:** *string*
@@ -1236,8 +1138,6 @@ ___
 ▸ **unshift**(...`items`: [AnyJson](../globals#anyjson)[]): *number*
 
 *Inherited from void*
-
-Defined in node_modules/typescript/lib/lib.es5.d.ts:1289
 
 Inserts new elements at the start of an array.
 
@@ -1256,8 +1156,6 @@ ___
 ▸ **values**(): *IterableIterator‹[AnyJson](../globals#anyjson)›*
 
 *Inherited from void*
-
-Defined in node_modules/typescript/lib/lib.es2015.iterable.d.ts:75
 
 Returns an iterable of values in the array
 

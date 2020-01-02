@@ -44,8 +44,6 @@ named channels.
 
 • **channel**(`payload`: [AnyJson](../globals#anyjson)): *void*
 
-*Defined in [src/types/events.ts:26](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/types/events.ts#L26)*
-
 Channel listener event, occurs whenever the listening channel gets a new
 payload message.
 
@@ -67,8 +65,6 @@ Name | Type | Description |
 
 *Inherited from void*
 
-Defined in node_modules/@types/node/events.d.ts:19
-
 ## Methods
 
 ###  addListener
@@ -78,8 +74,6 @@ Defined in node_modules/@types/node/events.d.ts:19
 *Inherited from void*
 
 *Overrides void*
-
-Defined in node_modules/@types/node/events.d.ts:21
 
 **Parameters:**
 
@@ -107,8 +101,6 @@ ___
 
 *Overrides void*
 
-Defined in node_modules/@types/node/events.d.ts:33
-
 **Parameters:**
 
 Name | Type |
@@ -128,8 +120,6 @@ ___
 
 *Overrides void*
 
-Defined in node_modules/@types/node/events.d.ts:34
-
 **Returns:** *Array‹string | symbol›*
 
 ___
@@ -142,8 +132,6 @@ ___
 
 *Overrides void*
 
-Defined in node_modules/@types/node/events.d.ts:30
-
 **Returns:** *number*
 
 ___
@@ -155,8 +143,6 @@ ___
 *Inherited from void*
 
 *Overrides void*
-
-Defined in node_modules/@types/node/events.d.ts:35
 
 **Parameters:**
 
@@ -176,8 +162,6 @@ ___
 
 *Overrides void*
 
-Defined in node_modules/@types/node/events.d.ts:31
-
 **Parameters:**
 
 Name | Type |
@@ -195,8 +179,6 @@ ___
 *Inherited from void*
 
 *Overrides void*
-
-Defined in node_modules/@types/node/events.d.ts:27
 
 **Parameters:**
 
@@ -222,8 +204,6 @@ ___
 
 *Overrides void*
 
-*Defined in [src/PgChannelEmitter.ts:27](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/PgChannelEmitter.ts#L27)*
-
 Sets channel listener event handler
 
 **Parameters:**
@@ -242,8 +222,6 @@ ___
 ▸ **once**(`channelName`: string, `listener`: [channel](pgchannelemitter#channel)): *this*
 
 *Overrides void*
-
-*Defined in [src/PgChannelEmitter.ts:36](https://github.com/imqueue/pg-pubsub/blob/f8f91d9/src/PgChannelEmitter.ts#L36)*
 
 Sets channel listener event handler which will be fired only one time
 
@@ -265,8 +243,6 @@ ___
 *Inherited from void*
 
 *Overrides void*
-
-Defined in node_modules/@types/node/events.d.ts:24
 
 **Parameters:**
 
@@ -294,8 +270,6 @@ ___
 
 *Overrides void*
 
-Defined in node_modules/@types/node/events.d.ts:25
-
 **Parameters:**
 
 ▪ **event**: *string | symbol*
@@ -322,8 +296,6 @@ ___
 
 *Overrides void*
 
-Defined in node_modules/@types/node/events.d.ts:32
-
 **Parameters:**
 
 Name | Type |
@@ -342,8 +314,6 @@ ___
 
 *Overrides void*
 
-Defined in node_modules/@types/node/events.d.ts:28
-
 **Parameters:**
 
 Name | Type |
@@ -361,8 +331,6 @@ ___
 *Inherited from void*
 
 *Overrides void*
-
-Defined in node_modules/@types/node/events.d.ts:26
 
 **Parameters:**
 
@@ -390,8 +358,6 @@ ___
 
 *Overrides void*
 
-Defined in node_modules/@types/node/events.d.ts:29
-
 **Parameters:**
 
 Name | Type |
@@ -407,8 +373,6 @@ ___
 ▸ **listenerCount**(`emitter`: EventEmitter, `event`: string | symbol): *number*
 
 *Inherited from void*
-
-Defined in node_modules/@types/node/events.d.ts:18
 
 **`deprecated`** since v4.0.0
 
