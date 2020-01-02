@@ -4,20 +4,20 @@
 
 ### Classes
 
-* [NoLock](nolock)
-* [PgChannelEmitter](pgchannelemitter)
-* [PgIpLock](pgiplock)
-* [PgPubSub](pgpubsub)
+* [NoLock](NoLock)
+* [PgChannelEmitter](PgChannelEmitter)
+* [PgIpLock](PgIpLock)
+* [PgPubSub](PgPubSub)
 
 ### Interfaces
 
-* [AnyLock](anylock)
-* [AnyLogger](anylogger)
+* [AnyLock](AnyLock)
+* [AnyLogger](AnyLogger)
 * [JsonArray](jsonarray)
 * [JsonMap](jsonmap)
-* [PgClient](pgclient)
-* [PgIpLockOptions](pgiplockoptions)
-* [PgPubSubOptions](pgpubsuboptions)
+* [PgClient](PgClient)
+* [PgIpLockOptions](PgIpLockOptions)
+* [PgPubSubOptions](PgPubSubOptions)
 
 ### Type aliases
 
@@ -59,7 +59,7 @@ ___
 
 ### `Const` DefaultOptions
 
-• **DefaultOptions**: *[PgPubSubOptions](pgpubsuboptions)* =  Object.freeze({
+• **DefaultOptions**: *[PgPubSubOptions](PgPubSubOptions)* =  Object.freeze({
     retryLimit: RETRY_LIMIT,
     retryDelay: RETRY_DELAY,
     singleListener: IS_ONE_PROCESS,
@@ -119,7 +119,7 @@ ___
 
 ###  pack
 
-▸ **pack**(`input`: [AnyJson](#anyjson), `logger?`: [AnyLogger](anylogger.md), `pretty`: boolean): *string*
+▸ **pack**(`input`: [AnyJson](#anyjson), `logger?`: [AnyLogger](AnyLogger.md), `pretty`: boolean): *string*
 
 Serializes given input object to JSON string. On error will return
 serialized null value
@@ -129,7 +129,7 @@ serialized null value
 Name | Type | Default | Description |
 ------ | ------ | ------ | ------ |
 `input` | [AnyJson](#anyjson) | - | serializable object |
-`logger?` | [AnyLogger](anylogger) | - | - |
+`logger?` | [AnyLogger](AnyLogger) | - | - |
 `pretty` | boolean | false | - |
 
 **Returns:** *string*
@@ -149,7 +149,7 @@ ___
 
 ###  unpack
 
-▸ **unpack**(`input?`: undefined | string, `logger?`: [AnyLogger](anylogger)): *[AnyJson](globals.md#anyjson)*
+▸ **unpack**(`input?`: undefined | string, `logger?`: [AnyLogger](AnyLogger)): *[AnyJson](globals.md#anyjson)*
 
 Deserializes given input JSON string to corresponding JSON value object.
 On error will return empty object
@@ -159,6 +159,6 @@ On error will return empty object
 Name | Type | Description |
 ------ | ------ | ------ |
 `input?` | undefined &#124; string | string to deserialize |
-`logger?` | [AnyLogger](anylogger) | - |
+`logger?` | [AnyLogger](AnyLogger) | - |
 
 **Returns:** *[AnyJson](#anyjson)*
