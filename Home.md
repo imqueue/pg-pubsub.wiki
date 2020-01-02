@@ -13,8 +13,8 @@
 
 * [AnyLock](AnyLock)
 * [AnyLogger](AnyLogger)
-* [JsonArray](jsonarray)
-* [JsonMap](jsonmap)
+* [JsonArray](JsonArray)
+* [JsonMap](JsonMap)
 * [PgClient](PgClient)
 * [PgIpLockOptions](PgIpLockOptions)
 * [PgPubSubOptions](PgPubSubOptions)
@@ -45,7 +45,7 @@
 
 ###  AnyJson
 
-Ƭ **AnyJson**: *boolean | number | string | null | [JsonArray](jsonarray) | [JsonMap](jsonmap.md)*
+Ƭ **AnyJson**: *boolean | number | string | null | [JsonArray](JsonArray) | [JsonMap](JsonMap.md)*
 
 Represents any JSON-serializable value
 
