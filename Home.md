@@ -1,4 +1,4 @@
-# @imqueue/pg-pubsub - v1.3.1
+# @imqueue/pg-pubsub - v1.3.3
 
 ## Index
 
@@ -38,6 +38,7 @@
 ### Functions
 
 * [pack](#pack)
+* [stringify](#stringify)
 * [terminate](#terminate)
 * [unpack](#unpack)
 
@@ -128,9 +129,29 @@ serialized null value
 
 Name | Type | Default | Description |
 ------ | ------ | ------ | ------ |
-`input` | [AnyJson](#anyjson) | - | serializable object |
+`input` | [AnyJson](#anyjson) | - | serializable value |
 `logger?` | [AnyLogger](AnyLogger) | - | - |
 `pretty` | boolean | false | - |
+
+**Returns:** *string*
+
+___
+
+###  stringify
+
+▸ **stringify**(`input`: [AnyJson](#anyjson), `pretty?`: undefined | false | true): *string*
+
+Performs JSON.stringify on a given input taking into account
+pretty flag.
+
+**`access`** private
+
+**Parameters:**
+
+Name | Type | Description |
+------ | ------ | ------ |
+`input` | [AnyJson](#anyjson) | serializable value |
+`pretty?` | undefined &#124; false &#124; true | - |
 
 **Returns:** *string*
 
