@@ -24,8 +24,6 @@ Acquire re-try interval. See [PgPubSubOptions.acquireInterval](PgPubSubOptions#a
 
 **`see`** PgPubSubOptions.acquireInterval
 
-**`type`** {number}
-
 ___
 
 ###  logger
@@ -34,8 +32,6 @@ ___
 
 Logger to be used for log messages produced by lock instances. Any
 logger which follows [AnyLogger](AnyLogger) interface is suitable.
-
-**`type`** {AnyLogger}
 
 ___
 
@@ -46,5 +42,3 @@ ___
 PostgreSQL database connection client instance of [PgClient](PgClient) interface.
 Lock will not create connection itself, but await the connection client
 to be provided explicitly.
-
-**`type`** {PgClient}

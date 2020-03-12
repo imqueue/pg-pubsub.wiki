@@ -17,7 +17,6 @@ Extends `pg.Client` with additional properties
 ### Properties
 
 * [appName](PgClient#appname)
-* [defaultMaxListeners](PgClient#static-defaultmaxlisteners)
 
 ### Methods
 
@@ -45,7 +44,6 @@ Extends `pg.Client` with additional properties
 * [removeListener](PgClient#removelistener)
 * [resumeDrain](PgClient#resumedrain)
 * [setMaxListeners](PgClient#setmaxlisteners)
-* [listenerCount](PgClient#static-listenercount)
 
 ## Constructors
 
@@ -53,7 +51,7 @@ Extends `pg.Client` with additional properties
 
 \+ **new PgClient**(`config?`: string | ClientConfig): *[PgClient](PgClient)*
 
-*Inherited from void*
+*Inherited from [PgClient](PgClient).[constructor](PgClient.md#constructor)*
 
 *Overrides void*
 
@@ -71,23 +69,13 @@ Name | Type |
 
 • **appName**: *string*
 
-___
-
-### `Static` defaultMaxListeners
-
-▪ **defaultMaxListeners**: *number*
-
-*Inherited from void*
-
 ## Methods
 
 ###  addListener
 
 ▸ **addListener**(`event`: string | symbol, `listener`: function): *this*
 
-*Inherited from void*
-
-*Overrides void*
+*Inherited from [PgClient](PgClient).[addListener](PgClient.md#addlistener)*
 
 **Parameters:**
 
@@ -111,13 +99,13 @@ ___
 
 ▸ **connect**(): *Promise‹void›*
 
-*Inherited from void*
+*Inherited from [PgClient](PgClient).[connect](PgClient.md#connect)*
 
 **Returns:** *Promise‹void›*
 
 ▸ **connect**(`callback`: function): *void*
 
-*Inherited from void*
+*Inherited from [PgClient](PgClient).[connect](PgClient.md#connect)*
 
 **Parameters:**
 
@@ -139,7 +127,7 @@ ___
 
 ▸ **copyFrom**(`queryText`: string): *stream.Writable*
 
-*Inherited from void*
+*Inherited from [PgClient](PgClient).[copyFrom](PgClient.md#copyfrom)*
 
 **Parameters:**
 
@@ -155,7 +143,7 @@ ___
 
 ▸ **copyTo**(`queryText`: string): *stream.Readable*
 
-*Inherited from void*
+*Inherited from [PgClient](PgClient).[copyTo](PgClient.md#copyto)*
 
 **Parameters:**
 
@@ -171,9 +159,7 @@ ___
 
 ▸ **emit**(`event`: string | symbol, ...`args`: any[]): *boolean*
 
-*Inherited from void*
-
-*Overrides void*
+*Inherited from [PgClient](PgClient).[emit](PgClient.md#emit)*
 
 **Parameters:**
 
@@ -190,13 +176,13 @@ ___
 
 ▸ **end**(): *Promise‹void›*
 
-*Inherited from void*
+*Inherited from [PgClient](PgClient).[end](PgClient.md#end)*
 
 **Returns:** *Promise‹void›*
 
 ▸ **end**(`callback`: function): *void*
 
-*Inherited from void*
+*Inherited from [PgClient](PgClient).[end](PgClient.md#end)*
 
 **Parameters:**
 
@@ -218,7 +204,7 @@ ___
 
 ▸ **escapeIdentifier**(`str`: string): *string*
 
-*Inherited from void*
+*Inherited from [PgClient](PgClient).[escapeIdentifier](PgClient.md#escapeidentifier)*
 
 **Parameters:**
 
@@ -234,7 +220,7 @@ ___
 
 ▸ **escapeLiteral**(`str`: string): *string*
 
-*Inherited from void*
+*Inherited from [PgClient](PgClient).[escapeLiteral](PgClient.md#escapeliteral)*
 
 **Parameters:**
 
@@ -248,13 +234,11 @@ ___
 
 ###  eventNames
 
-▸ **eventNames**(): *Array‹string | symbol›*
+▸ **eventNames**(): *[Array](JsonArray#array)‹string | symbol›*
 
-*Inherited from void*
+*Inherited from [PgClient](PgClient).[eventNames](PgClient.md#eventnames)*
 
-*Overrides void*
-
-**Returns:** *Array‹string | symbol›*
+**Returns:** *[Array](JsonArray#array)‹string | symbol›*
 
 ___
 
@@ -262,9 +246,7 @@ ___
 
 ▸ **getMaxListeners**(): *number*
 
-*Inherited from void*
-
-*Overrides void*
+*Inherited from [PgClient](PgClient).[getMaxListeners](PgClient.md#getmaxlisteners)*
 
 **Returns:** *number*
 
@@ -274,9 +256,7 @@ ___
 
 ▸ **listenerCount**(`type`: string | symbol): *number*
 
-*Inherited from void*
-
-*Overrides void*
+*Inherited from [PgClient](PgClient).[listenerCount](PgClient.md#listenercount)*
 
 **Parameters:**
 
@@ -292,9 +272,7 @@ ___
 
 ▸ **listeners**(`event`: string | symbol): *Function[]*
 
-*Inherited from void*
-
-*Overrides void*
+*Inherited from [PgClient](PgClient).[listeners](PgClient.md#listeners)*
 
 **Parameters:**
 
@@ -310,9 +288,7 @@ ___
 
 ▸ **off**(`event`: string | symbol, `listener`: function): *this*
 
-*Inherited from void*
-
-*Overrides void*
+*Inherited from [PgClient](PgClient).[off](PgClient.md#off)*
 
 **Parameters:**
 
@@ -336,7 +312,7 @@ ___
 
 ▸ **on**(`event`: "drain", `listener`: function): *this*
 
-*Inherited from void*
+*Inherited from [PgClient](PgClient).[on](PgClient.md#on)*
 
 *Overrides void*
 
@@ -352,7 +328,7 @@ ___
 
 ▸ **on**(`event`: "error" | "notice", `listener`: function): *this*
 
-*Inherited from void*
+*Inherited from [PgClient](PgClient).[on](PgClient.md#on)*
 
 *Overrides void*
 
@@ -374,7 +350,7 @@ Name | Type |
 
 ▸ **on**(`event`: "notification", `listener`: function): *this*
 
-*Inherited from void*
+*Inherited from [PgClient](PgClient).[on](PgClient.md#on)*
 
 *Overrides void*
 
@@ -396,7 +372,7 @@ Name | Type |
 
 ▸ **on**(`event`: "end", `listener`: function): *this*
 
-*Inherited from void*
+*Inherited from [PgClient](PgClient).[on](PgClient.md#on)*
 
 *Overrides void*
 
@@ -416,9 +392,7 @@ ___
 
 ▸ **once**(`event`: string | symbol, `listener`: function): *this*
 
-*Inherited from void*
-
-*Overrides void*
+*Inherited from [PgClient](PgClient).[once](PgClient.md#once)*
 
 **Parameters:**
 
@@ -442,7 +416,7 @@ ___
 
 ▸ **pauseDrain**(): *void*
 
-*Inherited from void*
+*Inherited from [PgClient](PgClient).[pauseDrain](PgClient.md#pausedrain)*
 
 **Returns:** *void*
 
@@ -452,9 +426,7 @@ ___
 
 ▸ **prependListener**(`event`: string | symbol, `listener`: function): *this*
 
-*Inherited from void*
-
-*Overrides void*
+*Inherited from [PgClient](PgClient).[prependListener](PgClient.md#prependlistener)*
 
 **Parameters:**
 
@@ -478,9 +450,7 @@ ___
 
 ▸ **prependOnceListener**(`event`: string | symbol, `listener`: function): *this*
 
-*Inherited from void*
-
-*Overrides void*
+*Inherited from [PgClient](PgClient).[prependOnceListener](PgClient.md#prependoncelistener)*
 
 **Parameters:**
 
@@ -504,7 +474,7 @@ ___
 
 ▸ **query**<**T**>(`queryStream`: T): *T*
 
-*Inherited from void*
+*Inherited from [PgClient](PgClient).[query](PgClient.md#query)*
 
 **Type parameters:**
 
@@ -520,7 +490,7 @@ Name | Type |
 
 ▸ **query**<**R**, **I**>(`queryConfig`: QueryArrayConfig‹I›, `values?`: I): *Promise‹QueryArrayResult‹R››*
 
-*Inherited from void*
+*Inherited from [PgClient](PgClient).[query](PgClient.md#query)*
 
 **Type parameters:**
 
@@ -539,7 +509,7 @@ Name | Type |
 
 ▸ **query**<**R**, **I**>(`queryConfig`: QueryConfig‹I›): *Promise‹QueryResult‹R››*
 
-*Inherited from void*
+*Inherited from [PgClient](PgClient).[query](PgClient.md#query)*
 
 **Type parameters:**
 
@@ -557,7 +527,7 @@ Name | Type |
 
 ▸ **query**<**R**, **I**>(`queryTextOrConfig`: string | QueryConfig‹I›, `values?`: I): *Promise‹QueryResult‹R››*
 
-*Inherited from void*
+*Inherited from [PgClient](PgClient).[query](PgClient.md#query)*
 
 **Type parameters:**
 
@@ -576,7 +546,7 @@ Name | Type |
 
 ▸ **query**<**R**, **I**>(`queryConfig`: QueryArrayConfig‹I›, `callback`: function): *void*
 
-*Inherited from void*
+*Inherited from [PgClient](PgClient).[query](PgClient.md#query)*
 
 **Type parameters:**
 
@@ -603,7 +573,7 @@ Name | Type |
 
 ▸ **query**<**R**, **I**>(`queryTextOrConfig`: string | QueryConfig‹I›, `callback`: function): *void*
 
-*Inherited from void*
+*Inherited from [PgClient](PgClient).[query](PgClient.md#query)*
 
 **Type parameters:**
 
@@ -630,7 +600,7 @@ Name | Type |
 
 ▸ **query**<**R**, **I**>(`queryText`: string, `values`: any[], `callback`: function): *void*
 
-*Inherited from void*
+*Inherited from [PgClient](PgClient).[query](PgClient.md#query)*
 
 **Type parameters:**
 
@@ -663,9 +633,7 @@ ___
 
 ▸ **rawListeners**(`event`: string | symbol): *Function[]*
 
-*Inherited from void*
-
-*Overrides void*
+*Inherited from [PgClient](PgClient).[rawListeners](PgClient.md#rawlisteners)*
 
 **Parameters:**
 
@@ -681,9 +649,7 @@ ___
 
 ▸ **removeAllListeners**(`event?`: string | symbol): *this*
 
-*Inherited from void*
-
-*Overrides void*
+*Inherited from [PgClient](PgClient).[removeAllListeners](PgClient.md#removealllisteners)*
 
 **Parameters:**
 
@@ -699,9 +665,7 @@ ___
 
 ▸ **removeListener**(`event`: string | symbol, `listener`: function): *this*
 
-*Inherited from void*
-
-*Overrides void*
+*Inherited from [PgClient](PgClient).[removeListener](PgClient.md#removelistener)*
 
 **Parameters:**
 
@@ -725,7 +689,7 @@ ___
 
 ▸ **resumeDrain**(): *void*
 
-*Inherited from void*
+*Inherited from [PgClient](PgClient).[resumeDrain](PgClient.md#resumedrain)*
 
 **Returns:** *void*
 
@@ -735,9 +699,7 @@ ___
 
 ▸ **setMaxListeners**(`n`: number): *this*
 
-*Inherited from void*
-
-*Overrides void*
+*Inherited from [PgClient](PgClient).[setMaxListeners](PgClient.md#setmaxlisteners)*
 
 **Parameters:**
 
@@ -746,22 +708,3 @@ Name | Type |
 `n` | number |
 
 **Returns:** *this*
-
-___
-
-### `Static` listenerCount
-
-▸ **listenerCount**(`emitter`: EventEmitter, `event`: string | symbol): *number*
-
-*Inherited from void*
-
-**`deprecated`** since v4.0.0
-
-**Parameters:**
-
-Name | Type |
------- | ------ |
-`emitter` | EventEmitter |
-`event` | string &#124; symbol |
-
-**Returns:** *number*

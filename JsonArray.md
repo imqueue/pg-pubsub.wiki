@@ -4,7 +4,7 @@ Represents JSON-serializable array
 
 ## Hierarchy
 
-* Array‹[AnyJson](../globals#anyjson)›
+* [Array](JsonArray#array)‹[AnyJson](../globals.md#anyjson)›
 
   ↳ **JsonArray**
 
@@ -69,7 +69,7 @@ ___
 
 • **length**: *number*
 
-*Inherited from void*
+*Inherited from [JsonArray](JsonArray).[length](JsonArray.md#length)*
 
 Gets or sets the length of the array. This is a number one higher than the highest element defined in an array.
 
@@ -79,7 +79,7 @@ Gets or sets the length of the array. This is a number one higher than the highe
 
 ▸ **[Symbol.iterator]**(): *IterableIterator‹[AnyJson](../globals#anyjson)›*
 
-*Inherited from void*
+*Inherited from [JsonArray](JsonArray).[[Symbol.iterator]](JsonArray.md#[symbol.iterator])*
 
 Iterator
 
@@ -91,7 +91,7 @@ ___
 
 ▸ **[Symbol.unscopables]**(): *object*
 
-*Inherited from void*
+*Inherited from [JsonArray](JsonArray).[[Symbol.unscopables]](JsonArray.md#[symbol.unscopables])*
 
 Returns an object whose properties have the value 'true'
 when they will be absent when used in a 'with' statement.
@@ -118,7 +118,7 @@ ___
 
 ▸ **concat**(...`items`: ConcatArray‹[AnyJson](../globals#anyjson)›[]): *[AnyJson](../globals.md#anyjson)[]*
 
-*Inherited from void*
+*Inherited from [JsonArray](JsonArray).[concat](JsonArray.md#concat)*
 
 Combines two or more arrays.
 
@@ -132,7 +132,7 @@ Name | Type | Description |
 
 ▸ **concat**(...`items`: T | ConcatArray‹T›[]): *[AnyJson](../globals#anyjson)[]*
 
-*Inherited from void*
+*Inherited from [JsonArray](JsonArray).[concat](JsonArray.md#concat)*
 
 Combines two or more arrays.
 
@@ -150,7 +150,7 @@ ___
 
 ▸ **copyWithin**(`target`: number, `start`: number, `end?`: undefined | number): *this*
 
-*Inherited from void*
+*Inherited from [JsonArray](JsonArray).[copyWithin](JsonArray.md#copywithin)*
 
 Returns the this object after copying a section of the array identified by start and end
 to the same array starting at position target
@@ -171,7 +171,7 @@ ___
 
 ▸ **entries**(): *IterableIterator‹[number, [AnyJson](../globals#anyjson)]›*
 
-*Inherited from void*
+*Inherited from [JsonArray](JsonArray).[entries](JsonArray.md#entries)*
 
 Returns an iterable of key, value pairs for every entry in the array
 
@@ -183,7 +183,7 @@ ___
 
 ▸ **every**(`callbackfn`: function, `thisArg?`: any): *boolean*
 
-*Inherited from void*
+*Inherited from [JsonArray](JsonArray).[every](JsonArray.md#every)*
 
 Determines whether all the members of an array satisfy the specified test.
 
@@ -218,7 +218,7 @@ ___
 
 ▸ **fill**(`value`: [AnyJson](../globals#anyjson), `start?`: undefined | number, `end?`: undefined | number): *this*
 
-*Inherited from void*
+*Inherited from [JsonArray](JsonArray).[fill](JsonArray.md#fill)*
 
 Returns the this object after filling the section identified by start and end with value
 
@@ -238,7 +238,7 @@ ___
 
 ▸ **filter**<**S**>(`callbackfn`: function, `thisArg?`: any): *S[]*
 
-*Inherited from void*
+*Inherited from [JsonArray](JsonArray).[filter](JsonArray.md#filter)*
 
 Returns the elements of an array that meet the condition specified in a callback function.
 
@@ -270,7 +270,7 @@ An object to which the this keyword can refer in the callbackfn function. If thi
 
 ▸ **filter**(`callbackfn`: function, `thisArg?`: any): *[AnyJson](../globals#anyjson)[]*
 
-*Inherited from void*
+*Inherited from [JsonArray](JsonArray).[filter](JsonArray.md#filter)*
 
 Returns the elements of an array that meet the condition specified in a callback function.
 
@@ -302,7 +302,7 @@ ___
 
 ▸ **find**<**S**>(`predicate`: function, `thisArg?`: any): *S | undefined*
 
-*Inherited from void*
+*Inherited from [JsonArray](JsonArray).[find](JsonArray.md#find)*
 
 Returns the value of the first element in the array where predicate is true, and undefined
 otherwise.
@@ -339,7 +339,7 @@ predicate. If it is not provided, undefined is used instead.
 
 ▸ **find**(`predicate`: function, `thisArg?`: any): *[AnyJson](../globals#anyjson) | undefined*
 
-*Inherited from void*
+*Inherited from [JsonArray](JsonArray).[find](JsonArray.md#find)*
 
 **Parameters:**
 
@@ -365,7 +365,7 @@ ___
 
 ▸ **findIndex**(`predicate`: function, `thisArg?`: any): *number*
 
-*Inherited from void*
+*Inherited from [JsonArray](JsonArray).[findIndex](JsonArray.md#findindex)*
 
 Returns the index of the first element in the array where predicate is true, and -1
 otherwise.
@@ -401,7 +401,7 @@ ___
 
 ▸ **flat**<**U**>(`this`: U[][][][][][][][], `depth`: 7): *U[]*
 
-*Inherited from void*
+*Inherited from [JsonArray](JsonArray).[flat](JsonArray.md#flat)*
 
 Returns a new array with all sub-array elements concatenated into it recursively up to the
 specified depth.
@@ -421,7 +421,7 @@ Name | Type | Description |
 
 ▸ **flat**<**U**>(`this`: U[][][][][][][], `depth`: 6): *U[]*
 
-*Inherited from void*
+*Inherited from [JsonArray](JsonArray).[flat](JsonArray.md#flat)*
 
 Returns a new array with all sub-array elements concatenated into it recursively up to the
 specified depth.
@@ -441,7 +441,7 @@ Name | Type | Description |
 
 ▸ **flat**<**U**>(`this`: U[][][][][][], `depth`: 5): *U[]*
 
-*Inherited from void*
+*Inherited from [JsonArray](JsonArray).[flat](JsonArray.md#flat)*
 
 Returns a new array with all sub-array elements concatenated into it recursively up to the
 specified depth.
@@ -461,7 +461,7 @@ Name | Type | Description |
 
 ▸ **flat**<**U**>(`this`: U[][][][][], `depth`: 4): *U[]*
 
-*Inherited from void*
+*Inherited from [JsonArray](JsonArray).[flat](JsonArray.md#flat)*
 
 Returns a new array with all sub-array elements concatenated into it recursively up to the
 specified depth.
@@ -481,7 +481,7 @@ Name | Type | Description |
 
 ▸ **flat**<**U**>(`this`: U[][][][], `depth`: 3): *U[]*
 
-*Inherited from void*
+*Inherited from [JsonArray](JsonArray).[flat](JsonArray.md#flat)*
 
 Returns a new array with all sub-array elements concatenated into it recursively up to the
 specified depth.
@@ -501,7 +501,7 @@ Name | Type | Description |
 
 ▸ **flat**<**U**>(`this`: U[][][], `depth`: 2): *U[]*
 
-*Inherited from void*
+*Inherited from [JsonArray](JsonArray).[flat](JsonArray.md#flat)*
 
 Returns a new array with all sub-array elements concatenated into it recursively up to the
 specified depth.
@@ -521,7 +521,7 @@ Name | Type | Description |
 
 ▸ **flat**<**U**>(`this`: U[][], `depth?`: undefined | 1): *U[]*
 
-*Inherited from void*
+*Inherited from [JsonArray](JsonArray).[flat](JsonArray.md#flat)*
 
 Returns a new array with all sub-array elements concatenated into it recursively up to the
 specified depth.
@@ -541,7 +541,7 @@ Name | Type | Description |
 
 ▸ **flat**<**U**>(`this`: U[], `depth`: 0): *U[]*
 
-*Inherited from void*
+*Inherited from [JsonArray](JsonArray).[flat](JsonArray.md#flat)*
 
 Returns a new array with all sub-array elements concatenated into it recursively up to the
 specified depth.
@@ -561,7 +561,7 @@ Name | Type | Description |
 
 ▸ **flat**<**U**>(`depth?`: undefined | number): *any[]*
 
-*Inherited from void*
+*Inherited from [JsonArray](JsonArray).[flat](JsonArray.md#flat)*
 
 Returns a new array with all sub-array elements concatenated into it recursively up to the
 specified depth. If no depth is provided, flat method defaults to the depth of 1.
@@ -584,7 +584,7 @@ ___
 
 ▸ **flatMap**<**U**, **This**>(`callback`: function, `thisArg?`: This): *U[]*
 
-*Inherited from void*
+*Inherited from [JsonArray](JsonArray).[flatMap](JsonArray.md#flatmap)*
 
 Calls a defined callback function on each element of an array. Then, flattens the result into
 a new array.
@@ -627,7 +627,7 @@ ___
 
 ▸ **forEach**(`callbackfn`: function, `thisArg?`: any): *void*
 
-*Inherited from void*
+*Inherited from [JsonArray](JsonArray).[forEach](JsonArray.md#foreach)*
 
 Performs the specified action for each element in an array.
 
@@ -659,7 +659,7 @@ ___
 
 ▸ **includes**(`searchElement`: [AnyJson](../globals#anyjson), `fromIndex?`: undefined | number): *boolean*
 
-*Inherited from void*
+*Inherited from [JsonArray](JsonArray).[includes](JsonArray.md#includes)*
 
 Determines whether an array includes a certain element, returning true or false as appropriate.
 
@@ -678,7 +678,7 @@ ___
 
 ▸ **indexOf**(`searchElement`: [AnyJson](../globals#anyjson), `fromIndex?`: undefined | number): *number*
 
-*Inherited from void*
+*Inherited from [JsonArray](JsonArray).[indexOf](JsonArray.md#indexof)*
 
 Returns the index of the first occurrence of a value in an array.
 
@@ -697,7 +697,7 @@ ___
 
 ▸ **join**(`separator?`: undefined | string): *string*
 
-*Inherited from void*
+*Inherited from [JsonArray](JsonArray).[join](JsonArray.md#join)*
 
 Adds all the elements of an array separated by the specified separator string.
 
@@ -715,7 +715,7 @@ ___
 
 ▸ **keys**(): *IterableIterator‹number›*
 
-*Inherited from void*
+*Inherited from [JsonArray](JsonArray).[keys](JsonArray.md#keys)*
 
 Returns an iterable of keys in the array
 
@@ -727,7 +727,7 @@ ___
 
 ▸ **lastIndexOf**(`searchElement`: [AnyJson](../globals#anyjson), `fromIndex?`: undefined | number): *number*
 
-*Inherited from void*
+*Inherited from [JsonArray](JsonArray).[lastIndexOf](JsonArray.md#lastindexof)*
 
 Returns the index of the last occurrence of a specified value in an array.
 
@@ -746,7 +746,7 @@ ___
 
 ▸ **map**<**U**>(`callbackfn`: function, `thisArg?`: any): *U[]*
 
-*Inherited from void*
+*Inherited from [JsonArray](JsonArray).[map](JsonArray.md#map)*
 
 Calls a defined callback function on each element of an array, and returns an array that contains the results.
 
@@ -782,7 +782,7 @@ ___
 
 ▸ **pop**(): *[AnyJson](../globals#anyjson) | undefined*
 
-*Inherited from void*
+*Inherited from [JsonArray](JsonArray).[pop](JsonArray.md#pop)*
 
 Removes the last element from an array and returns it.
 
@@ -794,7 +794,7 @@ ___
 
 ▸ **push**(...`items`: [AnyJson](../globals#anyjson)[]): *number*
 
-*Inherited from void*
+*Inherited from [JsonArray](JsonArray).[push](JsonArray.md#push)*
 
 Appends new elements to an array, and returns the new length of the array.
 
@@ -812,7 +812,7 @@ ___
 
 ▸ **reduce**(`callbackfn`: function): *[AnyJson](../globals#anyjson)*
 
-*Inherited from void*
+*Inherited from [JsonArray](JsonArray).[reduce](JsonArray.md#reduce)*
 
 Calls the specified callback function for all the elements in an array. The return value of the callback function is the accumulated result, and is provided as an argument in the next call to the callback function.
 
@@ -837,7 +837,7 @@ Name | Type |
 
 ▸ **reduce**(`callbackfn`: function, `initialValue`: [AnyJson](../globals#anyjson)): *[AnyJson](../globals.md#anyjson)*
 
-*Inherited from void*
+*Inherited from [JsonArray](JsonArray).[reduce](JsonArray.md#reduce)*
 
 **Parameters:**
 
@@ -860,7 +860,7 @@ Name | Type |
 
 ▸ **reduce**<**U**>(`callbackfn`: function, `initialValue`: U): *U*
 
-*Inherited from void*
+*Inherited from [JsonArray](JsonArray).[reduce](JsonArray.md#reduce)*
 
 Calls the specified callback function for all the elements in an array. The return value of the callback function is the accumulated result, and is provided as an argument in the next call to the callback function.
 
@@ -897,7 +897,7 @@ ___
 
 ▸ **reduceRight**(`callbackfn`: function): *[AnyJson](../globals#anyjson)*
 
-*Inherited from void*
+*Inherited from [JsonArray](JsonArray).[reduceRight](JsonArray.md#reduceright)*
 
 Calls the specified callback function for all the elements in an array, in descending order. The return value of the callback function is the accumulated result, and is provided as an argument in the next call to the callback function.
 
@@ -922,7 +922,7 @@ Name | Type |
 
 ▸ **reduceRight**(`callbackfn`: function, `initialValue`: [AnyJson](../globals#anyjson)): *[AnyJson](../globals.md#anyjson)*
 
-*Inherited from void*
+*Inherited from [JsonArray](JsonArray).[reduceRight](JsonArray.md#reduceright)*
 
 **Parameters:**
 
@@ -945,7 +945,7 @@ Name | Type |
 
 ▸ **reduceRight**<**U**>(`callbackfn`: function, `initialValue`: U): *U*
 
-*Inherited from void*
+*Inherited from [JsonArray](JsonArray).[reduceRight](JsonArray.md#reduceright)*
 
 Calls the specified callback function for all the elements in an array, in descending order. The return value of the callback function is the accumulated result, and is provided as an argument in the next call to the callback function.
 
@@ -982,7 +982,7 @@ ___
 
 ▸ **reverse**(): *[AnyJson](../globals#anyjson)[]*
 
-*Inherited from void*
+*Inherited from [JsonArray](JsonArray).[reverse](JsonArray.md#reverse)*
 
 Reverses the elements in an Array.
 
@@ -994,7 +994,7 @@ ___
 
 ▸ **shift**(): *[AnyJson](../globals#anyjson) | undefined*
 
-*Inherited from void*
+*Inherited from [JsonArray](JsonArray).[shift](JsonArray.md#shift)*
 
 Removes the first element from an array and returns it.
 
@@ -1006,7 +1006,7 @@ ___
 
 ▸ **slice**(`start?`: undefined | number, `end?`: undefined | number): *[AnyJson](../globals#anyjson)[]*
 
-*Inherited from void*
+*Inherited from [JsonArray](JsonArray).[slice](JsonArray.md#slice)*
 
 Returns a section of an array.
 
@@ -1025,7 +1025,7 @@ ___
 
 ▸ **some**(`callbackfn`: function, `thisArg?`: any): *boolean*
 
-*Inherited from void*
+*Inherited from [JsonArray](JsonArray).[some](JsonArray.md#some)*
 
 Determines whether the specified callback function returns true for any element of an array.
 
@@ -1060,7 +1060,7 @@ ___
 
 ▸ **sort**(`compareFn?`: undefined | function): *this*
 
-*Inherited from void*
+*Inherited from [JsonArray](JsonArray).[sort](JsonArray.md#sort)*
 
 Sorts an array.
 
@@ -1078,7 +1078,7 @@ ___
 
 ▸ **splice**(`start`: number, `deleteCount?`: undefined | number): *[AnyJson](../globals#anyjson)[]*
 
-*Inherited from void*
+*Inherited from [JsonArray](JsonArray).[splice](JsonArray.md#splice)*
 
 Removes elements from an array and, if necessary, inserts new elements in their place, returning the deleted elements.
 
@@ -1093,7 +1093,7 @@ Name | Type | Description |
 
 ▸ **splice**(`start`: number, `deleteCount`: number, ...`items`: [AnyJson](../globals#anyjson)[]): *[AnyJson](../globals.md#anyjson)[]*
 
-*Inherited from void*
+*Inherited from [JsonArray](JsonArray).[splice](JsonArray.md#splice)*
 
 Removes elements from an array and, if necessary, inserts new elements in their place, returning the deleted elements.
 
@@ -1113,7 +1113,7 @@ ___
 
 ▸ **toLocaleString**(): *string*
 
-*Inherited from void*
+*Inherited from [JsonArray](JsonArray).[toLocaleString](JsonArray.md#tolocalestring)*
 
 Returns a string representation of an array. The elements are converted to string using their toLocalString methods.
 
@@ -1125,7 +1125,7 @@ ___
 
 ▸ **toString**(): *string*
 
-*Inherited from void*
+*Inherited from [JsonArray](JsonArray).[toString](JsonArray.md#tostring)*
 
 Returns a string representation of an array.
 
@@ -1137,7 +1137,7 @@ ___
 
 ▸ **unshift**(...`items`: [AnyJson](../globals#anyjson)[]): *number*
 
-*Inherited from void*
+*Inherited from [JsonArray](JsonArray).[unshift](JsonArray.md#unshift)*
 
 Inserts new elements at the start of an array.
 
@@ -1155,7 +1155,7 @@ ___
 
 ▸ **values**(): *IterableIterator‹[AnyJson](../globals#anyjson)›*
 
-*Inherited from void*
+*Inherited from [JsonArray](JsonArray).[values](JsonArray.md#values)*
 
 Returns an iterable of values in the array
 

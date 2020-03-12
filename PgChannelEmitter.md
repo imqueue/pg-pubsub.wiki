@@ -11,6 +11,10 @@ named channels.
 
 ## Index
 
+### Constructors
+
+* [constructor](PgChannelEmitter#constructor)
+
 ### Events
 
 * [channel](PgChannelEmitter#channel)
@@ -38,6 +42,22 @@ named channels.
 * [setMaxListeners](PgChannelEmitter#setmaxlisteners)
 * [listenerCount](PgChannelEmitter#static-listenercount)
 
+## Constructors
+
+###  constructor
+
+\+ **new PgChannelEmitter**(`options?`: EventEmitterOptions): *[PgChannelEmitter](PgChannelEmitter)*
+
+*Inherited from [PgChannelEmitter](PgChannelEmitter).[constructor](PgChannelEmitter.md#constructor)*
+
+**Parameters:**
+
+Name | Type |
+------ | ------ |
+`options?` | EventEmitterOptions |
+
+**Returns:** *[PgChannelEmitter](PgChannelEmitter)*
+
 ## Events
 
 ###  channel
@@ -63,7 +83,7 @@ Name | Type | Description |
 
 ▪ **defaultMaxListeners**: *number*
 
-*Inherited from void*
+*Inherited from [PgChannelEmitter](PgChannelEmitter).[defaultMaxListeners](PgChannelEmitter.md#static-defaultmaxlisteners)*
 
 ## Methods
 
@@ -71,9 +91,7 @@ Name | Type | Description |
 
 ▸ **addListener**(`event`: string | symbol, `listener`: function): *this*
 
-*Inherited from void*
-
-*Overrides void*
+*Inherited from [PgClient](../PgClient).[addListener](../interfaces/PgClient.md#addlistener)*
 
 **Parameters:**
 
@@ -97,9 +115,7 @@ ___
 
 ▸ **emit**(`event`: string | symbol, ...`args`: any[]): *boolean*
 
-*Inherited from void*
-
-*Overrides void*
+*Inherited from [PgClient](../PgClient).[emit](../interfaces/PgClient.md#emit)*
 
 **Parameters:**
 
@@ -114,13 +130,11 @@ ___
 
 ###  eventNames
 
-▸ **eventNames**(): *Array‹string | symbol›*
+▸ **eventNames**(): *[Array](../JsonArray#array)‹string | symbol›*
 
-*Inherited from void*
+*Inherited from [PgClient](../PgClient).[eventNames](../interfaces/PgClient.md#eventnames)*
 
-*Overrides void*
-
-**Returns:** *Array‹string | symbol›*
+**Returns:** *[Array](../JsonArray#array)‹string | symbol›*
 
 ___
 
@@ -128,9 +142,7 @@ ___
 
 ▸ **getMaxListeners**(): *number*
 
-*Inherited from void*
-
-*Overrides void*
+*Inherited from [PgClient](../PgClient).[getMaxListeners](../interfaces/PgClient.md#getmaxlisteners)*
 
 **Returns:** *number*
 
@@ -140,9 +152,7 @@ ___
 
 ▸ **listenerCount**(`type`: string | symbol): *number*
 
-*Inherited from void*
-
-*Overrides void*
+*Inherited from [PgClient](../PgClient).[listenerCount](../interfaces/PgClient.md#listenercount)*
 
 **Parameters:**
 
@@ -158,9 +168,7 @@ ___
 
 ▸ **listeners**(`event`: string | symbol): *Function[]*
 
-*Inherited from void*
-
-*Overrides void*
+*Inherited from [PgClient](../PgClient).[listeners](../interfaces/PgClient.md#listeners)*
 
 **Parameters:**
 
@@ -176,9 +184,7 @@ ___
 
 ▸ **off**(`event`: string | symbol, `listener`: function): *this*
 
-*Inherited from void*
-
-*Overrides void*
+*Inherited from [PgClient](../PgClient).[off](../interfaces/PgClient.md#off)*
 
 **Parameters:**
 
@@ -200,7 +206,7 @@ ___
 
 ###  on
 
-▸ **on**(`channelName`: string, `listener`: [channel](PgChannelEmitter#channel)): *this*
+▸ **on**(`channelName`: string, `listener`: typeof channel): *this*
 
 *Overrides void*
 
@@ -211,7 +217,7 @@ Sets channel listener event handler
 Name | Type | Description |
 ------ | ------ | ------ |
 `channelName` | string | channel name to listen |
-`listener` | [channel](PgChannelEmitter#channel) | channel event handler |
+`listener` | typeof channel | channel event handler |
 
 **Returns:** *this*
 
@@ -219,9 +225,9 @@ ___
 
 ###  once
 
-▸ **once**(`channelName`: string, `listener`: [channel](PgChannelEmitter#channel)): *this*
+▸ **once**(`channelName`: string, `listener`: typeof channel): *this*
 
-*Overrides void*
+*Overrides [PgClient](../PgClient).[once](../interfaces/PgClient.md#once)*
 
 Sets channel listener event handler which will be fired only one time
 
@@ -230,7 +236,7 @@ Sets channel listener event handler which will be fired only one time
 Name | Type | Description |
 ------ | ------ | ------ |
 `channelName` | string | channel name to listen |
-`listener` | [channel](PgChannelEmitter#channel) | channel event handler |
+`listener` | typeof channel | channel event handler |
 
 **Returns:** *this*
 
@@ -240,9 +246,7 @@ ___
 
 ▸ **prependListener**(`event`: string | symbol, `listener`: function): *this*
 
-*Inherited from void*
-
-*Overrides void*
+*Inherited from [PgClient](../PgClient).[prependListener](../interfaces/PgClient.md#prependlistener)*
 
 **Parameters:**
 
@@ -266,9 +270,7 @@ ___
 
 ▸ **prependOnceListener**(`event`: string | symbol, `listener`: function): *this*
 
-*Inherited from void*
-
-*Overrides void*
+*Inherited from [PgClient](../PgClient).[prependOnceListener](../interfaces/PgClient.md#prependoncelistener)*
 
 **Parameters:**
 
@@ -292,9 +294,7 @@ ___
 
 ▸ **rawListeners**(`event`: string | symbol): *Function[]*
 
-*Inherited from void*
-
-*Overrides void*
+*Inherited from [PgClient](../PgClient).[rawListeners](../interfaces/PgClient.md#rawlisteners)*
 
 **Parameters:**
 
@@ -310,9 +310,7 @@ ___
 
 ▸ **removeAllListeners**(`event?`: string | symbol): *this*
 
-*Inherited from void*
-
-*Overrides void*
+*Inherited from [PgClient](../PgClient).[removeAllListeners](../interfaces/PgClient.md#removealllisteners)*
 
 **Parameters:**
 
@@ -328,9 +326,7 @@ ___
 
 ▸ **removeListener**(`event`: string | symbol, `listener`: function): *this*
 
-*Inherited from void*
-
-*Overrides void*
+*Inherited from [PgClient](../PgClient).[removeListener](../interfaces/PgClient.md#removelistener)*
 
 **Parameters:**
 
@@ -354,9 +350,7 @@ ___
 
 ▸ **setMaxListeners**(`n`: number): *this*
 
-*Inherited from void*
-
-*Overrides void*
+*Inherited from [PgClient](../PgClient).[setMaxListeners](../interfaces/PgClient.md#setmaxlisteners)*
 
 **Parameters:**
 
@@ -372,7 +366,7 @@ ___
 
 ▸ **listenerCount**(`emitter`: EventEmitter, `event`: string | symbol): *number*
 
-*Inherited from void*
+*Inherited from [PgChannelEmitter](PgChannelEmitter).[listenerCount](PgChannelEmitter.md#static-listenercount)*
 
 **`deprecated`** since v4.0.0
 

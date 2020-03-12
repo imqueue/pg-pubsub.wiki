@@ -22,6 +22,7 @@ to configure PgBubSub objects behavior.
 * [host](PgPubSubOptions#optional-host)
 * [keepAlive](PgPubSubOptions#optional-keepalive)
 * [keepAliveInitialDelayMillis](PgPubSubOptions#optional-keepaliveinitialdelaymillis)
+* [parseInputDatesAsUTC](PgPubSubOptions#optional-parseinputdatesasutc)
 * [password](PgPubSubOptions#optional-password)
 * [pgClient](PgPubSubOptions#optional-pgclient)
 * [port](PgPubSubOptions#optional-port)
@@ -50,15 +51,13 @@ By default is set to `30000ms` (`30sec`). Please, assume this value
 should be selected for a particular system with care of often acquire
 lock hits and overall infrastructure reliability.
 
-**`type`** {number}
-
 ___
 
 ### `Optional` connectionString
 
 • **connectionString**? : *undefined | string*
 
-*Inherited from void*
+*Inherited from [PgPubSubOptions](PgPubSubOptions).[connectionString](PgPubSubOptions.md#optional-connectionstring)*
 
 ___
 
@@ -66,7 +65,7 @@ ___
 
 • **database**? : *undefined | string*
 
-*Inherited from void*
+*Inherited from [PgPubSubOptions](PgPubSubOptions).[database](PgPubSubOptions.md#optional-database)*
 
 ___
 
@@ -79,15 +78,13 @@ If set to true, self emitted messages (those which were sent using
 By default is false - means that connection will `LISTEN` to the
 messages, which were notified on the same connection.
 
-**`type`** {boolean}
-
 ___
 
 ### `Optional` host
 
 • **host**? : *undefined | string*
 
-*Inherited from void*
+*Inherited from [PgPubSubOptions](PgPubSubOptions).[host](PgPubSubOptions.md#optional-host)*
 
 ___
 
@@ -95,7 +92,7 @@ ___
 
 • **keepAlive**? : *undefined | false | true*
 
-*Inherited from void*
+*Inherited from [PgPubSubOptions](PgPubSubOptions).[keepAlive](PgPubSubOptions.md#optional-keepalive)*
 
 ___
 
@@ -103,7 +100,15 @@ ___
 
 • **keepAliveInitialDelayMillis**? : *undefined | number*
 
-*Inherited from void*
+*Inherited from [PgPubSubOptions](PgPubSubOptions).[keepAliveInitialDelayMillis](PgPubSubOptions.md#optional-keepaliveinitialdelaymillis)*
+
+___
+
+### `Optional` parseInputDatesAsUTC
+
+• **parseInputDatesAsUTC**? : *undefined | false | true*
+
+*Inherited from [PgPubSubOptions](PgPubSubOptions).[parseInputDatesAsUTC](PgPubSubOptions.md#optional-parseinputdatesasutc)*
 
 ___
 
@@ -111,7 +116,7 @@ ___
 
 • **password**? : *undefined | string*
 
-*Inherited from void*
+*Inherited from [PgPubSubOptions](PgPubSubOptions).[password](PgPubSubOptions.md#optional-password)*
 
 ___
 
@@ -124,15 +129,13 @@ there is a need to re-use existing db connection from external code.
 Otherwise it is required to bypass correct options to instantiate
 new `pg.Client` connection properly.
 
-**`type`** {Client}
-
 ___
 
 ### `Optional` port
 
 • **port**? : *undefined | number*
 
-*Inherited from void*
+*Inherited from [PgPubSubOptions](PgPubSubOptions).[port](PgPubSubOptions.md#optional-port)*
 
 ___
 
@@ -140,7 +143,7 @@ ___
 
 • **query_timeout**? : *undefined | number*
 
-*Inherited from void*
+*Inherited from [PgPubSubOptions](PgPubSubOptions).[query_timeout](PgPubSubOptions.md#optional-query_timeout)*
 
 ___
 
@@ -149,8 +152,6 @@ ___
 • **retryDelay**: *number*
 
 Specifies delay in milliseconds between re-connection retries
-
-**`type`** {number}
 
 ___
 
@@ -162,8 +163,6 @@ Specifies maximum number of re-connection retries to process, before
 connection would be treated as broken (disconnected). By default
 is set to infinite number of retries.
 
-**`type`** {number}
-
 ___
 
 ###  singleListener
@@ -174,15 +173,13 @@ Boolean flag, which turns off/on single listener mode. By default is
 set to true, so instantiated PgPubSub connections will act using
 inter-process locking mechanism.
 
-**`type`** {boolean}
-
 ___
 
 ### `Optional` ssl
 
 • **ssl**? : *boolean | ConnectionOptions*
 
-*Inherited from void*
+*Inherited from [PgPubSubOptions](PgPubSubOptions).[ssl](PgPubSubOptions.md#optional-ssl)*
 
 ___
 
@@ -190,7 +187,7 @@ ___
 
 • **statement_timeout**? : *false | number*
 
-*Inherited from void*
+*Inherited from [PgPubSubOptions](PgPubSubOptions).[statement_timeout](PgPubSubOptions.md#optional-statement_timeout)*
 
 ___
 
@@ -198,7 +195,7 @@ ___
 
 • **stream**? : *stream.Duplex*
 
-*Inherited from void*
+*Inherited from [PgPubSubOptions](PgPubSubOptions).[stream](PgPubSubOptions.md#optional-stream)*
 
 ___
 
@@ -206,4 +203,4 @@ ___
 
 • **user**? : *undefined | string*
 
-*Inherited from void*
+*Inherited from [PgPubSubOptions](PgPubSubOptions).[user](PgPubSubOptions.md#optional-user)*

@@ -65,8 +65,6 @@ of code in some other implementations, so it is exported as is.
 
 \+ **new PgIpLock**(`channel`: string, `options`: [PgIpLockOptions](../PgIpLockOptions)): *[PgIpLock](PgIpLock.md)*
 
-**`constructor`** 
-
 **Parameters:**
 
 Name | Type | Description |

@@ -133,14 +133,14 @@ messages...
 
 \+ **new PgPubSub**(`options`: Partial‹[PgPubSubOptions](../PgPubSubOptions)›, `logger`: [AnyLogger](../AnyLogger.md)): *[PgPubSub](PgPubSub.md)*
 
-**`constructor`** 
+*Overrides [PgChannelEmitter](PgChannelEmitter).[constructor](PgChannelEmitter.md#constructor)*
 
 **Parameters:**
 
 Name | Type | Default | Description |
 ------ | ------ | ------ | ------ |
 `options` | Partial‹[PgPubSubOptions](../PgPubSubOptions)› | - | options |
-`logger` | [AnyLogger](../AnyLogger) |  console | logger  |
+`logger` | [AnyLogger](../AnyLogger) | console | logger  |
 
 **Returns:** *[PgPubSub](PgPubSub)*
 
@@ -198,7 +198,7 @@ ___
 
 Name | Type | Description |
 ------ | ------ | ------ |
-`err` | Error | error occured during connection  |
+`err` | Error | error occurred during connection  |
 
 **Returns:** *void*
 
@@ -303,7 +303,7 @@ Name | Type | Description |
 
 ###  channels
 
-• **channels**: *[PgChannelEmitter](PgChannelEmitter)* =  new PgChannelEmitter()
+• **channels**: *[PgChannelEmitter](PgChannelEmitter)* = new PgChannelEmitter()
 
 ___
 
@@ -331,7 +331,7 @@ ___
 
 ▪ **defaultMaxListeners**: *number*
 
-*Inherited from void*
+*Inherited from [PgChannelEmitter](PgChannelEmitter).[defaultMaxListeners](PgChannelEmitter.md#static-defaultmaxlisteners)*
 
 ## Methods
 
@@ -349,9 +349,7 @@ ___
 
 ▸ **addListener**(`event`: string | symbol, `listener`: function): *this*
 
-*Inherited from void*
-
-*Overrides void*
+*Inherited from [PgClient](../PgClient).[addListener](../interfaces/PgClient.md#addlistener)*
 
 **Parameters:**
 
@@ -420,9 +418,7 @@ ___
 
 ▸ **emit**(`event`: string | symbol, ...`args`: any[]): *boolean*
 
-*Inherited from void*
-
-*Overrides void*
+*Inherited from [PgClient](../PgClient).[emit](../interfaces/PgClient.md#emit)*
 
 **Parameters:**
 
@@ -437,13 +433,11 @@ ___
 
 ###  eventNames
 
-▸ **eventNames**(): *Array‹string | symbol›*
+▸ **eventNames**(): *[Array](../JsonArray#array)‹string | symbol›*
 
-*Inherited from void*
+*Inherited from [PgClient](../PgClient).[eventNames](../interfaces/PgClient.md#eventnames)*
 
-*Overrides void*
-
-**Returns:** *Array‹string | symbol›*
+**Returns:** *[Array](../JsonArray#array)‹string | symbol›*
 
 ___
 
@@ -451,9 +445,7 @@ ___
 
 ▸ **getMaxListeners**(): *number*
 
-*Inherited from void*
-
-*Overrides void*
+*Inherited from [PgClient](../PgClient).[getMaxListeners](../interfaces/PgClient.md#getmaxlisteners)*
 
 **Returns:** *number*
 
@@ -511,9 +503,7 @@ ___
 
 ▸ **listenerCount**(`type`: string | symbol): *number*
 
-*Inherited from void*
-
-*Overrides void*
+*Inherited from [PgClient](../PgClient).[listenerCount](../interfaces/PgClient.md#listenercount)*
 
 **Parameters:**
 
@@ -529,9 +519,7 @@ ___
 
 ▸ **listeners**(`event`: string | symbol): *Function[]*
 
-*Inherited from void*
-
-*Overrides void*
+*Inherited from [PgClient](../PgClient).[listeners](../interfaces/PgClient.md#listeners)*
 
 **Parameters:**
 
@@ -565,9 +553,7 @@ ___
 
 ▸ **off**(`event`: string | symbol, `listener`: function): *this*
 
-*Inherited from void*
-
-*Overrides void*
+*Inherited from [PgClient](../PgClient).[off](../interfaces/PgClient.md#off)*
 
 **Parameters:**
 
@@ -589,7 +575,7 @@ ___
 
 ###  on
 
-▸ **on**(`event`: "end", `listener`: [end](PgPubSub#end)): *this*
+▸ **on**(`event`: "end", `listener`: typeof end): *this*
 
 *Overrides void*
 
@@ -600,11 +586,11 @@ Sets `'end'` event handler
 Name | Type |
 ------ | ------ |
 `event` | "end" |
-`listener` | [end](PgPubSub#end) |
+`listener` | typeof end |
 
 **Returns:** *this*
 
-▸ **on**(`event`: "connect", `listener`: [connect](PgPubSub#connect)): *this*
+▸ **on**(`event`: "connect", `listener`: typeof connect): *this*
 
 *Overrides void*
 
@@ -615,11 +601,11 @@ Sets `'connect'` event handler
 Name | Type |
 ------ | ------ |
 `event` | "connect" |
-`listener` | [connect](PgPubSub#connect) |
+`listener` | typeof connect |
 
 **Returns:** *this*
 
-▸ **on**(`event`: "close", `listener`: [close](PgPubSub#close)): *this*
+▸ **on**(`event`: "close", `listener`: typeof close): *this*
 
 *Overrides void*
 
@@ -630,11 +616,11 @@ Sets `'close'` event handler
 Name | Type |
 ------ | ------ |
 `event` | "close" |
-`listener` | [close](PgPubSub#close) |
+`listener` | typeof close |
 
 **Returns:** *this*
 
-▸ **on**(`event`: "listen", `listener`: [listen](PgPubSub#listen)): *this*
+▸ **on**(`event`: "listen", `listener`: typeof listen): *this*
 
 *Overrides void*
 
@@ -645,11 +631,11 @@ Sets `'listen'` event handler
 Name | Type |
 ------ | ------ |
 `event` | "listen" |
-`listener` | [listen](PgPubSub#listen) |
+`listener` | typeof listen |
 
 **Returns:** *this*
 
-▸ **on**(`event`: "unlisten", `listener`: [unlisten](PgPubSub#unlisten)): *this*
+▸ **on**(`event`: "unlisten", `listener`: typeof unlisten): *this*
 
 *Overrides void*
 
@@ -660,11 +646,11 @@ Sets `'unlisten'` event handler
 Name | Type |
 ------ | ------ |
 `event` | "unlisten" |
-`listener` | [unlisten](PgPubSub#unlisten) |
+`listener` | typeof unlisten |
 
 **Returns:** *this*
 
-▸ **on**(`event`: "error", `listener`: [error](PgPubSub#error)): *this*
+▸ **on**(`event`: "error", `listener`: typeof error): *this*
 
 *Overrides void*
 
@@ -675,11 +661,11 @@ Sets `'error'` event handler
 Name | Type |
 ------ | ------ |
 `event` | "error" |
-`listener` | [error](PgPubSub#error) |
+`listener` | typeof error |
 
 **Returns:** *this*
 
-▸ **on**(`event`: "reconnect", `listener`: [reconnect](PgPubSub#reconnect)): *this*
+▸ **on**(`event`: "reconnect", `listener`: typeof reconnect): *this*
 
 *Overrides void*
 
@@ -690,11 +676,11 @@ Sets `'reconnect'` event handler
 Name | Type |
 ------ | ------ |
 `event` | "reconnect" |
-`listener` | [reconnect](PgPubSub#reconnect) |
+`listener` | typeof reconnect |
 
 **Returns:** *this*
 
-▸ **on**(`event`: "message", `listener`: [message](PgPubSub#message)): *this*
+▸ **on**(`event`: "message", `listener`: typeof message): *this*
 
 *Overrides void*
 
@@ -705,11 +691,11 @@ Sets `'message'` event handler
 Name | Type |
 ------ | ------ |
 `event` | "message" |
-`listener` | [message](PgPubSub#message) |
+`listener` | typeof message |
 
 **Returns:** *this*
 
-▸ **on**(`event`: "notify", `listener`: [notify](PgPubSub#notify)): *this*
+▸ **on**(`event`: "notify", `listener`: typeof notify): *this*
 
 *Overrides void*
 
@@ -720,7 +706,7 @@ Sets `'notify'` event handler
 Name | Type |
 ------ | ------ |
 `event` | "notify" |
-`listener` | [notify](PgPubSub#notify) |
+`listener` | typeof notify |
 
 **Returns:** *this*
 
@@ -754,9 +740,9 @@ ___
 
 ###  once
 
-▸ **once**(`event`: "end", `listener`: [end](PgPubSub#end)): *this*
+▸ **once**(`event`: "end", `listener`: typeof end): *this*
 
-*Overrides void*
+*Overrides [PgClient](../PgClient).[once](../interfaces/PgClient.md#once)*
 
 Sets `'end'` event handler, which fired only one single time
 
@@ -765,13 +751,13 @@ Sets `'end'` event handler, which fired only one single time
 Name | Type |
 ------ | ------ |
 `event` | "end" |
-`listener` | [end](PgPubSub#end) |
+`listener` | typeof end |
 
 **Returns:** *this*
 
-▸ **once**(`event`: "connect", `listener`: [connect](PgPubSub#connect)): *this*
+▸ **once**(`event`: "connect", `listener`: typeof connect): *this*
 
-*Overrides void*
+*Overrides [PgClient](../PgClient).[once](../interfaces/PgClient.md#once)*
 
 Sets `'connect'` event handler, which fired only one single time
 
@@ -780,13 +766,13 @@ Sets `'connect'` event handler, which fired only one single time
 Name | Type |
 ------ | ------ |
 `event` | "connect" |
-`listener` | [connect](PgPubSub#connect) |
+`listener` | typeof connect |
 
 **Returns:** *this*
 
-▸ **once**(`event`: "close", `listener`: [close](PgPubSub#close)): *this*
+▸ **once**(`event`: "close", `listener`: typeof close): *this*
 
-*Overrides void*
+*Overrides [PgClient](../PgClient).[once](../interfaces/PgClient.md#once)*
 
 Sets `'close'` event handler, which fired only one single time
 
@@ -795,13 +781,13 @@ Sets `'close'` event handler, which fired only one single time
 Name | Type |
 ------ | ------ |
 `event` | "close" |
-`listener` | [close](PgPubSub#close) |
+`listener` | typeof close |
 
 **Returns:** *this*
 
-▸ **once**(`event`: "listen", `listener`: [listen](PgPubSub#listen)): *this*
+▸ **once**(`event`: "listen", `listener`: typeof listen): *this*
 
-*Overrides void*
+*Overrides [PgClient](../PgClient).[once](../interfaces/PgClient.md#once)*
 
 Sets `'listen'` event handler, which fired only one single time
 
@@ -810,13 +796,13 @@ Sets `'listen'` event handler, which fired only one single time
 Name | Type |
 ------ | ------ |
 `event` | "listen" |
-`listener` | [listen](PgPubSub#listen) |
+`listener` | typeof listen |
 
 **Returns:** *this*
 
-▸ **once**(`event`: "unlisten", `listener`: [unlisten](PgPubSub#unlisten)): *this*
+▸ **once**(`event`: "unlisten", `listener`: typeof unlisten): *this*
 
-*Overrides void*
+*Overrides [PgClient](../PgClient).[once](../interfaces/PgClient.md#once)*
 
 Sets `'unlisten'` event handler, which fired only one single time
 
@@ -825,13 +811,13 @@ Sets `'unlisten'` event handler, which fired only one single time
 Name | Type |
 ------ | ------ |
 `event` | "unlisten" |
-`listener` | [unlisten](PgPubSub#unlisten) |
+`listener` | typeof unlisten |
 
 **Returns:** *this*
 
-▸ **once**(`event`: "error", `listener`: [error](PgPubSub#error)): *this*
+▸ **once**(`event`: "error", `listener`: typeof error): *this*
 
-*Overrides void*
+*Overrides [PgClient](../PgClient).[once](../interfaces/PgClient.md#once)*
 
 Sets `'error'` event handler, which fired only one single time
 
@@ -840,13 +826,13 @@ Sets `'error'` event handler, which fired only one single time
 Name | Type |
 ------ | ------ |
 `event` | "error" |
-`listener` | [error](PgPubSub#error) |
+`listener` | typeof error |
 
 **Returns:** *this*
 
-▸ **once**(`event`: "reconnect", `listener`: [reconnect](PgPubSub#reconnect)): *this*
+▸ **once**(`event`: "reconnect", `listener`: typeof reconnect): *this*
 
-*Overrides void*
+*Overrides [PgClient](../PgClient).[once](../interfaces/PgClient.md#once)*
 
 Sets `'reconnect'` event handler, which fired only one single time
 
@@ -855,13 +841,13 @@ Sets `'reconnect'` event handler, which fired only one single time
 Name | Type |
 ------ | ------ |
 `event` | "reconnect" |
-`listener` | [reconnect](PgPubSub#reconnect) |
+`listener` | typeof reconnect |
 
 **Returns:** *this*
 
-▸ **once**(`event`: "message", `listener`: [message](PgPubSub#message)): *this*
+▸ **once**(`event`: "message", `listener`: typeof message): *this*
 
-*Overrides void*
+*Overrides [PgClient](../PgClient).[once](../interfaces/PgClient.md#once)*
 
 Sets `'message'` event handler, which fired only one single time
 
@@ -870,13 +856,13 @@ Sets `'message'` event handler, which fired only one single time
 Name | Type |
 ------ | ------ |
 `event` | "message" |
-`listener` | [message](PgPubSub#message) |
+`listener` | typeof message |
 
 **Returns:** *this*
 
-▸ **once**(`event`: "notify", `listener`: [notify](PgPubSub#notify)): *this*
+▸ **once**(`event`: "notify", `listener`: typeof notify): *this*
 
-*Overrides void*
+*Overrides [PgClient](../PgClient).[once](../interfaces/PgClient.md#once)*
 
 Sets `'notify'` event handler, which fired only one single time
 
@@ -885,13 +871,13 @@ Sets `'notify'` event handler, which fired only one single time
 Name | Type |
 ------ | ------ |
 `event` | "notify" |
-`listener` | [notify](PgPubSub#notify) |
+`listener` | typeof notify |
 
 **Returns:** *this*
 
 ▸ **once**(`event`: string | symbol, `listener`: function): *this*
 
-*Overrides void*
+*Overrides [PgClient](../PgClient).[once](../interfaces/PgClient.md#once)*
 
 Sets any unknown or user-defined event handler, which would fire only
 one single time
@@ -922,9 +908,7 @@ ___
 
 ▸ **prependListener**(`event`: string | symbol, `listener`: function): *this*
 
-*Inherited from void*
-
-*Overrides void*
+*Inherited from [PgClient](../PgClient).[prependListener](../interfaces/PgClient.md#prependlistener)*
 
 **Parameters:**
 
@@ -948,9 +932,7 @@ ___
 
 ▸ **prependOnceListener**(`event`: string | symbol, `listener`: function): *this*
 
-*Inherited from void*
-
-*Overrides void*
+*Inherited from [PgClient](../PgClient).[prependOnceListener](../interfaces/PgClient.md#prependoncelistener)*
 
 **Parameters:**
 
@@ -974,9 +956,7 @@ ___
 
 ▸ **rawListeners**(`event`: string | symbol): *Function[]*
 
-*Inherited from void*
-
-*Overrides void*
+*Inherited from [PgClient](../PgClient).[rawListeners](../interfaces/PgClient.md#rawlisteners)*
 
 **Parameters:**
 
@@ -992,9 +972,7 @@ ___
 
 ▸ **removeAllListeners**(`event?`: string | symbol): *this*
 
-*Inherited from void*
-
-*Overrides void*
+*Inherited from [PgClient](../PgClient).[removeAllListeners](../interfaces/PgClient.md#removealllisteners)*
 
 **Parameters:**
 
@@ -1010,9 +988,7 @@ ___
 
 ▸ **removeListener**(`event`: string | symbol, `listener`: function): *this*
 
-*Inherited from void*
-
-*Overrides void*
+*Inherited from [PgClient](../PgClient).[removeListener](../interfaces/PgClient.md#removelistener)*
 
 **Parameters:**
 
@@ -1036,9 +1012,7 @@ ___
 
 ▸ **setMaxListeners**(`n`: number): *this*
 
-*Inherited from void*
-
-*Overrides void*
+*Inherited from [PgClient](../PgClient).[setMaxListeners](../interfaces/PgClient.md#setmaxlisteners)*
 
 **Parameters:**
 
@@ -1082,7 +1056,7 @@ ___
 
 ▸ **listenerCount**(`emitter`: EventEmitter, `event`: string | symbol): *number*
 
-*Inherited from void*
+*Inherited from [PgChannelEmitter](PgChannelEmitter).[listenerCount](PgChannelEmitter.md#static-listenercount)*
 
 **`deprecated`** since v4.0.0
 

@@ -1,4 +1,4 @@
-# @imqueue/pg-pubsub - v1.3.3
+# @imqueue/pg-pubsub
 
 ## Index
 
@@ -33,6 +33,7 @@
 * [RX_LOCK_CHANNEL](#const-rx_lock_channel)
 * [SCHEMA_NAME](#const-schema_name)
 * [SHUTDOWN_TIMEOUT](#const-shutdown_timeout)
+* [Timeout](#timeout)
 * [timer](#let-timer)
 
 ### Functions
@@ -60,7 +61,7 @@ ___
 
 ### `Const` DefaultOptions
 
-• **DefaultOptions**: *[PgPubSubOptions](PgPubSubOptions)* =  Object.freeze({
+• **DefaultOptions**: *[PgPubSubOptions](PgPubSubOptions)* = Object.freeze({
     retryLimit: RETRY_LIMIT,
     retryDelay: RETRY_DELAY,
     singleListener: IS_ONE_PROCESS,
@@ -71,8 +72,6 @@ ___
 Hard-coded pre-set of PgPubSubOptions
 
 **`see`** PgPubSubOptions
-
-**`type`** {PgPubSubOptions}
 
 ___
 
@@ -90,13 +89,13 @@ ___
 
 ### `Const` RETRY_LIMIT
 
-• **RETRY_LIMIT**: *number* =  Infinity
+• **RETRY_LIMIT**: *number* = Infinity
 
 ___
 
 ### `Const` RX_LOCK_CHANNEL
 
-• **RX_LOCK_CHANNEL**: *RegExp* =  new RegExp(`^__${PgIpLock.name}__:`)
+• **RX_LOCK_CHANNEL**: *RegExp* = new RegExp(`^__${PgIpLock.name}__:`)
 
 ___
 
@@ -109,6 +108,12 @@ ___
 ### `Const` SHUTDOWN_TIMEOUT
 
 • **SHUTDOWN_TIMEOUT**: *500* = 500
+
+___
+
+###  Timeout
+
+• **Timeout**: *any*
 
 ___
 
