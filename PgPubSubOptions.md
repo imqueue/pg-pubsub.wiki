@@ -20,6 +20,7 @@ to configure PgBubSub objects behavior.
 * [database](PgPubSubOptions#optional-database)
 * [filtered](PgPubSubOptions#filtered)
 * [host](PgPubSubOptions#optional-host)
+* [idle_in_transaction_session_timeout](PgPubSubOptions#optional-idle_in_transaction_session_timeout)
 * [keepAlive](PgPubSubOptions#optional-keepalive)
 * [keepAliveInitialDelayMillis](PgPubSubOptions#optional-keepaliveinitialdelaymillis)
 * [parseInputDatesAsUTC](PgPubSubOptions#optional-parseinputdatesasutc)
@@ -85,6 +86,14 @@ ___
 • **host**? : *undefined | string*
 
 *Inherited from [PgPubSubOptions](PgPubSubOptions).[host](PgPubSubOptions.md#optional-host)*
+
+___
+
+### `Optional` idle_in_transaction_session_timeout
+
+• **idle_in_transaction_session_timeout**? : *undefined | number*
+
+*Inherited from [PgPubSubOptions](PgPubSubOptions).[idle_in_transaction_session_timeout](PgPubSubOptions.md#optional-idle_in_transaction_session_timeout)*
 
 ___
 
