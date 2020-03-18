@@ -224,7 +224,7 @@ ___
 
 ###  message
 
-• **message**(`channel`: string, `payload`: [AnyJson](../globals#anyjson)): *void*
+• **message**(`chan`: string, `payload`: [AnyJson](../globals#anyjson)): *void*
 
 `'message'` event occurs each time database connection gets notification
 to any listening channel. Fired before channel event emitted.
@@ -235,7 +235,7 @@ to any listening channel. Fired before channel event emitted.
 
 Name | Type | Description |
 ------ | ------ | ------ |
-`channel` | string | channel to which notification corresponding to |
+`chan` | string | channel to which notification corresponding to |
 `payload` | [AnyJson](../globals#anyjson) | notification message payload  |
 
 **Returns:** *void*
@@ -244,7 +244,7 @@ ___
 
 ###  notify
 
-• **notify**(`channel`: string, `payload`: [AnyJson](../globals#anyjson)): *void*
+• **notify**(`chan`: string, `payload`: [AnyJson](../globals#anyjson)): *void*
 
 `'notify'` event occurs each time new message has been published to a
 particular channel. Occurs right after database NOTIFY command succeeded.
@@ -255,7 +255,7 @@ particular channel. Occurs right after database NOTIFY command succeeded.
 
 Name | Type | Description |
 ------ | ------ | ------ |
-`channel` | string | channel to which notification was sent |
+`chan` | string | channel to which notification was sent |
 `payload` | [AnyJson](../globals#anyjson) | notification message payload  |
 
 **Returns:** *void*
@@ -433,11 +433,11 @@ ___
 
 ###  eventNames
 
-▸ **eventNames**(): *[Array](../JsonArray#array)‹string | symbol›*
+▸ **eventNames**(): *Array‹string | symbol›*
 
 *Inherited from [PgClient](../PgClient).[eventNames](../interfaces/PgClient.md#eventnames)*
 
-**Returns:** *[Array](../JsonArray#array)‹string | symbol›*
+**Returns:** *Array‹string | symbol›*
 
 ___
 

@@ -13,7 +13,6 @@
 
 * [AnyLock](AnyLock)
 * [AnyLogger](AnyLogger)
-* [JsonArray](JsonArray)
 * [JsonMap](JsonMap)
 * [PgClient](PgClient)
 * [PgIpLockOptions](PgIpLockOptions)
@@ -22,6 +21,7 @@
 ### Type aliases
 
 * [AnyJson](#anyjson)
+* [JsonArray](#jsonarray)
 
 ### Variables
 
@@ -47,9 +47,17 @@
 
 ###  AnyJson
 
-Ƭ **AnyJson**: *boolean | number | string | null | [JsonArray](JsonArray) | [JsonMap](JsonMap.md)*
+Ƭ **AnyJson**: *boolean | number | string | null | [JsonArray](#jsonarray) | [JsonMap](JsonMap.md)*
 
 Represents any JSON-serializable value
+
+___
+
+###  JsonArray
+
+Ƭ **JsonArray**: *[AnyJson](#anyjson)[]*
+
+Represents JSON-serializable array
 
 ## Variables
 
@@ -95,7 +103,7 @@ ___
 
 ### `Const` RX_LOCK_CHANNEL
 
-• **RX_LOCK_CHANNEL**: *RegExp* = new RegExp(`^__${PgIpLock.name}__:`)
+• **RX_LOCK_CHANNEL**: *RegExp‹›* = new RegExp(`^__${PgIpLock.name}__:`)
 
 ___
 

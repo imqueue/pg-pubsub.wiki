@@ -130,11 +130,11 @@ ___
 
 ###  eventNames
 
-▸ **eventNames**(): *[Array](../JsonArray#array)‹string | symbol›*
+▸ **eventNames**(): *Array‹string | symbol›*
 
 *Inherited from [PgClient](../PgClient).[eventNames](../interfaces/PgClient.md#eventnames)*
 
-**Returns:** *[Array](../JsonArray#array)‹string | symbol›*
+**Returns:** *Array‹string | symbol›*
 
 ___
 
