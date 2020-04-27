@@ -91,10 +91,10 @@ messages...
 
 ### Properties
 
-* [channels](PgPubSub#channels)
-* [logger](PgPubSub#logger)
-* [options](PgPubSub#options)
-* [pgClient](PgPubSub#pgclient)
+* [channels](PgPubSub#readonly-channels)
+* [logger](PgPubSub#readonly-logger)
+* [options](PgPubSub#readonly-options)
+* [pgClient](PgPubSub#readonly-pgclient)
 * [defaultMaxListeners](PgPubSub#static-defaultmaxlisteners)
 
 ### Methods
@@ -301,13 +301,13 @@ Name | Type | Description |
 
 ## Properties
 
-###  channels
+### `Readonly` channels
 
 • **channels**: *[PgChannelEmitter](PgChannelEmitter)* = new PgChannelEmitter()
 
 ___
 
-###  logger
+### `Readonly` logger
 
 • **logger**: *[AnyLogger](../AnyLogger)*
 
@@ -315,13 +315,13 @@ logger
 
 ___
 
-###  options
+### `Readonly` options
 
 • **options**: *[PgPubSubOptions](../PgPubSubOptions)*
 
 ___
 
-###  pgClient
+### `Readonly` pgClient
 
 • **pgClient**: *[PgClient](../PgClient)*
 

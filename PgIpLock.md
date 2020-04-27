@@ -41,8 +41,8 @@ of code in some other implementations, so it is exported as is.
 
 ### Properties
 
-* [channel](PgIpLock#channel)
-* [options](PgIpLock#options)
+* [channel](PgIpLock#readonly-channel)
+* [options](PgIpLock#readonly-options)
 
 ### Accessors
 
@@ -76,7 +76,7 @@ Name | Type | Description |
 
 ## Properties
 
-###  channel
+### `Readonly` channel
 
 • **channel**: *string*
 
@@ -84,7 +84,7 @@ source channel name to manage locking on
 
 ___
 
-###  options
+### `Readonly` options
 
 • **options**: *[PgIpLockOptions](../PgIpLockOptions)*
 
