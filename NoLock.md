@@ -1,3 +1,5 @@
+> [Globals](../globals) / NoLock
+
 # Class: NoLock
 
 Implements no lock to be used with multi-listener approach
@@ -23,80 +25,74 @@ Implements no lock to be used with multi-listener approach
 
 ## Methods
 
-###  acquire
+### acquire
 
-▸ **acquire**(): *Promise‹boolean›*
+▸ **acquire**(): Promise\<boolean>
 
 *Implementation of [AnyLock](../AnyLock)*
 
 Always acquires, because it's no lock
 
-**Returns:** *Promise‹boolean›*
+**Returns:** Promise\<boolean>
 
 ___
 
-###  destroy
+### destroy
 
-▸ **destroy**(): *Promise‹void›*
+▸ **destroy**(): Promise\<void>
 
 *Implementation of [AnyLock](../AnyLock)*
 
 Safely destroys this no lock
 
-**Returns:** *Promise‹void›*
+**Returns:** Promise\<void>
 
 ___
 
-###  init
+### init
 
-▸ **init**(): *Promise‹void›*
+▸ **init**(): Promise\<void>
 
 *Implementation of [AnyLock](../AnyLock)*
 
 Init no lock
 
-**Returns:** *Promise‹void›*
+**Returns:** Promise\<void>
 
 ___
 
-###  isAcquired
+### isAcquired
 
-▸ **isAcquired**(): *boolean*
+▸ **isAcquired**(): boolean
 
 *Implementation of [AnyLock](../AnyLock)*
 
 Always acquired, because it's no lock
 
-**Returns:** *boolean*
+**Returns:** boolean
 
 ___
 
-###  onRelease
+### onRelease
 
-▸ **onRelease**(`handler`: function): *void*
+▸ **onRelease**(`handler`: (channel: string) => void): void
 
-**Parameters:**
-
-▪ **handler**: *function*
-
-▸ (`channel`: string): *void*
-
-**Parameters:**
+#### Parameters:
 
 Name | Type |
 ------ | ------ |
-`channel` | string |
+`handler` | (channel: string) => void |
 
-**Returns:** *void*
+**Returns:** void
 
 ___
 
-###  release
+### release
 
-▸ **release**(): *Promise‹void›*
+▸ **release**(): Promise\<void>
 
 *Implementation of [AnyLock](../AnyLock)*
 
 Never releases, because it's no lock
 
-**Returns:** *Promise‹void›*
+**Returns:** Promise\<void>

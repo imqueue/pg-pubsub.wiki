@@ -1,3 +1,5 @@
+> Globals
+
 # @imqueue/pg-pubsub
 
 ## Index
@@ -25,16 +27,16 @@
 
 ### Variables
 
-* [ACQUIRE_INTERVAL](#const-acquire_interval)
-* [DefaultOptions](#const-defaultoptions)
-* [IS_ONE_PROCESS](#const-is_one_process)
-* [RETRY_DELAY](#const-retry_delay)
-* [RETRY_LIMIT](#const-retry_limit)
-* [RX_LOCK_CHANNEL](#const-rx_lock_channel)
-* [SCHEMA_NAME](#const-schema_name)
-* [SHUTDOWN_TIMEOUT](#const-shutdown_timeout)
+* [ACQUIRE\_INTERVAL](#acquire_interval)
+* [DefaultOptions](#defaultoptions)
+* [IS\_ONE\_PROCESS](#is_one_process)
+* [RETRY\_DELAY](#retry_delay)
+* [RETRY\_LIMIT](#retry_limit)
+* [RX\_LOCK\_CHANNEL](#rx_lock_channel)
+* [SCHEMA\_NAME](#schema_name)
+* [SHUTDOWN\_TIMEOUT](#shutdown_timeout)
 * [Timeout](#timeout)
-* [timer](#let-timer)
+* [timer](#timer)
 
 ### Functions
 
@@ -45,37 +47,31 @@
 
 ## Type aliases
 
-###  AnyJson
+### AnyJson
 
-Ƭ **AnyJson**: *boolean | number | string | null | [JsonArray](#jsonarray) | [JsonMap](JsonMap.md)*
+Ƭ  **AnyJson**: boolean \| number \| string \| null \| [JsonArray](#jsonarray) \| [JsonMap](JsonMap.md)
 
 Represents any JSON-serializable value
 
 ___
 
-###  JsonArray
+### JsonArray
 
-Ƭ **JsonArray**: *[AnyJson](#anyjson)[]*
+Ƭ  **JsonArray**: [AnyJson](#anyjson)[]
 
 Represents JSON-serializable array
 
 ## Variables
 
-### `Const` ACQUIRE_INTERVAL
+### ACQUIRE\_INTERVAL
 
-• **ACQUIRE_INTERVAL**: *30000* = 30000
+• `Const` **ACQUIRE\_INTERVAL**: 30000 = 30000
 
 ___
 
-### `Const` DefaultOptions
+### DefaultOptions
 
-• **DefaultOptions**: *[PgPubSubOptions](PgPubSubOptions)* = Object.freeze({
-    retryLimit: RETRY_LIMIT,
-    retryDelay: RETRY_DELAY,
-    singleListener: IS_ONE_PROCESS,
-    acquireInterval: ACQUIRE_INTERVAL,
-    filtered: false,
-})
+• `Const` **DefaultOptions**: [PgPubSubOptions](PgPubSubOptions) = Object.freeze({ retryLimit: RETRY\_LIMIT, retryDelay: RETRY\_DELAY, singleListener: IS\_ONE\_PROCESS, acquireInterval: ACQUIRE\_INTERVAL, filtered: false,})
 
 Hard-coded pre-set of PgPubSubOptions
 
@@ -83,116 +79,116 @@ Hard-coded pre-set of PgPubSubOptions
 
 ___
 
-### `Const` IS_ONE_PROCESS
+### IS\_ONE\_PROCESS
 
-• **IS_ONE_PROCESS**: *true* = true
-
-___
-
-### `Const` RETRY_DELAY
-
-• **RETRY_DELAY**: *100* = 100
+• `Const` **IS\_ONE\_PROCESS**: true = true
 
 ___
 
-### `Const` RETRY_LIMIT
+### RETRY\_DELAY
 
-• **RETRY_LIMIT**: *number* = Infinity
-
-___
-
-### `Const` RX_LOCK_CHANNEL
-
-• **RX_LOCK_CHANNEL**: *RegExp‹›* = new RegExp(`^__${PgIpLock.name}__:`)
+• `Const` **RETRY\_DELAY**: 100 = 100
 
 ___
 
-### `Const` SCHEMA_NAME
+### RETRY\_LIMIT
 
-• **SCHEMA_NAME**: *"pgip_lock"* = "pgip_lock"
-
-___
-
-### `Const` SHUTDOWN_TIMEOUT
-
-• **SHUTDOWN_TIMEOUT**: *500* = 500
+• `Const` **RETRY\_LIMIT**: number = Infinity
 
 ___
 
-###  Timeout
+### RX\_LOCK\_CHANNEL
 
-• **Timeout**: *any*
+• `Const` **RX\_LOCK\_CHANNEL**: RegExp = new RegExp(\`^\_\_${PgIpLock.name}\_\_:\`)
 
 ___
 
-### `Let` timer
+### SCHEMA\_NAME
 
-• **timer**: *any*
+• `Const` **SCHEMA\_NAME**: \"pgip\_lock\" = "pgip\_lock"
+
+___
+
+### SHUTDOWN\_TIMEOUT
+
+• `Const` **SHUTDOWN\_TIMEOUT**: 500 = 500
+
+___
+
+### Timeout
+
+•  **Timeout**: any
+
+___
+
+### timer
+
+• `Let` **timer**: any
 
 ## Functions
 
-###  pack
+### pack
 
-▸ **pack**(`input`: [AnyJson](#anyjson), `logger?`: [AnyLogger](AnyLogger.md), `pretty`: boolean): *string*
+▸ **pack**(`input`: [AnyJson](#anyjson), `logger?`: [AnyLogger](AnyLogger.md), `pretty?`: boolean): string
 
 Serializes given input object to JSON string. On error will return
 serialized null value
 
-**Parameters:**
+#### Parameters:
 
-Name | Type | Default | Description |
+Name | Type | Default value | Description |
 ------ | ------ | ------ | ------ |
 `input` | [AnyJson](#anyjson) | - | serializable value |
 `logger?` | [AnyLogger](AnyLogger) | - | - |
 `pretty` | boolean | false | - |
 
-**Returns:** *string*
+**Returns:** string
 
 ___
 
-###  stringify
+### stringify
 
-▸ **stringify**(`input`: [AnyJson](#anyjson), `pretty?`: undefined | false | true): *string*
+▸ **stringify**(`input`: [AnyJson](#anyjson), `pretty?`: undefined \| false \| true): string
 
 Performs JSON.stringify on a given input taking into account
 pretty flag.
 
 **`access`** private
 
-**Parameters:**
+#### Parameters:
 
 Name | Type | Description |
 ------ | ------ | ------ |
 `input` | [AnyJson](#anyjson) | serializable value |
-`pretty?` | undefined &#124; false &#124; true | - |
+`pretty?` | undefined \| false \| true | - |
 
-**Returns:** *string*
+**Returns:** string
 
 ___
 
-###  terminate
+### terminate
 
-▸ **terminate**(): *Promise‹void›*
+▸ **terminate**(): Promise\<void>
 
 Performs graceful shutdown of running process releasing all instantiated
 locks and properly destroy all their instances.
 
-**Returns:** *Promise‹void›*
+**Returns:** Promise\<void>
 
 ___
 
-###  unpack
+### unpack
 
-▸ **unpack**(`input?`: undefined | string, `logger?`: [AnyLogger](AnyLogger)): *[AnyJson](globals.md#anyjson)*
+▸ **unpack**(`input?`: undefined \| string, `logger?`: [AnyLogger](AnyLogger)): [AnyJson](globals.md#anyjson)
 
 Deserializes given input JSON string to corresponding JSON value object.
 On error will return empty object
 
-**Parameters:**
+#### Parameters:
 
 Name | Type | Description |
 ------ | ------ | ------ |
-`input?` | undefined &#124; string | string to deserialize |
+`input?` | undefined \| string | string to deserialize |
 `logger?` | [AnyLogger](AnyLogger) | - |
 
-**Returns:** *[AnyJson](#anyjson)*
+**Returns:** [AnyJson](#anyjson)

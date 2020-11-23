@@ -1,3 +1,5 @@
+> [Globals](../globals) / PgClient
+
 # Interface: PgClient
 
 Extends `pg.Client` with additional properties
@@ -17,6 +19,12 @@ Extends `pg.Client` with additional properties
 ### Properties
 
 * [appName](PgClient#appname)
+* [database](PgClient#database)
+* [host](PgClient#host)
+* [password](PgClient#password)
+* [port](PgClient#port)
+* [ssl](PgClient#ssl)
+* [user](PgClient#user)
 
 ### Methods
 
@@ -47,664 +55,625 @@ Extends `pg.Client` with additional properties
 
 ## Constructors
 
-###  constructor
+### constructor
 
-\+ **new PgClient**(`config?`: string | ClientConfig): *[PgClient](PgClient)*
+\+ **new PgClient**(`config?`: string \| ClientConfig): [PgClient](PgClient)
 
 *Inherited from [PgClient](PgClient).[constructor](PgClient.md#constructor)*
 
 *Overrides void*
 
-**Parameters:**
+#### Parameters:
 
 Name | Type |
 ------ | ------ |
-`config?` | string &#124; ClientConfig |
+`config?` | string \| ClientConfig |
 
-**Returns:** *[PgClient](PgClient)*
+**Returns:** [PgClient](PgClient)
 
 ## Properties
 
-###  appName
+### appName
 
-• **appName**: *string*
+•  **appName**: string
+
+___
+
+### database
+
+• `Optional` **database**: undefined \| string
+
+*Inherited from [PgClient](PgClient).[database](PgClient.md#database)*
+
+___
+
+### host
+
+•  **host**: string
+
+*Inherited from [PgClient](PgClient).[host](PgClient.md#host)*
+
+___
+
+### password
+
+• `Optional` **password**: undefined \| string
+
+*Inherited from [PgClient](PgClient).[password](PgClient.md#password)*
+
+___
+
+### port
+
+•  **port**: number
+
+*Inherited from [PgClient](PgClient).[port](PgClient.md#port)*
+
+___
+
+### ssl
+
+•  **ssl**: boolean
+
+*Inherited from [PgClient](PgClient).[ssl](PgClient.md#ssl)*
+
+___
+
+### user
+
+• `Optional` **user**: undefined \| string
+
+*Inherited from [PgClient](PgClient).[user](PgClient.md#user)*
 
 ## Methods
 
-###  addListener
+### addListener
 
-▸ **addListener**(`event`: string | symbol, `listener`: function): *this*
+▸ **addListener**(`event`: string \| symbol, `listener`: (...args: any[]) => void): this
 
 *Inherited from [PgClient](PgClient).[addListener](PgClient.md#addlistener)*
 
-**Parameters:**
-
-▪ **event**: *string | symbol*
-
-▪ **listener**: *function*
-
-▸ (...`args`: any[]): *void*
-
-**Parameters:**
+#### Parameters:
 
 Name | Type |
 ------ | ------ |
-`...args` | any[] |
+`event` | string \| symbol |
+`listener` | (...args: any[]) => void |
 
-**Returns:** *this*
+**Returns:** this
 
 ___
 
-###  connect
+### connect
 
-▸ **connect**(): *Promise‹void›*
-
-*Inherited from [PgClient](PgClient).[connect](PgClient.md#connect)*
-
-**Returns:** *Promise‹void›*
-
-▸ **connect**(`callback`: function): *void*
+▸ **connect**(): Promise\<void>
 
 *Inherited from [PgClient](PgClient).[connect](PgClient.md#connect)*
 
-**Parameters:**
+**Returns:** Promise\<void>
 
-▪ **callback**: *function*
+▸ **connect**(`callback`: (err: Error) => void): void
 
-▸ (`err`: Error): *void*
+*Inherited from [PgClient](PgClient).[connect](PgClient.md#connect)*
 
-**Parameters:**
+#### Parameters:
 
 Name | Type |
 ------ | ------ |
-`err` | Error |
+`callback` | (err: Error) => void |
 
-**Returns:** *void*
+**Returns:** void
 
 ___
 
-###  copyFrom
+### copyFrom
 
-▸ **copyFrom**(`queryText`: string): *stream.Writable*
+▸ **copyFrom**(`queryText`: string): stream.Writable
 
 *Inherited from [PgClient](PgClient).[copyFrom](PgClient.md#copyfrom)*
 
-**Parameters:**
+#### Parameters:
 
 Name | Type |
 ------ | ------ |
 `queryText` | string |
 
-**Returns:** *stream.Writable*
+**Returns:** stream.Writable
 
 ___
 
-###  copyTo
+### copyTo
 
-▸ **copyTo**(`queryText`: string): *stream.Readable*
+▸ **copyTo**(`queryText`: string): stream.Readable
 
 *Inherited from [PgClient](PgClient).[copyTo](PgClient.md#copyto)*
 
-**Parameters:**
+#### Parameters:
 
 Name | Type |
 ------ | ------ |
 `queryText` | string |
 
-**Returns:** *stream.Readable*
+**Returns:** stream.Readable
 
 ___
 
-###  emit
+### emit
 
-▸ **emit**(`event`: string | symbol, ...`args`: any[]): *boolean*
+▸ **emit**(`event`: string \| symbol, ...`args`: any[]): boolean
 
 *Inherited from [PgClient](PgClient).[emit](PgClient.md#emit)*
 
-**Parameters:**
+#### Parameters:
 
 Name | Type |
 ------ | ------ |
-`event` | string &#124; symbol |
+`event` | string \| symbol |
 `...args` | any[] |
 
-**Returns:** *boolean*
+**Returns:** boolean
 
 ___
 
-###  end
+### end
 
-▸ **end**(): *Promise‹void›*
-
-*Inherited from [PgClient](PgClient).[end](PgClient.md#end)*
-
-**Returns:** *Promise‹void›*
-
-▸ **end**(`callback`: function): *void*
+▸ **end**(): Promise\<void>
 
 *Inherited from [PgClient](PgClient).[end](PgClient.md#end)*
 
-**Parameters:**
+**Returns:** Promise\<void>
 
-▪ **callback**: *function*
+▸ **end**(`callback`: (err: Error) => void): void
 
-▸ (`err`: Error): *void*
+*Inherited from [PgClient](PgClient).[end](PgClient.md#end)*
 
-**Parameters:**
+#### Parameters:
 
 Name | Type |
 ------ | ------ |
-`err` | Error |
+`callback` | (err: Error) => void |
 
-**Returns:** *void*
+**Returns:** void
 
 ___
 
-###  escapeIdentifier
+### escapeIdentifier
 
-▸ **escapeIdentifier**(`str`: string): *string*
+▸ **escapeIdentifier**(`str`: string): string
 
 *Inherited from [PgClient](PgClient).[escapeIdentifier](PgClient.md#escapeidentifier)*
 
-**Parameters:**
+#### Parameters:
 
 Name | Type |
 ------ | ------ |
 `str` | string |
 
-**Returns:** *string*
+**Returns:** string
 
 ___
 
-###  escapeLiteral
+### escapeLiteral
 
-▸ **escapeLiteral**(`str`: string): *string*
+▸ **escapeLiteral**(`str`: string): string
 
 *Inherited from [PgClient](PgClient).[escapeLiteral](PgClient.md#escapeliteral)*
 
-**Parameters:**
+#### Parameters:
 
 Name | Type |
 ------ | ------ |
 `str` | string |
 
-**Returns:** *string*
+**Returns:** string
 
 ___
 
-###  eventNames
+### eventNames
 
-▸ **eventNames**(): *Array‹string | symbol›*
+▸ **eventNames**(): Array\<string \| symbol>
 
 *Inherited from [PgClient](PgClient).[eventNames](PgClient.md#eventnames)*
 
-**Returns:** *Array‹string | symbol›*
+**Returns:** Array\<string \| symbol>
 
 ___
 
-###  getMaxListeners
+### getMaxListeners
 
-▸ **getMaxListeners**(): *number*
+▸ **getMaxListeners**(): number
 
 *Inherited from [PgClient](PgClient).[getMaxListeners](PgClient.md#getmaxlisteners)*
 
-**Returns:** *number*
+**Returns:** number
 
 ___
 
-###  listenerCount
+### listenerCount
 
-▸ **listenerCount**(`type`: string | symbol): *number*
+▸ **listenerCount**(`event`: string \| symbol): number
 
 *Inherited from [PgClient](PgClient).[listenerCount](PgClient.md#listenercount)*
 
-**Parameters:**
+#### Parameters:
 
 Name | Type |
 ------ | ------ |
-`type` | string &#124; symbol |
+`event` | string \| symbol |
 
-**Returns:** *number*
+**Returns:** number
 
 ___
 
-###  listeners
+### listeners
 
-▸ **listeners**(`event`: string | symbol): *Function[]*
+▸ **listeners**(`event`: string \| symbol): Function[]
 
 *Inherited from [PgClient](PgClient).[listeners](PgClient.md#listeners)*
 
-**Parameters:**
+#### Parameters:
 
 Name | Type |
 ------ | ------ |
-`event` | string &#124; symbol |
+`event` | string \| symbol |
 
-**Returns:** *Function[]*
+**Returns:** Function[]
 
 ___
 
-###  off
+### off
 
-▸ **off**(`event`: string | symbol, `listener`: function): *this*
+▸ **off**(`event`: string \| symbol, `listener`: (...args: any[]) => void): this
 
 *Inherited from [PgClient](PgClient).[off](PgClient.md#off)*
 
-**Parameters:**
-
-▪ **event**: *string | symbol*
-
-▪ **listener**: *function*
-
-▸ (...`args`: any[]): *void*
-
-**Parameters:**
+#### Parameters:
 
 Name | Type |
 ------ | ------ |
-`...args` | any[] |
+`event` | string \| symbol |
+`listener` | (...args: any[]) => void |
 
-**Returns:** *this*
+**Returns:** this
 
 ___
 
-###  on
+### on
 
-▸ **on**(`event`: "drain", `listener`: function): *this*
-
-*Inherited from [PgClient](PgClient).[on](PgClient.md#on)*
-
-*Overrides void*
-
-**Parameters:**
-
-▪ **event**: *"drain"*
-
-▪ **listener**: *function*
-
-▸ (): *void*
-
-**Returns:** *this*
-
-▸ **on**(`event`: "error" | "notice", `listener`: function): *this*
+▸ **on**(`event`: \"drain\", `listener`: () => void): this
 
 *Inherited from [PgClient](PgClient).[on](PgClient.md#on)*
 
 *Overrides void*
 
-**Parameters:**
-
-▪ **event**: *"error" | "notice"*
-
-▪ **listener**: *function*
-
-▸ (`err`: Error): *void*
-
-**Parameters:**
+#### Parameters:
 
 Name | Type |
 ------ | ------ |
-`err` | Error |
+`event` | \"drain\" |
+`listener` | () => void |
 
-**Returns:** *this*
+**Returns:** this
 
-▸ **on**(`event`: "notification", `listener`: function): *this*
+▸ **on**(`event`: \"error\" \| \"notice\", `listener`: (err: Error) => void): this
 
 *Inherited from [PgClient](PgClient).[on](PgClient.md#on)*
 
 *Overrides void*
 
-**Parameters:**
-
-▪ **event**: *"notification"*
-
-▪ **listener**: *function*
-
-▸ (`message`: Notification): *void*
-
-**Parameters:**
+#### Parameters:
 
 Name | Type |
 ------ | ------ |
-`message` | Notification |
+`event` | \"error\" \| \"notice\" |
+`listener` | (err: Error) => void |
 
-**Returns:** *this*
+**Returns:** this
 
-▸ **on**(`event`: "end", `listener`: function): *this*
+▸ **on**(`event`: \"notification\", `listener`: (message: Notification) => void): this
 
 *Inherited from [PgClient](PgClient).[on](PgClient.md#on)*
 
 *Overrides void*
 
-**Parameters:**
+#### Parameters:
 
-▪ **event**: *"end"*
+Name | Type |
+------ | ------ |
+`event` | \"notification\" |
+`listener` | (message: Notification) => void |
 
-▪ **listener**: *function*
+**Returns:** this
 
-▸ (): *void*
+▸ **on**(`event`: \"end\", `listener`: () => void): this
 
-**Returns:** *this*
+*Inherited from [PgClient](PgClient).[on](PgClient.md#on)*
+
+*Overrides void*
+
+#### Parameters:
+
+Name | Type |
+------ | ------ |
+`event` | \"end\" |
+`listener` | () => void |
+
+**Returns:** this
 
 ___
 
-###  once
+### once
 
-▸ **once**(`event`: string | symbol, `listener`: function): *this*
+▸ **once**(`event`: string \| symbol, `listener`: (...args: any[]) => void): this
 
 *Inherited from [PgClient](PgClient).[once](PgClient.md#once)*
 
-**Parameters:**
-
-▪ **event**: *string | symbol*
-
-▪ **listener**: *function*
-
-▸ (...`args`: any[]): *void*
-
-**Parameters:**
+#### Parameters:
 
 Name | Type |
 ------ | ------ |
-`...args` | any[] |
+`event` | string \| symbol |
+`listener` | (...args: any[]) => void |
 
-**Returns:** *this*
+**Returns:** this
 
 ___
 
-###  pauseDrain
+### pauseDrain
 
-▸ **pauseDrain**(): *void*
+▸ **pauseDrain**(): void
 
 *Inherited from [PgClient](PgClient).[pauseDrain](PgClient.md#pausedrain)*
 
-**Returns:** *void*
+**Returns:** void
 
 ___
 
-###  prependListener
+### prependListener
 
-▸ **prependListener**(`event`: string | symbol, `listener`: function): *this*
+▸ **prependListener**(`event`: string \| symbol, `listener`: (...args: any[]) => void): this
 
 *Inherited from [PgClient](PgClient).[prependListener](PgClient.md#prependlistener)*
 
-**Parameters:**
-
-▪ **event**: *string | symbol*
-
-▪ **listener**: *function*
-
-▸ (...`args`: any[]): *void*
-
-**Parameters:**
+#### Parameters:
 
 Name | Type |
 ------ | ------ |
-`...args` | any[] |
+`event` | string \| symbol |
+`listener` | (...args: any[]) => void |
 
-**Returns:** *this*
+**Returns:** this
 
 ___
 
-###  prependOnceListener
+### prependOnceListener
 
-▸ **prependOnceListener**(`event`: string | symbol, `listener`: function): *this*
+▸ **prependOnceListener**(`event`: string \| symbol, `listener`: (...args: any[]) => void): this
 
 *Inherited from [PgClient](PgClient).[prependOnceListener](PgClient.md#prependoncelistener)*
 
-**Parameters:**
-
-▪ **event**: *string | symbol*
-
-▪ **listener**: *function*
-
-▸ (...`args`: any[]): *void*
-
-**Parameters:**
+#### Parameters:
 
 Name | Type |
 ------ | ------ |
-`...args` | any[] |
+`event` | string \| symbol |
+`listener` | (...args: any[]) => void |
 
-**Returns:** *this*
+**Returns:** this
 
 ___
 
-###  query
+### query
 
-▸ **query**<**T**>(`queryStream`: T): *T*
+▸ **query**\<T>(`queryStream`: T): T
 
 *Inherited from [PgClient](PgClient).[query](PgClient.md#query)*
 
-**Type parameters:**
+#### Type parameters:
 
-▪ **T**: *Submittable*
+Name | Type |
+------ | ------ |
+`T` | Submittable |
 
-**Parameters:**
+#### Parameters:
 
 Name | Type |
 ------ | ------ |
 `queryStream` | T |
 
-**Returns:** *T*
+**Returns:** T
 
-▸ **query**<**R**, **I**>(`queryConfig`: QueryArrayConfig‹I›, `values?`: I): *Promise‹QueryArrayResult‹R››*
+▸ **query**\<R, I>(`queryConfig`: QueryArrayConfig\<I>, `values?`: I): Promise\<QueryArrayResult\<R>>
 
 *Inherited from [PgClient](PgClient).[query](PgClient.md#query)*
 
-**Type parameters:**
+#### Type parameters:
 
-▪ **R**: *any[]*
+Name | Type | Default |
+------ | ------ | ------ |
+`R` | any[] | any[] |
+`I` | any[] | any[] |
 
-▪ **I**: *any[]*
-
-**Parameters:**
+#### Parameters:
 
 Name | Type |
 ------ | ------ |
-`queryConfig` | QueryArrayConfig‹I› |
+`queryConfig` | QueryArrayConfig\<I> |
 `values?` | I |
 
-**Returns:** *Promise‹QueryArrayResult‹R››*
+**Returns:** Promise\<QueryArrayResult\<R>>
 
-▸ **query**<**R**, **I**>(`queryConfig`: QueryConfig‹I›): *Promise‹QueryResult‹R››*
-
-*Inherited from [PgClient](PgClient).[query](PgClient.md#query)*
-
-**Type parameters:**
-
-▪ **R**: *QueryResultRow*
-
-▪ **I**: *any[]*
-
-**Parameters:**
-
-Name | Type |
------- | ------ |
-`queryConfig` | QueryConfig‹I› |
-
-**Returns:** *Promise‹QueryResult‹R››*
-
-▸ **query**<**R**, **I**>(`queryTextOrConfig`: string | QueryConfig‹I›, `values?`: I): *Promise‹QueryResult‹R››*
+▸ **query**\<R, I>(`queryConfig`: QueryConfig\<I>): Promise\<QueryResult\<R>>
 
 *Inherited from [PgClient](PgClient).[query](PgClient.md#query)*
 
-**Type parameters:**
+#### Type parameters:
 
-▪ **R**: *QueryResultRow*
+Name | Type | Default |
+------ | ------ | ------ |
+`R` | QueryResultRow | any |
+`I` | any[] | any[] |
 
-▪ **I**: *any[]*
-
-**Parameters:**
+#### Parameters:
 
 Name | Type |
 ------ | ------ |
-`queryTextOrConfig` | string &#124; QueryConfig‹I› |
+`queryConfig` | QueryConfig\<I> |
+
+**Returns:** Promise\<QueryResult\<R>>
+
+▸ **query**\<R, I>(`queryTextOrConfig`: string \| QueryConfig\<I>, `values?`: I): Promise\<QueryResult\<R>>
+
+*Inherited from [PgClient](PgClient).[query](PgClient.md#query)*
+
+#### Type parameters:
+
+Name | Type | Default |
+------ | ------ | ------ |
+`R` | QueryResultRow | any |
+`I` | any[] | any[] |
+
+#### Parameters:
+
+Name | Type |
+------ | ------ |
+`queryTextOrConfig` | string \| QueryConfig\<I> |
 `values?` | I |
 
-**Returns:** *Promise‹QueryResult‹R››*
+**Returns:** Promise\<QueryResult\<R>>
 
-▸ **query**<**R**, **I**>(`queryConfig`: QueryArrayConfig‹I›, `callback`: function): *void*
-
-*Inherited from [PgClient](PgClient).[query](PgClient.md#query)*
-
-**Type parameters:**
-
-▪ **R**: *any[]*
-
-▪ **I**: *any[]*
-
-**Parameters:**
-
-▪ **queryConfig**: *QueryArrayConfig‹I›*
-
-▪ **callback**: *function*
-
-▸ (`err`: Error, `result`: QueryArrayResult‹R›): *void*
-
-**Parameters:**
-
-Name | Type |
------- | ------ |
-`err` | Error |
-`result` | QueryArrayResult‹R› |
-
-**Returns:** *void*
-
-▸ **query**<**R**, **I**>(`queryTextOrConfig`: string | QueryConfig‹I›, `callback`: function): *void*
+▸ **query**\<R, I>(`queryConfig`: QueryArrayConfig\<I>, `callback`: (err: Error, result: QueryArrayResult\<R>) => void): void
 
 *Inherited from [PgClient](PgClient).[query](PgClient.md#query)*
 
-**Type parameters:**
+#### Type parameters:
 
-▪ **R**: *QueryResultRow*
+Name | Type | Default |
+------ | ------ | ------ |
+`R` | any[] | any[] |
+`I` | any[] | any[] |
 
-▪ **I**: *any[]*
-
-**Parameters:**
-
-▪ **queryTextOrConfig**: *string | QueryConfig‹I›*
-
-▪ **callback**: *function*
-
-▸ (`err`: Error, `result`: QueryResult‹R›): *void*
-
-**Parameters:**
+#### Parameters:
 
 Name | Type |
 ------ | ------ |
-`err` | Error |
-`result` | QueryResult‹R› |
+`queryConfig` | QueryArrayConfig\<I> |
+`callback` | (err: Error, result: QueryArrayResult\<R>) => void |
 
-**Returns:** *void*
+**Returns:** void
 
-▸ **query**<**R**, **I**>(`queryText`: string, `values`: any[], `callback`: function): *void*
+▸ **query**\<R, I>(`queryTextOrConfig`: string \| QueryConfig\<I>, `callback`: (err: Error, result: QueryResult\<R>) => void): void
 
 *Inherited from [PgClient](PgClient).[query](PgClient.md#query)*
 
-**Type parameters:**
+#### Type parameters:
 
-▪ **R**: *QueryResultRow*
+Name | Type | Default |
+------ | ------ | ------ |
+`R` | QueryResultRow | any |
+`I` | any[] | any[] |
 
-▪ **I**: *any[]*
-
-**Parameters:**
-
-▪ **queryText**: *string*
-
-▪ **values**: *any[]*
-
-▪ **callback**: *function*
-
-▸ (`err`: Error, `result`: QueryResult‹R›): *void*
-
-**Parameters:**
+#### Parameters:
 
 Name | Type |
 ------ | ------ |
-`err` | Error |
-`result` | QueryResult‹R› |
+`queryTextOrConfig` | string \| QueryConfig\<I> |
+`callback` | (err: Error, result: QueryResult\<R>) => void |
 
-**Returns:** *void*
+**Returns:** void
+
+▸ **query**\<R, I>(`queryText`: string, `values`: any[], `callback`: (err: Error, result: QueryResult\<R>) => void): void
+
+*Inherited from [PgClient](PgClient).[query](PgClient.md#query)*
+
+#### Type parameters:
+
+Name | Type | Default |
+------ | ------ | ------ |
+`R` | QueryResultRow | any |
+`I` | any[] | any[] |
+
+#### Parameters:
+
+Name | Type |
+------ | ------ |
+`queryText` | string |
+`values` | any[] |
+`callback` | (err: Error, result: QueryResult\<R>) => void |
+
+**Returns:** void
 
 ___
 
-###  rawListeners
+### rawListeners
 
-▸ **rawListeners**(`event`: string | symbol): *Function[]*
+▸ **rawListeners**(`event`: string \| symbol): Function[]
 
 *Inherited from [PgClient](PgClient).[rawListeners](PgClient.md#rawlisteners)*
 
-**Parameters:**
+#### Parameters:
 
 Name | Type |
 ------ | ------ |
-`event` | string &#124; symbol |
+`event` | string \| symbol |
 
-**Returns:** *Function[]*
+**Returns:** Function[]
 
 ___
 
-###  removeAllListeners
+### removeAllListeners
 
-▸ **removeAllListeners**(`event?`: string | symbol): *this*
+▸ **removeAllListeners**(`event?`: string \| symbol): this
 
 *Inherited from [PgClient](PgClient).[removeAllListeners](PgClient.md#removealllisteners)*
 
-**Parameters:**
+#### Parameters:
 
 Name | Type |
 ------ | ------ |
-`event?` | string &#124; symbol |
+`event?` | string \| symbol |
 
-**Returns:** *this*
+**Returns:** this
 
 ___
 
-###  removeListener
+### removeListener
 
-▸ **removeListener**(`event`: string | symbol, `listener`: function): *this*
+▸ **removeListener**(`event`: string \| symbol, `listener`: (...args: any[]) => void): this
 
 *Inherited from [PgClient](PgClient).[removeListener](PgClient.md#removelistener)*
 
-**Parameters:**
-
-▪ **event**: *string | symbol*
-
-▪ **listener**: *function*
-
-▸ (...`args`: any[]): *void*
-
-**Parameters:**
+#### Parameters:
 
 Name | Type |
 ------ | ------ |
-`...args` | any[] |
+`event` | string \| symbol |
+`listener` | (...args: any[]) => void |
 
-**Returns:** *this*
+**Returns:** this
 
 ___
 
-###  resumeDrain
+### resumeDrain
 
-▸ **resumeDrain**(): *void*
+▸ **resumeDrain**(): void
 
 *Inherited from [PgClient](PgClient).[resumeDrain](PgClient.md#resumedrain)*
 
-**Returns:** *void*
+**Returns:** void
 
 ___
 
-###  setMaxListeners
+### setMaxListeners
 
-▸ **setMaxListeners**(`n`: number): *this*
+▸ **setMaxListeners**(`n`: number): this
 
 *Inherited from [PgClient](PgClient).[setMaxListeners](PgClient.md#setmaxlisteners)*
 
-**Parameters:**
+#### Parameters:
 
 Name | Type |
 ------ | ------ |
 `n` | number |
 
-**Returns:** *this*
+**Returns:** this

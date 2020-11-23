@@ -1,3 +1,5 @@
+> [Globals](../globals) / JsonMap
+
 # Interface: JsonMap
 
 Represents JSON serializable object
@@ -8,6 +10,6 @@ Represents JSON serializable object
 
 ## Indexable
 
-* \[ **key**: *string*\]: [AnyJson](../globals#anyjson)
+▪ [key: string]: [AnyJson](../globals#anyjson)
 
 Represents JSON serializable object

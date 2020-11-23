@@ -1,3 +1,5 @@
+> [Globals](../globals) / PgPubSubOptions
+
 # Interface: PgPubSubOptions
 
 Options accepted as option argument of PgPubSub constructor.
@@ -16,31 +18,33 @@ to configure PgBubSub objects behavior.
 ### Properties
 
 * [acquireInterval](PgPubSubOptions#acquireinterval)
-* [connectionString](PgPubSubOptions#optional-connectionstring)
-* [database](PgPubSubOptions#optional-database)
+* [application\_name](PgPubSubOptions#application_name)
+* [connectionString](PgPubSubOptions#connectionstring)
+* [connectionTimeoutMillis](PgPubSubOptions#connectiontimeoutmillis)
+* [database](PgPubSubOptions#database)
 * [filtered](PgPubSubOptions#filtered)
-* [host](PgPubSubOptions#optional-host)
-* [idle_in_transaction_session_timeout](PgPubSubOptions#optional-idle_in_transaction_session_timeout)
-* [keepAlive](PgPubSubOptions#optional-keepalive)
-* [keepAliveInitialDelayMillis](PgPubSubOptions#optional-keepaliveinitialdelaymillis)
-* [parseInputDatesAsUTC](PgPubSubOptions#optional-parseinputdatesasutc)
-* [password](PgPubSubOptions#optional-password)
-* [pgClient](PgPubSubOptions#optional-pgclient)
-* [port](PgPubSubOptions#optional-port)
-* [query_timeout](PgPubSubOptions#optional-query_timeout)
+* [host](PgPubSubOptions#host)
+* [idle\_in\_transaction\_session\_timeout](PgPubSubOptions#idle_in_transaction_session_timeout)
+* [keepAlive](PgPubSubOptions#keepalive)
+* [keepAliveInitialDelayMillis](PgPubSubOptions#keepaliveinitialdelaymillis)
+* [parseInputDatesAsUTC](PgPubSubOptions#parseinputdatesasutc)
+* [password](PgPubSubOptions#password)
+* [pgClient](PgPubSubOptions#pgclient)
+* [port](PgPubSubOptions#port)
+* [query\_timeout](PgPubSubOptions#query_timeout)
 * [retryDelay](PgPubSubOptions#retrydelay)
 * [retryLimit](PgPubSubOptions#retrylimit)
 * [singleListener](PgPubSubOptions#singlelistener)
-* [ssl](PgPubSubOptions#optional-ssl)
-* [statement_timeout](PgPubSubOptions#optional-statement_timeout)
-* [stream](PgPubSubOptions#optional-stream)
-* [user](PgPubSubOptions#optional-user)
+* [ssl](PgPubSubOptions#ssl)
+* [statement\_timeout](PgPubSubOptions#statement_timeout)
+* [stream](PgPubSubOptions#stream)
+* [user](PgPubSubOptions#user)
 
 ## Properties
 
-###  acquireInterval
+### acquireInterval
 
-• **acquireInterval**: *number*
+•  **acquireInterval**: number
 
 Time interval in milliseconds before `LISTEN` clients would re-try to
 acquire channel locks. It works from one hand as connection keep-alive
@@ -54,25 +58,41 @@ lock hits and overall infrastructure reliability.
 
 ___
 
-### `Optional` connectionString
+### application\_name
 
-• **connectionString**? : *undefined | string*
+• `Optional` **application\_name**: undefined \| string
 
-*Inherited from [PgPubSubOptions](PgPubSubOptions).[connectionString](PgPubSubOptions.md#optional-connectionstring)*
-
-___
-
-### `Optional` database
-
-• **database**? : *undefined | string*
-
-*Inherited from [PgPubSubOptions](PgPubSubOptions).[database](PgPubSubOptions.md#optional-database)*
+*Inherited from [PgPubSubOptions](PgPubSubOptions).[application_name](PgPubSubOptions.md#application_name)*
 
 ___
 
-###  filtered
+### connectionString
 
-• **filtered**: *boolean*
+• `Optional` **connectionString**: undefined \| string
+
+*Inherited from [PgPubSubOptions](PgPubSubOptions).[connectionString](PgPubSubOptions.md#connectionstring)*
+
+___
+
+### connectionTimeoutMillis
+
+• `Optional` **connectionTimeoutMillis**: undefined \| number
+
+*Inherited from [PgPubSubOptions](PgPubSubOptions).[connectionTimeoutMillis](PgPubSubOptions.md#connectiontimeoutmillis)*
+
+___
+
+### database
+
+• `Optional` **database**: undefined \| string
+
+*Inherited from [PgPubSubOptions](PgPubSubOptions).[database](PgPubSubOptions.md#database)*
+
+___
+
+### filtered
+
+•  **filtered**: boolean
 
 If set to true, self emitted messages (those which were sent using
 `NOTIFY` on the same connection) will be filtered on this connection.
@@ -81,57 +101,57 @@ messages, which were notified on the same connection.
 
 ___
 
-### `Optional` host
+### host
 
-• **host**? : *undefined | string*
+• `Optional` **host**: undefined \| string
 
-*Inherited from [PgPubSubOptions](PgPubSubOptions).[host](PgPubSubOptions.md#optional-host)*
-
-___
-
-### `Optional` idle_in_transaction_session_timeout
-
-• **idle_in_transaction_session_timeout**? : *undefined | number*
-
-*Inherited from [PgPubSubOptions](PgPubSubOptions).[idle_in_transaction_session_timeout](PgPubSubOptions.md#optional-idle_in_transaction_session_timeout)*
+*Inherited from [PgPubSubOptions](PgPubSubOptions).[host](PgPubSubOptions.md#host)*
 
 ___
 
-### `Optional` keepAlive
+### idle\_in\_transaction\_session\_timeout
 
-• **keepAlive**? : *undefined | false | true*
+• `Optional` **idle\_in\_transaction\_session\_timeout**: undefined \| number
 
-*Inherited from [PgPubSubOptions](PgPubSubOptions).[keepAlive](PgPubSubOptions.md#optional-keepalive)*
-
-___
-
-### `Optional` keepAliveInitialDelayMillis
-
-• **keepAliveInitialDelayMillis**? : *undefined | number*
-
-*Inherited from [PgPubSubOptions](PgPubSubOptions).[keepAliveInitialDelayMillis](PgPubSubOptions.md#optional-keepaliveinitialdelaymillis)*
+*Inherited from [PgPubSubOptions](PgPubSubOptions).[idle_in_transaction_session_timeout](PgPubSubOptions.md#idle_in_transaction_session_timeout)*
 
 ___
 
-### `Optional` parseInputDatesAsUTC
+### keepAlive
 
-• **parseInputDatesAsUTC**? : *undefined | false | true*
+• `Optional` **keepAlive**: undefined \| false \| true
 
-*Inherited from [PgPubSubOptions](PgPubSubOptions).[parseInputDatesAsUTC](PgPubSubOptions.md#optional-parseinputdatesasutc)*
-
-___
-
-### `Optional` password
-
-• **password**? : *undefined | string*
-
-*Inherited from [PgPubSubOptions](PgPubSubOptions).[password](PgPubSubOptions.md#optional-password)*
+*Inherited from [PgPubSubOptions](PgPubSubOptions).[keepAlive](PgPubSubOptions.md#keepalive)*
 
 ___
 
-### `Optional` pgClient
+### keepAliveInitialDelayMillis
 
-• **pgClient**? : *Client*
+• `Optional` **keepAliveInitialDelayMillis**: undefined \| number
+
+*Inherited from [PgPubSubOptions](PgPubSubOptions).[keepAliveInitialDelayMillis](PgPubSubOptions.md#keepaliveinitialdelaymillis)*
+
+___
+
+### parseInputDatesAsUTC
+
+• `Optional` **parseInputDatesAsUTC**: undefined \| false \| true
+
+*Inherited from [PgPubSubOptions](PgPubSubOptions).[parseInputDatesAsUTC](PgPubSubOptions.md#parseinputdatesasutc)*
+
+___
+
+### password
+
+• `Optional` **password**: string \| () => string \| Promise\<string>
+
+*Inherited from [PgPubSubOptions](PgPubSubOptions).[password](PgPubSubOptions.md#password)*
+
+___
+
+### pgClient
+
+• `Optional` **pgClient**: Client
 
 Existing PostgreSQL client connection (optional). Can be passed if
 there is a need to re-use existing db connection from external code.
@@ -140,33 +160,33 @@ new `pg.Client` connection properly.
 
 ___
 
-### `Optional` port
+### port
 
-• **port**? : *undefined | number*
+• `Optional` **port**: undefined \| number
 
-*Inherited from [PgPubSubOptions](PgPubSubOptions).[port](PgPubSubOptions.md#optional-port)*
-
-___
-
-### `Optional` query_timeout
-
-• **query_timeout**? : *undefined | number*
-
-*Inherited from [PgPubSubOptions](PgPubSubOptions).[query_timeout](PgPubSubOptions.md#optional-query_timeout)*
+*Inherited from [PgPubSubOptions](PgPubSubOptions).[port](PgPubSubOptions.md#port)*
 
 ___
 
-###  retryDelay
+### query\_timeout
 
-• **retryDelay**: *number*
+• `Optional` **query\_timeout**: undefined \| number
+
+*Inherited from [PgPubSubOptions](PgPubSubOptions).[query_timeout](PgPubSubOptions.md#query_timeout)*
+
+___
+
+### retryDelay
+
+•  **retryDelay**: number
 
 Specifies delay in milliseconds between re-connection retries
 
 ___
 
-###  retryLimit
+### retryLimit
 
-• **retryLimit**: *number*
+•  **retryLimit**: number
 
 Specifies maximum number of re-connection retries to process, before
 connection would be treated as broken (disconnected). By default
@@ -174,9 +194,9 @@ is set to infinite number of retries.
 
 ___
 
-###  singleListener
+### singleListener
 
-• **singleListener**: *boolean*
+•  **singleListener**: boolean
 
 Boolean flag, which turns off/on single listener mode. By default is
 set to true, so instantiated PgPubSub connections will act using
@@ -184,32 +204,32 @@ inter-process locking mechanism.
 
 ___
 
-### `Optional` ssl
+### ssl
 
-• **ssl**? : *boolean | ConnectionOptions*
+• `Optional` **ssl**: boolean \| ConnectionOptions
 
-*Inherited from [PgPubSubOptions](PgPubSubOptions).[ssl](PgPubSubOptions.md#optional-ssl)*
-
-___
-
-### `Optional` statement_timeout
-
-• **statement_timeout**? : *false | number*
-
-*Inherited from [PgPubSubOptions](PgPubSubOptions).[statement_timeout](PgPubSubOptions.md#optional-statement_timeout)*
+*Inherited from [PgPubSubOptions](PgPubSubOptions).[ssl](PgPubSubOptions.md#ssl)*
 
 ___
 
-### `Optional` stream
+### statement\_timeout
 
-• **stream**? : *stream.Duplex*
+• `Optional` **statement\_timeout**: false \| number
 
-*Inherited from [PgPubSubOptions](PgPubSubOptions).[stream](PgPubSubOptions.md#optional-stream)*
+*Inherited from [PgPubSubOptions](PgPubSubOptions).[statement_timeout](PgPubSubOptions.md#statement_timeout)*
 
 ___
 
-### `Optional` user
+### stream
 
-• **user**? : *undefined | string*
+• `Optional` **stream**: stream.Duplex
 
-*Inherited from [PgPubSubOptions](PgPubSubOptions).[user](PgPubSubOptions.md#optional-user)*
+*Inherited from [PgPubSubOptions](PgPubSubOptions).[stream](PgPubSubOptions.md#stream)*
+
+___
+
+### user
+
+• `Optional` **user**: undefined \| string
+
+*Inherited from [PgPubSubOptions](PgPubSubOptions).[user](PgPubSubOptions.md#user)*

@@ -1,3 +1,5 @@
+> [Globals](../globals) / AnyLogger
+
 # Interface: AnyLogger
 
 Represents logger interface suitable to be injected into this library objects
@@ -17,56 +19,56 @@ Represents logger interface suitable to be injected into this library objects
 
 ## Methods
 
-###  error
+### error
 
-▸ **error**(...`args`: any[]): *void*
+▸ **error**(...`args`: any[]): void
 
-**Parameters:**
+#### Parameters:
 
 Name | Type |
 ------ | ------ |
 `...args` | any[] |
 
-**Returns:** *void*
+**Returns:** void
 
 ___
 
-###  info
+### info
 
-▸ **info**(...`args`: any[]): *void*
+▸ **info**(...`args`: any[]): void
 
-**Parameters:**
+#### Parameters:
 
 Name | Type |
 ------ | ------ |
 `...args` | any[] |
 
-**Returns:** *void*
+**Returns:** void
 
 ___
 
-###  log
+### log
 
-▸ **log**(...`args`: any[]): *void*
+▸ **log**(...`args`: any[]): void
 
-**Parameters:**
+#### Parameters:
 
 Name | Type |
 ------ | ------ |
 `...args` | any[] |
 
-**Returns:** *void*
+**Returns:** void
 
 ___
 
-###  warn
+### warn
 
-▸ **warn**(...`args`: any[]): *void*
+▸ **warn**(...`args`: any[]): void
 
-**Parameters:**
+#### Parameters:
 
 Name | Type |
 ------ | ------ |
 `...args` | any[] |
 
-**Returns:** *void*
+**Returns:** void

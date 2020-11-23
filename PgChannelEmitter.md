@@ -1,3 +1,5 @@
+> [Globals](../globals) / PgChannelEmitter
+
 # Class: PgChannelEmitter
 
 Implements event emitting/subscribing on PostgreSQL LISTEN/NOTIFY
@@ -21,7 +23,8 @@ named channels.
 
 ### Properties
 
-* [defaultMaxListeners](PgChannelEmitter#static-defaultmaxlisteners)
+* [defaultMaxListeners](PgChannelEmitter#defaultmaxlisteners)
+* [errorMonitor](PgChannelEmitter#errormonitor)
 
 ### Methods
 
@@ -40,341 +43,322 @@ named channels.
 * [removeAllListeners](PgChannelEmitter#removealllisteners)
 * [removeListener](PgChannelEmitter#removelistener)
 * [setMaxListeners](PgChannelEmitter#setmaxlisteners)
-* [listenerCount](PgChannelEmitter#static-listenercount)
+* [listenerCount](PgChannelEmitter#listenercount)
 
 ## Constructors
 
-###  constructor
+### constructor
 
-\+ **new PgChannelEmitter**(`options?`: EventEmitterOptions): *[PgChannelEmitter](PgChannelEmitter)*
+\+ **new PgChannelEmitter**(`options?`: EventEmitterOptions): [PgChannelEmitter](PgChannelEmitter)
 
 *Inherited from [PgChannelEmitter](PgChannelEmitter).[constructor](PgChannelEmitter.md#constructor)*
 
-**Parameters:**
+#### Parameters:
 
 Name | Type |
 ------ | ------ |
 `options?` | EventEmitterOptions |
 
-**Returns:** *[PgChannelEmitter](PgChannelEmitter)*
+**Returns:** [PgChannelEmitter](PgChannelEmitter)
 
 ## Events
 
-###  channel
+### channel
 
-• **channel**(`payload`: [AnyJson](../globals#anyjson)): *void*
+• **channel**(`payload`: [AnyJson](../globals#anyjson)): void
 
 Channel listener event, occurs whenever the listening channel gets a new
 payload message.
 
 **`asmemberof`** PgChannelEmitter
 
-**Parameters:**
+#### Parameters:
 
 Name | Type | Description |
 ------ | ------ | ------ |
 `payload` | [AnyJson](../globals#anyjson) | event payload  |
 
-**Returns:** *void*
+**Returns:** void
 
 ## Properties
 
-### `Static` defaultMaxListeners
+### defaultMaxListeners
 
-▪ **defaultMaxListeners**: *number*
+▪ `Static` **defaultMaxListeners**: number
 
-*Inherited from [PgChannelEmitter](PgChannelEmitter).[defaultMaxListeners](PgChannelEmitter.md#static-defaultmaxlisteners)*
+*Inherited from [PgChannelEmitter](PgChannelEmitter).[defaultMaxListeners](PgChannelEmitter.md#defaultmaxlisteners)*
+
+___
+
+### errorMonitor
+
+▪ `Static` `Readonly` **errorMonitor**: unique symbol
+
+*Inherited from [PgChannelEmitter](PgChannelEmitter).[errorMonitor](PgChannelEmitter.md#errormonitor)*
+
+This symbol shall be used to install a listener for only monitoring `'error'`
+events. Listeners installed using this symbol are called before the regular
+`'error'` listeners are called.
+
+Installing a listener using this symbol does not change the behavior once an
+`'error'` event is emitted, therefore the process will still crash if no
+regular `'error'` listener is installed.
 
 ## Methods
 
-###  addListener
+### addListener
 
-▸ **addListener**(`event`: string | symbol, `listener`: function): *this*
+▸ **addListener**(`event`: string \| symbol, `listener`: (...args: any[]) => void): this
 
 *Inherited from [PgClient](../PgClient).[addListener](../interfaces/PgClient.md#addlistener)*
 
-**Parameters:**
-
-▪ **event**: *string | symbol*
-
-▪ **listener**: *function*
-
-▸ (...`args`: any[]): *void*
-
-**Parameters:**
+#### Parameters:
 
 Name | Type |
 ------ | ------ |
-`...args` | any[] |
+`event` | string \| symbol |
+`listener` | (...args: any[]) => void |
 
-**Returns:** *this*
+**Returns:** this
 
 ___
 
-###  emit
+### emit
 
-▸ **emit**(`event`: string | symbol, ...`args`: any[]): *boolean*
+▸ **emit**(`event`: string \| symbol, ...`args`: any[]): boolean
 
 *Inherited from [PgClient](../PgClient).[emit](../interfaces/PgClient.md#emit)*
 
-**Parameters:**
+#### Parameters:
 
 Name | Type |
 ------ | ------ |
-`event` | string &#124; symbol |
+`event` | string \| symbol |
 `...args` | any[] |
 
-**Returns:** *boolean*
+**Returns:** boolean
 
 ___
 
-###  eventNames
+### eventNames
 
-▸ **eventNames**(): *Array‹string | symbol›*
+▸ **eventNames**(): Array\<string \| symbol>
 
 *Inherited from [PgClient](../PgClient).[eventNames](../interfaces/PgClient.md#eventnames)*
 
-**Returns:** *Array‹string | symbol›*
+**Returns:** Array\<string \| symbol>
 
 ___
 
-###  getMaxListeners
+### getMaxListeners
 
-▸ **getMaxListeners**(): *number*
+▸ **getMaxListeners**(): number
 
 *Inherited from [PgClient](../PgClient).[getMaxListeners](../interfaces/PgClient.md#getmaxlisteners)*
 
-**Returns:** *number*
+**Returns:** number
 
 ___
 
-###  listenerCount
+### listenerCount
 
-▸ **listenerCount**(`type`: string | symbol): *number*
+▸ **listenerCount**(`event`: string \| symbol): number
 
 *Inherited from [PgClient](../PgClient).[listenerCount](../interfaces/PgClient.md#listenercount)*
 
-**Parameters:**
+#### Parameters:
 
 Name | Type |
 ------ | ------ |
-`type` | string &#124; symbol |
+`event` | string \| symbol |
 
-**Returns:** *number*
+**Returns:** number
 
 ___
 
-###  listeners
+### listeners
 
-▸ **listeners**(`event`: string | symbol): *Function[]*
+▸ **listeners**(`event`: string \| symbol): Function[]
 
 *Inherited from [PgClient](../PgClient).[listeners](../interfaces/PgClient.md#listeners)*
 
-**Parameters:**
+#### Parameters:
 
 Name | Type |
 ------ | ------ |
-`event` | string &#124; symbol |
+`event` | string \| symbol |
 
-**Returns:** *Function[]*
+**Returns:** Function[]
 
 ___
 
-###  off
+### off
 
-▸ **off**(`event`: string | symbol, `listener`: function): *this*
+▸ **off**(`event`: string \| symbol, `listener`: (...args: any[]) => void): this
 
 *Inherited from [PgClient](../PgClient).[off](../interfaces/PgClient.md#off)*
 
-**Parameters:**
-
-▪ **event**: *string | symbol*
-
-▪ **listener**: *function*
-
-▸ (...`args`: any[]): *void*
-
-**Parameters:**
+#### Parameters:
 
 Name | Type |
 ------ | ------ |
-`...args` | any[] |
+`event` | string \| symbol |
+`listener` | (...args: any[]) => void |
 
-**Returns:** *this*
+**Returns:** this
 
 ___
 
-###  on
+### on
 
-▸ **on**(`channelName`: string, `listener`: typeof channel): *this*
+▸ **on**(`channelName`: string, `listener`: *typeof* channel): this
 
 *Overrides void*
 
 Sets channel listener event handler
 
-**Parameters:**
+#### Parameters:
 
 Name | Type | Description |
 ------ | ------ | ------ |
 `channelName` | string | channel name to listen |
-`listener` | typeof channel | channel event handler |
+`listener` | *typeof* channel | channel event handler |
 
-**Returns:** *this*
+**Returns:** this
 
 ___
 
-###  once
+### once
 
-▸ **once**(`channelName`: string, `listener`: typeof channel): *this*
+▸ **once**(`channelName`: string, `listener`: *typeof* channel): this
 
 *Overrides [PgClient](../PgClient).[once](../interfaces/PgClient.md#once)*
 
 Sets channel listener event handler which will be fired only one time
 
-**Parameters:**
+#### Parameters:
 
 Name | Type | Description |
 ------ | ------ | ------ |
 `channelName` | string | channel name to listen |
-`listener` | typeof channel | channel event handler |
+`listener` | *typeof* channel | channel event handler |
 
-**Returns:** *this*
+**Returns:** this
 
 ___
 
-###  prependListener
+### prependListener
 
-▸ **prependListener**(`event`: string | symbol, `listener`: function): *this*
+▸ **prependListener**(`event`: string \| symbol, `listener`: (...args: any[]) => void): this
 
 *Inherited from [PgClient](../PgClient).[prependListener](../interfaces/PgClient.md#prependlistener)*
 
-**Parameters:**
-
-▪ **event**: *string | symbol*
-
-▪ **listener**: *function*
-
-▸ (...`args`: any[]): *void*
-
-**Parameters:**
+#### Parameters:
 
 Name | Type |
 ------ | ------ |
-`...args` | any[] |
+`event` | string \| symbol |
+`listener` | (...args: any[]) => void |
 
-**Returns:** *this*
+**Returns:** this
 
 ___
 
-###  prependOnceListener
+### prependOnceListener
 
-▸ **prependOnceListener**(`event`: string | symbol, `listener`: function): *this*
+▸ **prependOnceListener**(`event`: string \| symbol, `listener`: (...args: any[]) => void): this
 
 *Inherited from [PgClient](../PgClient).[prependOnceListener](../interfaces/PgClient.md#prependoncelistener)*
 
-**Parameters:**
-
-▪ **event**: *string | symbol*
-
-▪ **listener**: *function*
-
-▸ (...`args`: any[]): *void*
-
-**Parameters:**
+#### Parameters:
 
 Name | Type |
 ------ | ------ |
-`...args` | any[] |
+`event` | string \| symbol |
+`listener` | (...args: any[]) => void |
 
-**Returns:** *this*
+**Returns:** this
 
 ___
 
-###  rawListeners
+### rawListeners
 
-▸ **rawListeners**(`event`: string | symbol): *Function[]*
+▸ **rawListeners**(`event`: string \| symbol): Function[]
 
 *Inherited from [PgClient](../PgClient).[rawListeners](../interfaces/PgClient.md#rawlisteners)*
 
-**Parameters:**
+#### Parameters:
 
 Name | Type |
 ------ | ------ |
-`event` | string &#124; symbol |
+`event` | string \| symbol |
 
-**Returns:** *Function[]*
+**Returns:** Function[]
 
 ___
 
-###  removeAllListeners
+### removeAllListeners
 
-▸ **removeAllListeners**(`event?`: string | symbol): *this*
+▸ **removeAllListeners**(`event?`: string \| symbol): this
 
 *Inherited from [PgClient](../PgClient).[removeAllListeners](../interfaces/PgClient.md#removealllisteners)*
 
-**Parameters:**
+#### Parameters:
 
 Name | Type |
 ------ | ------ |
-`event?` | string &#124; symbol |
+`event?` | string \| symbol |
 
-**Returns:** *this*
+**Returns:** this
 
 ___
 
-###  removeListener
+### removeListener
 
-▸ **removeListener**(`event`: string | symbol, `listener`: function): *this*
+▸ **removeListener**(`event`: string \| symbol, `listener`: (...args: any[]) => void): this
 
 *Inherited from [PgClient](../PgClient).[removeListener](../interfaces/PgClient.md#removelistener)*
 
-**Parameters:**
-
-▪ **event**: *string | symbol*
-
-▪ **listener**: *function*
-
-▸ (...`args`: any[]): *void*
-
-**Parameters:**
+#### Parameters:
 
 Name | Type |
 ------ | ------ |
-`...args` | any[] |
+`event` | string \| symbol |
+`listener` | (...args: any[]) => void |
 
-**Returns:** *this*
+**Returns:** this
 
 ___
 
-###  setMaxListeners
+### setMaxListeners
 
-▸ **setMaxListeners**(`n`: number): *this*
+▸ **setMaxListeners**(`n`: number): this
 
 *Inherited from [PgClient](../PgClient).[setMaxListeners](../interfaces/PgClient.md#setmaxlisteners)*
 
-**Parameters:**
+#### Parameters:
 
 Name | Type |
 ------ | ------ |
 `n` | number |
 
-**Returns:** *this*
+**Returns:** this
 
 ___
 
-### `Static` listenerCount
+### listenerCount
 
-▸ **listenerCount**(`emitter`: EventEmitter, `event`: string | symbol): *number*
+▸ `Static`**listenerCount**(`emitter`: EventEmitter, `event`: string \| symbol): number
 
-*Inherited from [PgChannelEmitter](PgChannelEmitter).[listenerCount](PgChannelEmitter.md#static-listenercount)*
+*Inherited from [PgChannelEmitter](PgChannelEmitter).[listenerCount](PgChannelEmitter.md#listenercount)*
 
 **`deprecated`** since v4.0.0
 
-**Parameters:**
+#### Parameters:
 
 Name | Type |
 ------ | ------ |
 `emitter` | EventEmitter |
-`event` | string &#124; symbol |
+`event` | string \| symbol |
 
-**Returns:** *number*
+**Returns:** number

@@ -1,3 +1,5 @@
+> [Globals](../globals) / PgIpLockOptions
+
 # Interface: PgIpLockOptions
 
 Options accepted by PgIpLock constructor.
@@ -16,9 +18,9 @@ Options accepted by PgIpLock constructor.
 
 ## Properties
 
-###  acquireInterval
+### acquireInterval
 
-• **acquireInterval**: *number*
+•  **acquireInterval**: number
 
 Acquire re-try interval. See [PgPubSubOptions.acquireInterval](PgPubSubOptions#acquireinterval).
 
@@ -26,18 +28,18 @@ Acquire re-try interval. See [PgPubSubOptions.acquireInterval](PgPubSubOptions#a
 
 ___
 
-###  logger
+### logger
 
-• **logger**: *[AnyLogger](AnyLogger)*
+•  **logger**: [AnyLogger](AnyLogger)
 
 Logger to be used for log messages produced by lock instances. Any
 logger which follows [AnyLogger](AnyLogger) interface is suitable.
 
 ___
 
-###  pgClient
+### pgClient
 
-• **pgClient**: *[PgClient](PgClient)*
+•  **pgClient**: [PgClient](PgClient)
 
 PostgreSQL database connection client instance of [PgClient](PgClient) interface.
 Lock will not create connection itself, but await the connection client

@@ -1,3 +1,5 @@
+> [Globals](../globals) / PgIpLock
+
 # Class: PgIpLock
 
 Implements manageable inter-process locking mechanism over
@@ -41,12 +43,12 @@ of code in some other implementations, so it is exported as is.
 
 ### Properties
 
-* [channel](PgIpLock#readonly-channel)
-* [options](PgIpLock#readonly-options)
+* [channel](PgIpLock#channel)
+* [options](PgIpLock#options)
 
 ### Accessors
 
-* [schemaName](PgIpLock#static-schemaname)
+* [schemaName](PgIpLock#schemaname)
 
 ### Methods
 
@@ -56,80 +58,80 @@ of code in some other implementations, so it is exported as is.
 * [isAcquired](PgIpLock#isacquired)
 * [onRelease](PgIpLock#onrelease)
 * [release](PgIpLock#release)
-* [destroy](PgIpLock#static-destroy)
-* [hasInstances](PgIpLock#static-hasinstances)
+* [destroy](PgIpLock#destroy)
+* [hasInstances](PgIpLock#hasinstances)
 
 ## Constructors
 
-###  constructor
+### constructor
 
-\+ **new PgIpLock**(`channel`: string, `options`: [PgIpLockOptions](../PgIpLockOptions)): *[PgIpLock](PgIpLock.md)*
+\+ **new PgIpLock**(`channel`: string, `options`: [PgIpLockOptions](../PgIpLockOptions)): [PgIpLock](PgIpLock.md)
 
-**Parameters:**
+#### Parameters:
 
 Name | Type | Description |
 ------ | ------ | ------ |
 `channel` | string | source channel name to manage locking on |
 `options` | [PgIpLockOptions](../PgIpLockOptions) | lock instantiate options  |
 
-**Returns:** *[PgIpLock](PgIpLock)*
+**Returns:** [PgIpLock](PgIpLock)
 
 ## Properties
 
-### `Readonly` channel
+### channel
 
-• **channel**: *string*
+• `Readonly` **channel**: string
 
 source channel name to manage locking on
 
 ___
 
-### `Readonly` options
+### options
 
-• **options**: *[PgIpLockOptions](../PgIpLockOptions)*
+• `Readonly` **options**: [PgIpLockOptions](../PgIpLockOptions)
 
 lock instantiate options
 
 ## Accessors
 
-### `Static` schemaName
+### schemaName
 
-• **get schemaName**(): *string*
+• `Static`get **schemaName**(): string
 
 DB lock schema name getter
 
-**Returns:** *string*
+**Returns:** string
 
 ## Methods
 
-###  acquire
+### acquire
 
-▸ **acquire**(): *Promise‹boolean›*
+▸ **acquire**(): Promise\<boolean>
 
 *Implementation of [AnyLock](../AnyLock)*
 
 Acquires a lock on the current channel. Returns true on success,
 false - otherwise
 
-**Returns:** *Promise‹boolean›*
+**Returns:** Promise\<boolean>
 
 ___
 
-###  destroy
+### destroy
 
-▸ **destroy**(): *Promise‹void›*
+▸ **destroy**(): Promise\<void>
 
 *Implementation of [AnyLock](../AnyLock)*
 
 Destroys this lock properly.
 
-**Returns:** *Promise‹void›*
+**Returns:** Promise\<void>
 
 ___
 
-###  init
+### init
 
-▸ **init**(): *Promise‹void›*
+▸ **init**(): Promise\<void>
 
 *Implementation of [AnyLock](../AnyLock)*
 
@@ -137,73 +139,67 @@ Initializes inter-process locks storage in database and starts
 listening of lock release events, as well as initializes lock
 acquire retry timer.
 
-**Returns:** *Promise‹void›*
+**Returns:** Promise\<void>
 
 ___
 
-###  isAcquired
+### isAcquired
 
-▸ **isAcquired**(): *boolean*
+▸ **isAcquired**(): boolean
 
 *Implementation of [AnyLock](../AnyLock)*
 
 Returns current lock state, true if acquired, false - otherwise.
 
-**Returns:** *boolean*
+**Returns:** boolean
 
 ___
 
-###  onRelease
+### onRelease
 
-▸ **onRelease**(`handler`: function): *void*
+▸ **onRelease**(`handler`: (channel: string) => void): void
 
 This would provide release handler which will be called once the
 lock is released and the channel name would be bypassed to a given
 handler
 
-**Parameters:**
+#### Parameters:
 
-▪ **handler**: *function*
+Name | Type | Description |
+------ | ------ | ------ |
+`handler` | (channel: string) => void |   |
 
-▸ (`channel`: string): *void*
-
-**Parameters:**
-
-Name | Type |
------- | ------ |
-`channel` | string |
-
-**Returns:** *void*
+**Returns:** void
 
 ___
 
-###  release
+### release
 
-▸ **release**(): *Promise‹void›*
+▸ **release**(): Promise\<void>
 
 *Implementation of [AnyLock](../AnyLock)*
 
 Releases acquired lock on this channel. After lock is released, another
 running process or host would be able to acquire the lock.
 
-**Returns:** *Promise‹void›*
+**Returns:** Promise\<void>
 
 ___
 
-### `Static` destroy
+### destroy
 
-▸ **destroy**(): *Promise‹void›*
+▸ `Static`**destroy**(): Promise\<void>
 
 Calls destroy() on all created instances at a time
 
-**Returns:** *Promise‹void›*
+**Returns:** Promise\<void>
 
 ___
 
-### `Static` hasInstances
+### hasInstances
 
-▸ **hasInstances**(): *boolean*
+▸ `Static`**hasInstances**(): boolean
 
 Returns true if at least one instance was created, false - otherwise
 
-**Returns:** *boolean*
+**Returns:** boolean

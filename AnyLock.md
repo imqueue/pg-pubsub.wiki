@@ -1,3 +1,5 @@
+> [Globals](../globals) / AnyLock
+
 # Interface: AnyLock
 
 Lock implementation interface to follow
@@ -24,72 +26,66 @@ Lock implementation interface to follow
 
 ## Methods
 
-###  acquire
+### acquire
 
-▸ **acquire**(): *Promise‹boolean›*
+▸ **acquire**(): Promise\<boolean>
 
 Implements lock acquire logic asynchronously
 
-**Returns:** *Promise‹boolean›*
+**Returns:** Promise\<boolean>
 
 ___
 
-###  destroy
+### destroy
 
-▸ **destroy**(): *Promise‹void›*
+▸ **destroy**(): Promise\<void>
 
 Implements lock safe destruction asynchronously
 
-**Returns:** *Promise‹void›*
+**Returns:** Promise\<void>
 
 ___
 
-###  init
+### init
 
-▸ **init**(): *Promise‹void›*
+▸ **init**(): Promise\<void>
 
 Must initialize lock asynchronously
 
-**Returns:** *Promise‹void›*
+**Returns:** Promise\<void>
 
 ___
 
-###  isAcquired
+### isAcquired
 
-▸ **isAcquired**(): *boolean*
+▸ **isAcquired**(): boolean
 
 Implements lock acquire verification asynchronously
 
-**Returns:** *boolean*
+**Returns:** boolean
 
 ___
 
-###  onRelease
+### onRelease
 
-▸ **onRelease**(`handler`: function): *void*
+▸ **onRelease**(`handler`: (channel: string) => void): void
 
 Implements lock release handler upset
 
-**Parameters:**
+#### Parameters:
 
-▪ **handler**: *function*
+Name | Type | Description |
+------ | ------ | ------ |
+`handler` | (channel: string) => void |   |
 
-▸ (`channel`: string): *void*
-
-**Parameters:**
-
-Name | Type |
------- | ------ |
-`channel` | string |
-
-**Returns:** *void*
+**Returns:** void
 
 ___
 
-###  release
+### release
 
-▸ **release**(): *Promise‹void›*
+▸ **release**(): Promise\<void>
 
 Implements lock release logic asynchronously
 
-**Returns:** *Promise‹void›*
+**Returns:** Promise\<void>
