@@ -105,13 +105,13 @@ ___
 
 ### SCHEMA\_NAME
 
-• `Const` **SCHEMA\_NAME**: \"pgip\_lock\" = "pgip\_lock"
+• `Const` **SCHEMA\_NAME**: string = process.env.PG\_PUBSUB\_SCHEMA\_NAME \|\| 'pgip\_lock'
 
 ___
 
 ### SHUTDOWN\_TIMEOUT
 
-• `Const` **SHUTDOWN\_TIMEOUT**: 500 = 500
+• `Const` **SHUTDOWN\_TIMEOUT**: number = +( process.env.PG\_PUBSUB\_SHUTDOWN\_TIMEOUT \|\| 1000)
 
 ___
 

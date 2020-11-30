@@ -547,7 +547,7 @@ ___
 
 ▸ **notify**(`channel`: string, `payload`: [AnyJson](../globals#anyjson)): Promise\<void>
 
-Performs NOTIFY to a given chanel with a given payload to all
+Performs NOTIFY to a given channel with a given payload to all
 listening subscribers
 
 #### Parameters:
@@ -990,7 +990,7 @@ ___
 
 ▸ **unlisten**(`channel`: string): Promise\<void>
 
-Stops listening of the given chanel, and, if singleListener option is
+Stops listening of the given channel, and, if singleListener option is
 set to true - will release an acquired lock (if it was settled).
 
 #### Parameters:
