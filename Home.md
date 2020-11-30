@@ -99,7 +99,7 @@ ___
 
 ### RX\_LOCK\_CHANNEL
 
-• `Const` **RX\_LOCK\_CHANNEL**: RegExp = new RegExp(\`^\_\_${PgIpLock.name}\_\_:\`)
+• `Const` **RX\_LOCK\_CHANNEL**: RegExp = new RegExp(\`^(\_\_${PgIpLock.name}\_\_:)+\`)
 
 ___
 
